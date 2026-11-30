@@ -201,6 +201,7 @@ Add features **one at a time**. After each, run an SPRT test. Keep it only if it
 | Lazy SMP | Simple, effective multithreading |
 | Syzygy tablebases | Perfect endgame knowledge |
 | Time management | Spend time wisely based on stability and score swings |
+| Repetition detection | Recognizes threefold repetition from game and search history |
 
 **Tuning:** once the basics are in, tune search constants with **SPSA** (an automated parameter tuner), run through your testing framework.
 

@@ -312,6 +312,12 @@ impl Position {
         self.zobrist_key
     }
 
+    pub(crate) fn zobrist_key_without_en_passant(&self) -> u64 {
+        self.en_passant.map_or(self.zobrist_key, |square| {
+            self.zobrist_key ^ zobrist::en_passant_key(square % 8)
+        })
+    }
+
     pub fn recompute_zobrist_key(&self) -> u64 {
         let mut key = 0;
         for color in [Color::White, Color::Black] {

@@ -14,8 +14,8 @@ use crate::{
     board::{Color, Move, PieceKind, Position},
     movegen::generate_legal_moves,
     search::{
-        search_with_tablebases, SearchInfo, SearchLimits, SearchResult, SyzygyTablebases,
-        MATE_SCORE,
+        repetition_key, search_with_tablebases, SearchInfo, SearchLimits, SearchResult,
+        SyzygyTablebases, MATE_SCORE,
     },
 };
 
@@ -39,6 +39,7 @@ struct Protocol {
     sender: Sender<Event>,
     receiver: Receiver<Event>,
     position: Position,
+    repetition_history: Vec<u64>,
     search: Option<SearchTask>,
     threads: usize,
     tablebases: Option<Arc<SyzygyTablebases>>,
@@ -69,10 +70,13 @@ pub fn run() -> io::Result<()> {
             let _ = input_sender.send(Event::InputClosed);
         })?;
 
+    let position = Position::from_fen(STARTING_FEN).expect("starting FEN is valid");
+    let repetition_history = vec![position.zobrist_key()];
     let mut protocol = Protocol {
         sender,
         receiver,
-        position: Position::from_fen(STARTING_FEN).expect("starting FEN is valid"),
+        position,
+        repetition_history,
         search: None,
         threads: 1,
         tablebases: None,
@@ -188,10 +192,17 @@ impl Protocol {
     fn execute_state_command(&mut self, line: &str) -> io::Result<()> {
         let tokens: Vec<&str> = line.split_whitespace().collect();
         match tokens.first().copied() {
-            Some("ucinewgame") => Ok(()),
+            Some("ucinewgame") => match repetition_key(&mut self.position) {
+                Ok(key) => {
+                    self.repetition_history = vec![key];
+                    Ok(())
+                }
+                Err(error) => write_line(&format!("info string position error: {error}")),
+            },
             Some("position") => match parse_position(&tokens[1..]) {
-                Ok(position) => {
+                Ok((position, repetition_history)) => {
                     self.position = position;
+                    self.repetition_history = repetition_history;
                     Ok(())
                 }
                 Err(error) => write_line(&format!("info string position error: {error}")),
@@ -210,6 +221,7 @@ impl Protocol {
 
     fn start_search(&mut self, limits: SearchLimits) {
         let mut position = self.position.clone();
+        let repetition_history = self.repetition_history.clone();
         let stop = Arc::new(AtomicBool::new(false));
         let worker_stop = Arc::clone(&stop);
         let tablebases = self.tablebases.clone();
@@ -221,6 +233,7 @@ impl Protocol {
                 limits,
                 &worker_stop,
                 tablebases.as_deref(),
+                &repetition_history,
                 |info| {
                     let _ = sender.send(Event::SearchInfo(info));
                 },
@@ -297,7 +310,7 @@ fn parse_setoption(tokens: &[&str]) -> Result<UciOption, String> {
     Err(format!("unsupported option: {name}"))
 }
 
-fn parse_position(tokens: &[&str]) -> Result<Position, String> {
+fn parse_position(tokens: &[&str]) -> Result<(Position, Vec<u64>), String> {
     let Some(kind) = tokens.first().copied() else {
         return Err("missing position type".to_owned());
     };
@@ -333,6 +346,8 @@ fn parse_position(tokens: &[&str]) -> Result<Position, String> {
         }
         _ => return Err("expected startpos or fen".to_owned()),
     };
+    let mut repetition_history =
+        vec![repetition_key(&mut position).map_err(|error| error.to_string())?];
 
     for text in &tokens[move_start..] {
         let legal_moves = generate_legal_moves(&mut position).map_err(|error| error.to_string())?;
@@ -343,9 +358,10 @@ fn parse_position(tokens: &[&str]) -> Result<Position, String> {
         position
             .make_move(mv)
             .map_err(|error| format!("could not apply move {text}: {error}"))?;
+        repetition_history.push(repetition_key(&mut position).map_err(|error| error.to_string())?);
     }
 
-    Ok(position)
+    Ok((position, repetition_history))
 }
 
 fn parse_go(tokens: &[&str], position: &Position) -> Result<SearchLimits, String> {
@@ -512,17 +528,40 @@ mod tests {
     use super::{format_info, move_to_uci, parse_go, parse_position, parse_setoption, UciOption};
     use crate::{
         board::{PieceKind, Position},
-        search::{SearchInfo, SearchLimits},
+        search::{search_with_tablebases, SearchInfo, SearchLimits},
     };
+    use std::sync::atomic::AtomicBool;
     use std::time::Duration;
 
     #[test]
-    fn parses_start_position_and_uci_moves() {
-        let position = parse_position(&["startpos", "moves", "e2e4", "e7e5"]).unwrap();
+    fn tracks_threefold_history_from_uci_position_moves() {
+        let (position, repetition_history) = parse_position(&[
+            "startpos", "moves", "g1f3", "g8f6", "f3g1", "f6g8", "g1f3", "g8f6", "f3g1", "f6g8",
+        ])
+        .unwrap();
         assert_eq!(
             position.to_fen(),
-            "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq e6 0 2"
+            "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 8 5"
         );
+        assert_eq!(repetition_history.first(), repetition_history.last());
+        assert_eq!(repetition_history.len(), 9);
+
+        let mut position = position;
+        let result = search_with_tablebases(
+            &mut position,
+            SearchLimits {
+                depth: Some(3),
+                ..SearchLimits::default()
+            },
+            &AtomicBool::new(false),
+            None,
+            &repetition_history,
+            |_| {},
+        )
+        .unwrap();
+        assert_eq!(result.score, 0);
+        assert_eq!(result.nodes, 0);
+        assert!(result.best_move.is_some());
     }
 
     #[test]

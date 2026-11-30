@@ -114,6 +114,7 @@ impl From<MoveError> for SearchError {
 struct NodeResult {
     score: i32,
     pv: Vec<Move>,
+    repetition_dependent: bool,
 }
 
 #[derive(Clone, Copy)]
@@ -194,6 +195,7 @@ struct Searcher<'a> {
     previous_pv: Vec<Move>,
     transposition_table: Vec<Option<TranspositionEntry>>,
     shared_table: Option<Arc<RwLock<Vec<Option<TranspositionEntry>>>>>,
+    repetition_keys: Vec<Option<u64>>,
     killers: [[Option<Move>; 2]; SEARCH_PLY_COUNT],
     history_scores: [i32; 64 * 64],
     counter_moves: [Option<Move>; 64 * 64],
@@ -210,6 +212,7 @@ struct WorkerResources<'a> {
     shared_nodes: Option<Arc<AtomicU64>>,
     shared_table: Option<Arc<RwLock<Vec<Option<TranspositionEntry>>>>>,
     initial_move: Option<Move>,
+    repetition_keys: Vec<Option<u64>>,
 }
 
 pub fn search(
@@ -218,7 +221,8 @@ pub fn search(
     stop: &AtomicBool,
     report: impl FnMut(SearchInfo),
 ) -> Result<SearchResult, SearchError> {
-    search_with_tablebases(position, limits, stop, None, report)
+    let repetition_keys = [repetition_key(position)?];
+    search_with_tablebases(position, limits, stop, None, &repetition_keys, report)
 }
 
 pub(crate) fn search_with_tablebases(
@@ -226,9 +230,39 @@ pub(crate) fn search_with_tablebases(
     limits: SearchLimits,
     stop: &AtomicBool,
     tablebases: Option<&SyzygyTablebases>,
+    repetition_history: &[u64],
     mut report: impl FnMut(SearchInfo),
 ) -> Result<SearchResult, SearchError> {
     let start = Instant::now();
+    let mut repetition_keys = repetition_history
+        .iter()
+        .copied()
+        .map(Some)
+        .collect::<Vec<_>>();
+    let root_key = repetition_key(position)?;
+    if repetition_keys.last().copied().flatten() != Some(root_key) {
+        repetition_keys.push(Some(root_key));
+    }
+
+    if is_threefold_repetition(&repetition_keys, root_key, position.halfmove_clock) {
+        let mut root_position = position.clone();
+        let best_move = generate_legal_moves(&mut root_position)?.first().copied();
+        report(SearchInfo {
+            depth: 0,
+            score: 0,
+            nodes: 0,
+            elapsed: start.elapsed(),
+            pv: best_move.into_iter().collect(),
+        });
+        return Ok(SearchResult {
+            best_move,
+            score: 0,
+            depth: 0,
+            nodes: 0,
+            elapsed: start.elapsed(),
+        });
+    }
+
     if let Some(tablebases) = tablebases {
         if let Some((best_move, score)) = tablebases
             .probe_root(position)
@@ -262,12 +296,13 @@ pub(crate) fn search_with_tablebases(
                 shared_nodes: None,
                 shared_table: None,
                 initial_move: None,
+                repetition_keys,
             },
             report,
         );
     }
 
-    search_parallel(position, limits, stop, threads, report)
+    search_parallel(position, limits, stop, threads, repetition_keys, report)
 }
 
 fn search_single(
@@ -282,6 +317,7 @@ fn search_single(
         shared_nodes,
         shared_table,
         initial_move,
+        repetition_keys,
     } = resources;
     let start = Instant::now();
     let legal_moves = generate_legal_moves(position)?;
@@ -295,6 +331,7 @@ fn search_single(
         previous_pv: Vec::new(),
         transposition_table: vec![None; TRANSPOSITION_TABLE_SIZE],
         shared_table,
+        repetition_keys,
         killers: [[None; 2]; SEARCH_PLY_COUNT],
         history_scores: [0; 64 * 64],
         counter_moves: [None; 64 * 64],
@@ -386,6 +423,7 @@ fn search_parallel(
     limits: SearchLimits,
     stop: &AtomicBool,
     threads: usize,
+    repetition_keys: Vec<Option<u64>>,
     mut report: impl FnMut(SearchInfo),
 ) -> Result<SearchResult, SearchError> {
     let cancel = Arc::new(AtomicBool::new(false));
@@ -405,6 +443,7 @@ fn search_parallel(
             let shared_table = Arc::clone(&shared_table);
             let worker_cancel = Arc::clone(&cancel);
             let worker_position = position.clone();
+            let worker_repetition_keys = repetition_keys.clone();
             let worker_limits = SearchLimits {
                 threads: 1,
                 ..limits
@@ -426,6 +465,7 @@ fn search_parallel(
                         shared_nodes: Some(shared_nodes),
                         shared_table: Some(shared_table),
                         initial_move,
+                        repetition_keys: worker_repetition_keys,
                     },
                     |info| {
                         if worker_id == 0 {
@@ -526,6 +566,15 @@ impl Searcher<'_> {
                 .limits
                 .deadline
                 .is_some_and(|deadline| Instant::now() >= deadline)
+    }
+
+    fn is_repetition(&self, position: &mut Position) -> Result<bool, SearchError> {
+        let key = repetition_key(position)?;
+        Ok(is_threefold_repetition(
+            &self.repetition_keys,
+            key,
+            position.halfmove_clock,
+        ))
     }
 
     fn probe_transposition_table(&self, position: &Position) -> Option<TranspositionEntry> {
@@ -772,6 +821,7 @@ impl Searcher<'_> {
         let mut best = NodeResult {
             score: -INFINITY,
             pv: Vec::new(),
+            repetition_dependent: false,
         };
 
         for mv in moves {
@@ -794,6 +844,7 @@ impl Searcher<'_> {
             else {
                 return Ok(None);
             };
+            best.repetition_dependent |= child.repetition_dependent;
             let score = -child.score;
 
             if score > best.score {
@@ -826,6 +877,14 @@ impl Searcher<'_> {
             reduction,
         } = child_search;
         let undo = position.make_move(mv)?;
+        let key = match repetition_key(position) {
+            Ok(key) => key,
+            Err(error) => {
+                position.unmake_move(undo);
+                return Err(error);
+            }
+        };
+        self.repetition_keys.push(Some(key));
         let reduction = if reduction > 0 && in_check(position) {
             0
         } else {
@@ -897,6 +956,7 @@ impl Searcher<'_> {
                 other => other,
             }
         };
+        self.repetition_keys.pop();
         position.unmake_move(undo);
         result
     }
@@ -918,6 +978,13 @@ impl Searcher<'_> {
         } = context;
         if self.should_stop() {
             return Ok(None);
+        }
+        if self.is_repetition(position)? {
+            return Ok(Some(NodeResult {
+                score: 0,
+                pv: Vec::new(),
+                repetition_dependent: true,
+            }));
         }
         if depth == 0 {
             return self.quiescence(position, alpha, beta, ply, 0);
@@ -943,6 +1010,7 @@ impl Searcher<'_> {
                 return Ok(Some(NodeResult {
                     score,
                     pv: entry.best_move.into_iter().collect(),
+                    repetition_dependent: false,
                 }));
             }
         }
@@ -959,6 +1027,7 @@ impl Searcher<'_> {
             return Ok(Some(NodeResult {
                 score,
                 pv: Vec::new(),
+                repetition_dependent: false,
             }));
         }
         if let Some(excluded_move) = excluded_move {
@@ -967,6 +1036,7 @@ impl Searcher<'_> {
                 return Ok(Some(NodeResult {
                     score: -INFINITY,
                     pv: Vec::new(),
+                    repetition_dependent: false,
                 }));
             }
         }
@@ -974,6 +1044,7 @@ impl Searcher<'_> {
             return Ok(Some(NodeResult {
                 score: 0,
                 pv: Vec::new(),
+                repetition_dependent: false,
             }));
         }
 
@@ -984,6 +1055,7 @@ impl Searcher<'_> {
             && has_non_pawn_material(position, position.side_to_move())
             && alpha > -MATE_SCORE + MAX_SEARCH_PLY
             && beta < MATE_SCORE - MAX_SEARCH_PLY;
+        let mut repetition_dependent = false;
         let static_eval = if can_static_prune && depth <= REVERSE_FUTILITY_MAX_DEPTH {
             Some(evaluate(position))
         } else {
@@ -996,12 +1068,14 @@ impl Searcher<'_> {
                 return Ok(Some(NodeResult {
                     score: static_eval,
                     pv: Vec::new(),
+                    repetition_dependent: false,
                 }));
             }
             if depth <= RAZORING_MAX_DEPTH && static_eval + 200 * i32::from(depth) <= alpha {
                 let Some(razor_result) = self.quiescence(position, alpha, beta, ply, 0)? else {
                     return Ok(None);
                 };
+                repetition_dependent |= razor_result.repetition_dependent;
                 if razor_result.score <= alpha {
                     return Ok(Some(razor_result));
                 }
@@ -1019,6 +1093,7 @@ impl Searcher<'_> {
         {
             let reduction = NULL_MOVE_BASE_REDUCTION + depth / 4;
             let undo = position.make_null_move();
+            self.repetition_keys.push(None);
             let null_result = self.negamax(
                 position,
                 depth.saturating_sub(reduction + 1),
@@ -1027,23 +1102,27 @@ impl Searcher<'_> {
                 ply + 1,
                 SearchContext::null(),
             );
+            self.repetition_keys.pop();
             position.unmake_null_move(undo);
             let Some(null_result) = null_result? else {
                 return Ok(None);
             };
             let score = -null_result.score;
             if score >= beta {
-                self.store_transposition_table(
-                    position,
-                    depth,
-                    score,
-                    TranspositionBound::Lower,
-                    None,
-                    ply,
-                );
+                if !null_result.repetition_dependent {
+                    self.store_transposition_table(
+                        position,
+                        depth,
+                        score,
+                        TranspositionBound::Lower,
+                        None,
+                        ply,
+                    );
+                }
                 return Ok(Some(NodeResult {
                     score,
                     pv: Vec::new(),
+                    repetition_dependent: null_result.repetition_dependent,
                 }));
             }
         }
@@ -1071,6 +1150,7 @@ impl Searcher<'_> {
                         else {
                             return Ok(None);
                         };
+                        repetition_dependent |= verification.repetition_dependent;
                         (verification.score < singular_beta).then_some(candidate)
                     } else {
                         None
@@ -1095,6 +1175,7 @@ impl Searcher<'_> {
         let mut best = NodeResult {
             score: -INFINITY,
             pv: Vec::new(),
+            repetition_dependent: false,
         };
 
         for (move_number, mv) in moves.into_iter().enumerate() {
@@ -1143,6 +1224,7 @@ impl Searcher<'_> {
             else {
                 return Ok(None);
             };
+            repetition_dependent |= child.repetition_dependent;
             let score = -child.score;
 
             if score > best.score {
@@ -1165,7 +1247,8 @@ impl Searcher<'_> {
         } else {
             TranspositionBound::Exact
         };
-        if excluded_move.is_none() {
+        best.repetition_dependent = repetition_dependent;
+        if excluded_move.is_none() && !repetition_dependent {
             self.store_transposition_table(
                 position,
                 depth,
@@ -1190,6 +1273,13 @@ impl Searcher<'_> {
         if self.should_stop() {
             return Ok(None);
         }
+        if self.is_repetition(position)? {
+            return Ok(Some(NodeResult {
+                score: 0,
+                pv: Vec::new(),
+                repetition_dependent: true,
+            }));
+        }
         if !self.visit_node() {
             return Ok(None);
         }
@@ -1205,18 +1295,21 @@ impl Searcher<'_> {
             return Ok(Some(NodeResult {
                 score,
                 pv: Vec::new(),
+                repetition_dependent: false,
             }));
         }
         if position.halfmove_clock >= 100 {
             return Ok(Some(NodeResult {
                 score: 0,
                 pv: Vec::new(),
+                repetition_dependent: false,
             }));
         }
         if quiescence_ply >= MAX_QUIESCENCE_PLY {
             return Ok(Some(NodeResult {
                 score: evaluate(position),
                 pv: Vec::new(),
+                repetition_dependent: false,
             }));
         }
 
@@ -1230,6 +1323,7 @@ impl Searcher<'_> {
                 return Ok(Some(NodeResult {
                     score: stand_pat,
                     pv: Vec::new(),
+                    repetition_dependent: false,
                 }));
             }
             alpha = alpha.max(stand_pat);
@@ -1238,6 +1332,7 @@ impl Searcher<'_> {
                 return Ok(Some(NodeResult {
                     score: stand_pat,
                     pv: Vec::new(),
+                    repetition_dependent: false,
                 }));
             }
         }
@@ -1247,6 +1342,7 @@ impl Searcher<'_> {
         let mut best = NodeResult {
             score: stand_pat,
             pv: Vec::new(),
+            repetition_dependent: false,
         };
 
         for mv in moves {
@@ -1255,11 +1351,21 @@ impl Searcher<'_> {
             }
 
             let undo = position.make_move(mv)?;
+            let key = match repetition_key(position) {
+                Ok(key) => key,
+                Err(error) => {
+                    position.unmake_move(undo);
+                    return Err(error);
+                }
+            };
+            self.repetition_keys.push(Some(key));
             let child = self.quiescence(position, -beta, -alpha, ply + 1, quiescence_ply + 1);
+            self.repetition_keys.pop();
             position.unmake_move(undo);
             let Some(child) = child? else {
                 return Ok(None);
             };
+            best.repetition_dependent |= child.repetition_dependent;
             let score = -child.score;
 
             if score > best.score {
@@ -1298,6 +1404,42 @@ fn score_from_transposition_table(score: i32, ply: u8) -> i32 {
     } else {
         score
     }
+}
+
+pub(crate) fn repetition_key(position: &mut Position) -> Result<u64, SearchError> {
+    let Some(en_passant_square) = position.en_passant_square() else {
+        return Ok(position.zobrist_key());
+    };
+    let has_legal_en_passant_capture = generate_legal_moves(position)?.into_iter().any(|mv| {
+        mv.to == en_passant_square
+            && position
+                .piece_at(mv.from)
+                .is_some_and(|(_, piece)| piece == PieceKind::Pawn)
+    });
+
+    Ok(if has_legal_en_passant_capture {
+        position.zobrist_key()
+    } else {
+        position.zobrist_key_without_en_passant()
+    })
+}
+
+fn is_threefold_repetition(history: &[Option<u64>], current_key: u64, halfmove_clock: u32) -> bool {
+    let since_null = history
+        .iter()
+        .rposition(Option::is_none)
+        .map_or(0, |index| index + 1);
+    let reversible_plies = usize::try_from(halfmove_clock).unwrap_or(usize::MAX);
+    let start = history
+        .len()
+        .saturating_sub(reversible_plies.saturating_add(1))
+        .max(since_null);
+    let key = Some(current_key);
+    history[start..]
+        .iter()
+        .filter(|candidate| **candidate == key)
+        .count()
+        >= 3
 }
 
 fn in_check(position: &Position) -> bool {
@@ -1352,7 +1494,135 @@ mod tests {
         search::search,
     };
 
-    use super::{SearchLimits, SearchWindow, Searcher, TranspositionBound, INFINITY, MATE_SCORE};
+    use super::{
+        is_threefold_repetition, repetition_key, search_with_tablebases, SearchContext,
+        SearchLimits, SearchWindow, Searcher, TranspositionBound, INFINITY, MATE_SCORE,
+    };
+
+    #[test]
+    fn repetition_requires_three_occurrences_within_the_reversible_window() {
+        let position =
+            Position::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 4 3").unwrap();
+        let key = position.zobrist_key();
+        assert!(!is_threefold_repetition(
+            &[Some(key), Some(key)],
+            key,
+            position.halfmove_clock
+        ));
+        assert!(is_threefold_repetition(
+            &[Some(key), Some(key), Some(key)],
+            key,
+            position.halfmove_clock
+        ));
+        assert!(!is_threefold_repetition(
+            &[Some(key), Some(key), None, Some(key), Some(key)],
+            key,
+            position.halfmove_clock
+        ));
+        let recent_position =
+            Position::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 2 2").unwrap();
+        let recent_key = recent_position.zobrist_key();
+        assert!(!is_threefold_repetition(
+            &[
+                Some(recent_key),
+                Some(recent_key),
+                Some(recent_key ^ 1),
+                Some(recent_key)
+            ],
+            recent_key,
+            recent_position.halfmove_clock
+        ));
+        let fresh_position =
+            Position::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1").unwrap();
+        let fresh_key = fresh_position.zobrist_key();
+        assert!(!is_threefold_repetition(
+            &[Some(fresh_key), Some(fresh_key), Some(fresh_key)],
+            fresh_key,
+            fresh_position.halfmove_clock
+        ));
+    }
+
+    #[test]
+    fn repetition_key_ignores_unusable_en_passant_rights_only() {
+        let mut no_en_passant = Position::from_fen("4k3/8/8/4p3/8/8/8/4K3 w - - 0 2").unwrap();
+        let mut unusable_en_passant =
+            Position::from_fen("4k3/8/8/4p3/8/8/8/4K3 w - e6 0 2").unwrap();
+        assert_eq!(
+            repetition_key(&mut no_en_passant).unwrap(),
+            repetition_key(&mut unusable_en_passant).unwrap()
+        );
+
+        let mut usable_en_passant =
+            Position::from_fen("4k3/8/8/3Pp3/8/8/8/4K3 w - e6 0 2").unwrap();
+        let mut no_en_passant_capture =
+            Position::from_fen("4k3/8/8/3Pp3/8/8/8/4K3 w - - 0 2").unwrap();
+        assert_ne!(
+            repetition_key(&mut usable_en_passant).unwrap(),
+            repetition_key(&mut no_en_passant_capture).unwrap()
+        );
+    }
+
+    #[test]
+    fn recorded_threefold_repetition_returns_a_draw_without_searching() {
+        let mut position =
+            Position::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 8 5").unwrap();
+        let key = position.zobrist_key();
+        let result = search_with_tablebases(
+            &mut position,
+            SearchLimits {
+                depth: Some(3),
+                ..SearchLimits::default()
+            },
+            &AtomicBool::new(false),
+            None,
+            &[key, key, key],
+            |_| {},
+        )
+        .unwrap();
+
+        assert_eq!(result.score, 0);
+        assert_eq!(result.nodes, 0);
+        assert!(result.best_move.is_some());
+    }
+
+    #[test]
+    fn repetition_dependent_searches_are_not_stored_in_the_transposition_table() {
+        let mut position =
+            Position::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 2 2").unwrap();
+        let original = position.clone();
+        let root_key = repetition_key(&mut position).unwrap();
+        let mv = crate::movegen::generate_legal_moves(&mut position)
+            .unwrap()
+            .into_iter()
+            .find(|mv| move_to_uci(*mv) == "g1f3")
+            .unwrap();
+        let mut child_position = position.clone();
+        child_position.make_move(mv).unwrap();
+        let repeated_key = repetition_key(&mut child_position).unwrap();
+        let stop = AtomicBool::new(false);
+        let mut searcher = test_searcher(&stop);
+        searcher.repetition_keys = vec![Some(repeated_key), Some(repeated_key), Some(root_key)];
+
+        let result = searcher
+            .negamax(
+                &mut position,
+                1,
+                -INFINITY,
+                INFINITY,
+                0,
+                SearchContext::normal(None),
+            )
+            .unwrap()
+            .unwrap();
+
+        assert!(result.repetition_dependent);
+        assert!(searcher.probe_transposition_table(&position).is_none());
+        assert_eq!(
+            searcher.repetition_keys,
+            vec![Some(repeated_key), Some(repeated_key), Some(root_key)]
+        );
+        assert_eq!(position, original);
+    }
 
     #[test]
     fn finds_mate_in_one() {
@@ -1504,6 +1774,7 @@ mod tests {
             previous_pv: Vec::new(),
             transposition_table: vec![None; super::TRANSPOSITION_TABLE_SIZE],
             shared_table: None,
+            repetition_keys: Vec::new(),
             killers: [[None; 2]; super::SEARCH_PLY_COUNT],
             history_scores: [0; 64 * 64],
             counter_moves: [None; 64 * 64],
@@ -1861,6 +2132,7 @@ mod tests {
             previous_pv: Vec::new(),
             transposition_table: vec![None; super::TRANSPOSITION_TABLE_SIZE],
             shared_table: None,
+            repetition_keys: Vec::new(),
             killers: [[None; 2]; super::SEARCH_PLY_COUNT],
             history_scores: [0; 64 * 64],
             counter_moves: [None; 64 * 64],

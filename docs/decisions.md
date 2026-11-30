@@ -39,7 +39,7 @@ Record each design choice, experiment, and engine-strength test here.
 - Run from the repository root with `cargo run --manifest-path engine/Cargo.toml`; build a GUI-ready binary with `cargo build --release --manifest-path engine/Cargo.toml` (`engine/target/release/chess-engine`).
 - Fastchess 1.8.3-alpha's UCI compliance check passed. A 1,000-game match against Stockfish 19 at `1+0.01`, capped at 2,000 nodes per move, had no illegal moves, crashes, or timeouts; the result was 996 losses and 4 draws, with every game starting from the initial position (no opening book).
 - A faster `0.2+0.002` clock caused timeouts for both engines, so it is unsuitable for this match configuration.
-- This validates protocol reliability, not playing strength. The baseline still lacks a transposition table, quiescence search, and repetition tracking.
+- This validates protocol reliability, not playing strength. The baseline still lacks a transposition table and quiescence search.
 
 ### Principal Variation Search
 
@@ -129,3 +129,9 @@ Record each design choice, experiment, and engine-strength test here.
 - Parse UCI `movestogo` and allocate a soft per-move budget plus a hard deadline. Clock moves use a default horizon of 30 moves when `movestogo` is omitted, include 75% of the increment, reserve clock time, and cap hard time at three times soft time. Fixed `movetime` reserves a small overhead margin.
 - Stop at the next completed iteration after the soft deadline when the score and best move are stable. Extend the soft budget in increments, never past the hard deadline, when the best move changes or the score shifts by at least 100 cp.
 - Tests cover time-budget parsing, zero `movestogo` rejection, stable soft-deadline stopping, and extension for a sharp score change. No time-control SPRT has been run.
+
+### Threefold repetition
+
+- Preserve position Zobrist keys while parsing UCI `position ... moves ...`; seed each search worker with that game history and append keys for searched moves.
+- Count repetitions only within the reversible halfmove window; en passant differentiates positions only when a legal en passant capture exists. Check repetition before transposition-table cutoffs, and avoid storing scores that depend on repetition. Null-move searches insert a history barrier to avoid treating artificial positions as game repetitions.
+- Tests cover UCI knight-cycle history, threefold draw scoring, the reversible window, unusable en passant rights, null-move barriers, and repetition-dependent transposition-table handling. No playing-strength SPRT has been run.
