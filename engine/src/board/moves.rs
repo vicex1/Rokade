@@ -1,6 +1,6 @@
 use std::{error::Error, fmt};
 
-use super::{CastlingRights, Color, PieceKind, Position, PositionError};
+use super::{zobrist, CastlingRights, Color, PieceKind, Position, PositionError};
 
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub struct Move {
@@ -38,6 +38,13 @@ pub struct Undo {
     rook_move: Option<(u8, u8)>,
 }
 
+#[derive(Clone, Copy, Debug)]
+pub(crate) struct NullUndo {
+    side_to_move: Color,
+    en_passant: Option<u8>,
+    zobrist_key: u64,
+}
+
 #[derive(Clone, Copy, Debug, Eq, PartialEq)]
 pub enum MoveError {
     InvalidSquares,
@@ -54,6 +61,28 @@ pub enum MoveError {
 }
 
 impl Position {
+    pub(crate) fn make_null_move(&mut self) -> NullUndo {
+        let undo = NullUndo {
+            side_to_move: self.side_to_move,
+            en_passant: self.en_passant,
+            zobrist_key: self.zobrist_key,
+        };
+
+        if let Some(square) = self.en_passant.take() {
+            self.zobrist_key ^= zobrist::en_passant_key(square % 8);
+        }
+        self.side_to_move = self.side_to_move.opposite();
+        self.zobrist_key ^= zobrist::side_to_move_key();
+
+        undo
+    }
+
+    pub(crate) fn unmake_null_move(&mut self, undo: NullUndo) {
+        self.side_to_move = undo.side_to_move;
+        self.en_passant = undo.en_passant;
+        self.zobrist_key = undo.zobrist_key;
+    }
+
     /// Applies a structurally valid move. Geometry and king safety are
     /// the move generator's responsibility.
     pub fn make_move(&mut self, mv: Move) -> Result<Undo, MoveError> {
