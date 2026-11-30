@@ -1,0 +1,14 @@
+name: Engine
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Run engine tests
+        run: cargo test --manifest-path engine/Cargo.toml

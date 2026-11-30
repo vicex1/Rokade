@@ -1,0 +1,11 @@
+# Rust
+/engine/target/
+
+# Tauri / frontend
+/gui/node_modules/
+/gui/dist/
+/gui/src-tauri/target/
+
+# macOS
+.DS_Store
+._*
