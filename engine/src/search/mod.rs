@@ -25,6 +25,7 @@ pub(crate) const MATE_SCORE: i32 = 30_000;
 const MAX_DEPTH: u8 = 64;
 const ASPIRATION_WINDOW: i32 = 100;
 const MAX_QUIESCENCE_PLY: u8 = 32;
+const MAX_QUIESCENCE_CHECK_PLY: u8 = 1;
 const TRANSPOSITION_TABLE_SIZE: usize = 1 << 18;
 const MAX_EXTENDED_PLY: u8 = MAX_DEPTH * 2;
 const MAX_SEARCH_PLY: i32 = MAX_EXTENDED_PLY as i32 + MAX_QUIESCENCE_PLY as i32;
@@ -32,10 +33,115 @@ const SEARCH_PLY_COUNT: usize = MAX_SEARCH_PLY as usize + 1;
 const MAX_HISTORY_SCORE: i32 = 16_384;
 const MAX_THREADS: usize = 64;
 const NULL_MOVE_MIN_DEPTH: u8 = 3;
-const NULL_MOVE_BASE_REDUCTION: u8 = 2;
 const NULL_MOVE_CLOCK_LIMIT: u32 = 90;
 const REVERSE_FUTILITY_MAX_DEPTH: u8 = 3;
 const RAZORING_MAX_DEPTH: u8 = 2;
+const RAZORING_MARGIN: i32 = 200;
+const SCORE_STABILITY_THRESHOLD: i32 = 100;
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum SearchParameter {
+    AspirationWindow,
+    NullMoveBaseReduction,
+    ReverseFutilityMargin,
+    LmrDeepReduction,
+    RazoringMargin,
+}
+
+impl SearchParameter {
+    pub fn from_name(name: &str) -> Option<Self> {
+        if name.eq_ignore_ascii_case("AspirationWindow") {
+            Some(Self::AspirationWindow)
+        } else if name.eq_ignore_ascii_case("NullMoveBaseReduction") {
+            Some(Self::NullMoveBaseReduction)
+        } else if name.eq_ignore_ascii_case("ReverseFutilityMargin") {
+            Some(Self::ReverseFutilityMargin)
+        } else if name.eq_ignore_ascii_case("LmrDeepReduction") {
+            Some(Self::LmrDeepReduction)
+        } else if name.eq_ignore_ascii_case("RazoringMargin") {
+            Some(Self::RazoringMargin)
+        } else {
+            None
+        }
+    }
+
+    pub const fn name(self) -> &'static str {
+        match self {
+            Self::AspirationWindow => "AspirationWindow",
+            Self::NullMoveBaseReduction => "NullMoveBaseReduction",
+            Self::ReverseFutilityMargin => "ReverseFutilityMargin",
+            Self::LmrDeepReduction => "LmrDeepReduction",
+            Self::RazoringMargin => "RazoringMargin",
+        }
+    }
+
+    pub const fn bounds(self) -> (i32, i32) {
+        match self {
+            Self::AspirationWindow => (25, 300),
+            Self::NullMoveBaseReduction | Self::LmrDeepReduction => (1, 3),
+            Self::ReverseFutilityMargin => (40, 160),
+            Self::RazoringMargin => (100, 400),
+        }
+    }
+}
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub struct SearchTuning {
+    pub aspiration_window: i32,
+    pub null_move_base_reduction: u8,
+    pub reverse_futility_margin: i32,
+    pub lmr_deep_reduction: u8,
+    pub razoring_margin: i32,
+}
+
+impl Default for SearchTuning {
+    fn default() -> Self {
+        Self {
+            aspiration_window: ASPIRATION_WINDOW,
+            null_move_base_reduction: 2,
+            reverse_futility_margin: 90,
+            lmr_deep_reduction: 2,
+            razoring_margin: RAZORING_MARGIN,
+        }
+    }
+}
+
+impl SearchTuning {
+    pub fn set_parameter(&mut self, parameter: SearchParameter, value: i32) -> Result<(), String> {
+        let (minimum, maximum) = parameter.bounds();
+        if !(minimum..=maximum).contains(&value) {
+            return Err(format!(
+                "{} must be between {minimum} and {maximum}",
+                parameter.name()
+            ));
+        }
+
+        match parameter {
+            SearchParameter::AspirationWindow => self.aspiration_window = value,
+            SearchParameter::NullMoveBaseReduction => {
+                self.null_move_base_reduction =
+                    u8::try_from(value).expect("validated parameter fits in u8");
+            }
+            SearchParameter::ReverseFutilityMargin => self.reverse_futility_margin = value,
+            SearchParameter::LmrDeepReduction => {
+                self.lmr_deep_reduction =
+                    u8::try_from(value).expect("validated parameter fits in u8");
+            }
+            SearchParameter::RazoringMargin => self.razoring_margin = value,
+        }
+        Ok(())
+    }
+
+    pub const fn parameter(self, parameter: SearchParameter) -> i32 {
+        match parameter {
+            SearchParameter::AspirationWindow => self.aspiration_window,
+            SearchParameter::NullMoveBaseReduction => self.null_move_base_reduction as i32,
+            SearchParameter::ReverseFutilityMargin => self.reverse_futility_margin,
+            SearchParameter::LmrDeepReduction => self.lmr_deep_reduction as i32,
+            SearchParameter::RazoringMargin => self.razoring_margin,
+        }
+    }
+}
 
 #[derive(Clone, Copy, Debug)]
 pub struct SearchLimits {
@@ -44,6 +150,7 @@ pub struct SearchLimits {
     pub soft_deadline: Option<Instant>,
     pub deadline: Option<Instant>,
     pub threads: usize,
+    pub tuning: SearchTuning,
 }
 
 impl Default for SearchLimits {
@@ -54,6 +161,7 @@ impl Default for SearchLimits {
             soft_deadline: None,
             deadline: None,
             threads: 1,
+            tuning: SearchTuning::default(),
         }
     }
 }
@@ -394,7 +502,8 @@ fn search_single(
         }
         if soft_deadline.is_some_and(|deadline| Instant::now() >= deadline) {
             let unstable_move = previous_iteration_move.is_some_and(|mv| Some(mv) != best_move);
-            let unstable_score = (best_score - previous_iteration_score).abs() >= ASPIRATION_WINDOW;
+            let unstable_score =
+                (best_score - previous_iteration_score).abs() >= SCORE_STABILITY_THRESHOLD;
             if unstable_move || unstable_score {
                 if let Some(deadline) =
                     soft_deadline.and_then(|deadline| deadline.checked_add(soft_extension))
@@ -695,7 +804,7 @@ impl Searcher<'_> {
         }
 
         if depth >= 6 && move_number >= 6 {
-            2
+            self.limits.tuning.lmr_deep_reduction
         } else {
             1
         }
@@ -765,7 +874,7 @@ impl Searcher<'_> {
         preferred_move: Option<Move>,
         previous_score: i32,
     ) -> Result<Option<NodeResult>, SearchError> {
-        let mut delta = ASPIRATION_WINDOW;
+        let mut delta = self.limits.tuning.aspiration_window;
         let mut window = if depth == 1 {
             SearchWindow {
                 alpha: -INFINITY,
@@ -1062,7 +1171,8 @@ impl Searcher<'_> {
             None
         };
         if let Some(static_eval) = static_eval {
-            let reverse_futility_margin = 90 * i32::from(depth);
+            let reverse_futility_margin =
+                self.limits.tuning.reverse_futility_margin * i32::from(depth);
             if depth <= REVERSE_FUTILITY_MAX_DEPTH && static_eval - reverse_futility_margin >= beta
             {
                 return Ok(Some(NodeResult {
@@ -1071,7 +1181,9 @@ impl Searcher<'_> {
                     repetition_dependent: false,
                 }));
             }
-            if depth <= RAZORING_MAX_DEPTH && static_eval + 200 * i32::from(depth) <= alpha {
+            if depth <= RAZORING_MAX_DEPTH
+                && static_eval + self.limits.tuning.razoring_margin * i32::from(depth) <= alpha
+            {
                 let Some(razor_result) = self.quiescence(position, alpha, beta, ply, 0)? else {
                     return Ok(None);
                 };
@@ -1091,7 +1203,7 @@ impl Searcher<'_> {
             && beta < MATE_SCORE - MAX_SEARCH_PLY
             && has_non_pawn_material(position, position.side_to_move())
         {
-            let reduction = NULL_MOVE_BASE_REDUCTION + depth / 4;
+            let reduction = self.limits.tuning.null_move_base_reduction + depth / 4;
             let undo = position.make_null_move();
             self.repetition_keys.push(None);
             let null_result = self.negamax(
@@ -1327,7 +1439,20 @@ impl Searcher<'_> {
                 }));
             }
             alpha = alpha.max(stand_pat);
-            moves.retain(|mv| is_tactical_move(position, *mv));
+            let mut forcing_moves = Vec::with_capacity(moves.len());
+            for mv in moves {
+                if is_tactical_move(position, mv) {
+                    forcing_moves.push(mv);
+                } else if quiescence_ply < MAX_QUIESCENCE_CHECK_PLY {
+                    let undo = position.make_move(mv)?;
+                    let gives_check = in_check(position);
+                    position.unmake_move(undo);
+                    if gives_check {
+                        forcing_moves.push(mv);
+                    }
+                }
+            }
+            moves = forcing_moves;
             if moves.is_empty() {
                 return Ok(Some(NodeResult {
                     score: stand_pat,
@@ -1827,6 +1952,50 @@ mod tests {
     }
 
     #[test]
+    fn quiescence_searches_quiet_mating_checks_at_leaf_nodes() {
+        let mut position = Position::from_fen("8/8/8/8/8/5kq1/8/7K b - - 0 1").unwrap();
+        let original = position.clone();
+        let stop = AtomicBool::new(false);
+        let mut searcher = test_searcher(&stop);
+
+        let result = searcher
+            .quiescence(&mut position, -INFINITY, INFINITY, 0, 0)
+            .unwrap()
+            .unwrap();
+
+        assert!(result.score >= MATE_SCORE - 2);
+        assert_eq!(
+            result.pv.first().copied().map(move_to_uci),
+            Some("g3g2".to_owned())
+        );
+        assert_eq!(position, original);
+    }
+
+    #[test]
+    fn bounded_search_avoids_the_quiet_check_blunder_from_benchmark() {
+        let mut position = Position::from_fen(
+            "r2q1knr/1p3pp1/p3p1b1/2bpP2p/P2N2P1/3P4/1P2NP1P/R1BQK2R w KQ - 0 10",
+        )
+        .unwrap();
+        let original = position.clone();
+        let stop = AtomicBool::new(false);
+
+        let result = search(
+            &mut position,
+            SearchLimits {
+                nodes: Some(2_000),
+                ..SearchLimits::default()
+            },
+            &stop,
+            |_| {},
+        )
+        .unwrap();
+
+        assert_ne!(result.best_move.map(move_to_uci), Some("f2f3".to_owned()));
+        assert_eq!(position, original);
+    }
+
+    #[test]
     fn quiescence_searches_evasions_when_in_check() {
         let mut position = Position::from_fen("4r2k/8/8/8/8/8/8/4K3 w - - 0 1").unwrap();
         let original = position.clone();
@@ -2027,6 +2196,9 @@ mod tests {
         assert_eq!(searcher.late_move_reduction(quiet_move, 4, 3, 3), 1);
         assert_eq!(searcher.late_move_reduction(quiet_move, 4, 6, 6), 2);
 
+        searcher.limits.tuning.lmr_deep_reduction = 3;
+        assert_eq!(searcher.late_move_reduction(quiet_move, 4, 6, 6), 3);
+        searcher.limits.tuning.lmr_deep_reduction = 2;
         searcher.record_quiet_cutoff(&position, quiet_move, 4, 6, None);
         assert_eq!(searcher.late_move_reduction(quiet_move, 4, 6, 6), 0);
     }

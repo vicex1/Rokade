@@ -14,8 +14,8 @@ use crate::{
     board::{Color, Move, PieceKind, Position},
     movegen::generate_legal_moves,
     search::{
-        repetition_key, search_with_tablebases, SearchInfo, SearchLimits, SearchResult,
-        SyzygyTablebases, MATE_SCORE,
+        repetition_key, search_with_tablebases, SearchInfo, SearchLimits, SearchParameter,
+        SearchResult, SearchTuning, SyzygyTablebases, MATE_SCORE,
     },
 };
 
@@ -42,6 +42,7 @@ struct Protocol {
     repetition_history: Vec<u64>,
     search: Option<SearchTask>,
     threads: usize,
+    tuning: SearchTuning,
     tablebases: Option<Arc<SyzygyTablebases>>,
     deferred_commands: VecDeque<String>,
     quitting: bool,
@@ -79,6 +80,7 @@ pub fn run() -> io::Result<()> {
         repetition_history,
         search: None,
         threads: 1,
+        tuning: SearchTuning::default(),
         tablebases: None,
         deferred_commands: VecDeque::new(),
         quitting: false,
@@ -138,6 +140,20 @@ impl Protocol {
                 write_line("id author vicex1")?;
                 write_line("option name Threads type spin default 1 min 1 max 64")?;
                 write_line("option name SyzygyPath type string default")?;
+                for parameter in [
+                    SearchParameter::AspirationWindow,
+                    SearchParameter::NullMoveBaseReduction,
+                    SearchParameter::ReverseFutilityMargin,
+                    SearchParameter::LmrDeepReduction,
+                    SearchParameter::RazoringMargin,
+                ] {
+                    let (minimum, maximum) = parameter.bounds();
+                    let default = SearchTuning::default().parameter(parameter);
+                    write_line(&format!(
+                        "option name {} type spin default {default} min {minimum} max {maximum}",
+                        parameter.name()
+                    ))?;
+                }
                 write_line("uciok")
             }
             "isready" => write_line("readyok"),
@@ -173,6 +189,12 @@ impl Protocol {
             Ok(UciOption::Threads(threads)) => {
                 self.threads = threads;
                 Ok(())
+            }
+            Ok(UciOption::SearchParameter(parameter, value)) => {
+                match self.tuning.set_parameter(parameter, value) {
+                    Ok(()) => Ok(()),
+                    Err(error) => write_line(&format!("info string option error: {error}")),
+                }
             }
             Ok(UciOption::SyzygyPath(None)) => {
                 self.tablebases = None;
@@ -219,7 +241,8 @@ impl Protocol {
         }
     }
 
-    fn start_search(&mut self, limits: SearchLimits) {
+    fn start_search(&mut self, mut limits: SearchLimits) {
+        limits.tuning = self.tuning;
         let mut position = self.position.clone();
         let repetition_history = self.repetition_history.clone();
         let stop = Arc::new(AtomicBool::new(false));
@@ -283,6 +306,7 @@ impl Protocol {
 enum UciOption {
     Threads(usize),
     SyzygyPath(Option<String>),
+    SearchParameter(SearchParameter, i32),
 }
 
 fn parse_setoption(tokens: &[&str]) -> Result<UciOption, String> {
@@ -306,6 +330,22 @@ fn parse_setoption(tokens: &[&str]) -> Result<UciOption, String> {
     }
     if name.eq_ignore_ascii_case("syzygypath") {
         return Ok(UciOption::SyzygyPath((!value.is_empty()).then_some(value)));
+    }
+    if let Some(parameter) = SearchParameter::from_name(&name) {
+        if tokens.len() != value_marker + 2 {
+            return Err(format!("{} must be an integer", parameter.name()));
+        }
+        let value = value
+            .parse::<i32>()
+            .map_err(|_| format!("{} must be an integer", parameter.name()))?;
+        let (minimum, maximum) = parameter.bounds();
+        if !(minimum..=maximum).contains(&value) {
+            return Err(format!(
+                "{} must be between {minimum} and {maximum}",
+                parameter.name()
+            ));
+        }
+        return Ok(UciOption::SearchParameter(parameter, value));
     }
     Err(format!("unsupported option: {name}"))
 }
@@ -437,6 +477,7 @@ fn parse_go(tokens: &[&str], position: &Position) -> Result<SearchLimits, String
         soft_deadline,
         deadline,
         threads: 1,
+        tuning: SearchTuning::default(),
     })
 }
 
@@ -445,10 +486,10 @@ fn allocate_clock_budgets(remaining: u64, increment: u64, moves_to_go: Option<u6
         return (0, 0);
     }
 
-    let reserve = (remaining / 20).max(5).min(remaining.saturating_sub(1));
+    let reserve = (remaining / 10).max(50).min(remaining.saturating_sub(1));
     let usable = remaining.saturating_sub(reserve);
     let moves_to_go = moves_to_go.unwrap_or(30).max(1);
-    let soft = (remaining / moves_to_go)
+    let soft = (usable / moves_to_go)
         .saturating_add(increment.saturating_mul(3) / 4)
         .max(1)
         .min(usable);
@@ -525,10 +566,13 @@ fn write_line(line: &str) -> io::Result<()> {
 
 #[cfg(test)]
 mod tests {
-    use super::{format_info, move_to_uci, parse_go, parse_position, parse_setoption, UciOption};
+    use super::{
+        allocate_clock_budgets, format_info, move_to_uci, parse_go, parse_position,
+        parse_setoption, UciOption,
+    };
     use crate::{
         board::{PieceKind, Position},
-        search::{search_with_tablebases, SearchInfo, SearchLimits},
+        search::{search_with_tablebases, SearchInfo, SearchLimits, SearchParameter, SearchTuning},
     };
     use std::sync::atomic::AtomicBool;
     use std::time::Duration;
@@ -614,6 +658,15 @@ mod tests {
     }
 
     #[test]
+    fn clock_budgets_preserve_safety_reserve_for_time_control_overhead() {
+        for remaining in [100, 1_000, 10_000] {
+            let (_, hard) = allocate_clock_budgets(remaining, 100, None);
+            let reserve = (remaining / 10).max(50).min(remaining - 1);
+            assert!(hard <= remaining - reserve);
+        }
+    }
+
+    #[test]
     fn parses_and_validates_the_threads_option() {
         assert_eq!(
             parse_setoption(&["name", "Threads", "value", "4"]),
@@ -622,6 +675,35 @@ mod tests {
         assert!(parse_setoption(&["name", "Threads", "value", "0"]).is_err());
         assert!(parse_setoption(&["name", "Threads", "value", "65"]).is_err());
         assert!(parse_setoption(&["name", "Hash", "value", "64"]).is_err());
+    }
+
+    #[test]
+    fn parses_bounded_spsa_search_parameters() {
+        assert_eq!(
+            parse_setoption(&["name", "AspirationWindow", "value", "150"]),
+            Ok(UciOption::SearchParameter(
+                SearchParameter::AspirationWindow,
+                150
+            ))
+        );
+        assert_eq!(
+            parse_setoption(&["name", "NullMoveBaseReduction", "value", "3"]),
+            Ok(UciOption::SearchParameter(
+                SearchParameter::NullMoveBaseReduction,
+                3
+            ))
+        );
+        assert!(parse_setoption(&["name", "RazoringMargin", "value", "999"]).is_err());
+        assert!(parse_setoption(&["name", "LmrDeepReduction", "value", "two"]).is_err());
+
+        let mut tuning = SearchTuning::default();
+        tuning
+            .set_parameter(SearchParameter::ReverseFutilityMargin, 120)
+            .unwrap();
+        assert_eq!(
+            tuning.parameter(SearchParameter::ReverseFutilityMargin),
+            120
+        );
     }
 
     #[test]

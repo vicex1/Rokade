@@ -1,0 +1,124 @@
+Started: 2026-12-01T10:25:36.790282+00:00
+Command: /opt/homebrew/bin/fastchess -engine 'cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine' name=Candidate proto=uci nodes=2000 -engine cmd=/opt/homebrew/Cellar/stockfish/19/bin/stockfish name=Baseline proto=uci nodes=2000 -openings 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd' format=epd order=random -srand 20261201 -rounds 24 -games 2 -concurrency 1 -pgnout 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/current-quiet-checks-vs-stockfish-20261201.log.pgn' notation=uci append=false -config 'outname=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/current-quiet-checks-vs-stockfish-20261201.log.fastchess.json'
+
+Indexing opening suite...
+Started game 1 of 48 (Candidate vs Baseline)
+Finished game 1 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 2 of 48 (Baseline vs Candidate)
+Finished game 2 (Baseline vs Candidate): 1-0 {White mates}
+Started game 3 of 48 (Candidate vs Baseline)
+Finished game 3 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 4 of 48 (Baseline vs Candidate)
+Finished game 4 (Baseline vs Candidate): 1-0 {White mates}
+Started game 5 of 48 (Candidate vs Baseline)
+Finished game 5 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 6 of 48 (Baseline vs Candidate)
+Finished game 6 (Baseline vs Candidate): 1-0 {White mates}
+Started game 7 of 48 (Candidate vs Baseline)
+Finished game 7 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 8 of 48 (Baseline vs Candidate)
+Finished game 8 (Baseline vs Candidate): 1-0 {White mates}
+Started game 9 of 48 (Candidate vs Baseline)
+Finished game 9 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 10 of 48 (Baseline vs Candidate)
+Finished game 10 (Baseline vs Candidate): 1-0 {White mates}
+Started game 11 of 48 (Candidate vs Baseline)
+Finished game 11 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 12 of 48 (Baseline vs Candidate)
+Finished game 12 (Baseline vs Candidate): 1-0 {White mates}
+Started game 13 of 48 (Candidate vs Baseline)
+Finished game 13 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 14 of 48 (Baseline vs Candidate)
+Finished game 14 (Baseline vs Candidate): 1-0 {White mates}
+Started game 15 of 48 (Candidate vs Baseline)
+Finished game 15 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 16 of 48 (Baseline vs Candidate)
+Finished game 16 (Baseline vs Candidate): 1-0 {White mates}
+Started game 17 of 48 (Candidate vs Baseline)
+Finished game 17 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 18 of 48 (Baseline vs Candidate)
+Finished game 18 (Baseline vs Candidate): 1-0 {White mates}
+Started game 19 of 48 (Candidate vs Baseline)
+Finished game 19 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 20 of 48 (Baseline vs Candidate)
+Finished game 20 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 20, Wins: 0, Losses: 20, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [10, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 21 of 48 (Candidate vs Baseline)
+Finished game 21 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 22 of 48 (Baseline vs Candidate)
+Finished game 22 (Baseline vs Candidate): 1-0 {White mates}
+Started game 23 of 48 (Candidate vs Baseline)
+Finished game 23 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 24 of 48 (Baseline vs Candidate)
+Finished game 24 (Baseline vs Candidate): 1-0 {White mates}
+Started game 25 of 48 (Candidate vs Baseline)
+Finished game 25 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 26 of 48 (Baseline vs Candidate)
+Finished game 26 (Baseline vs Candidate): 1-0 {White mates}
+Started game 27 of 48 (Candidate vs Baseline)
+Finished game 27 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 28 of 48 (Baseline vs Candidate)
+Finished game 28 (Baseline vs Candidate): 1-0 {White mates}
+Started game 29 of 48 (Candidate vs Baseline)
+Finished game 29 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 30 of 48 (Baseline vs Candidate)
+Finished game 30 (Baseline vs Candidate): 1-0 {White mates}
+Started game 31 of 48 (Candidate vs Baseline)
+Finished game 31 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 32 of 48 (Baseline vs Candidate)
+Finished game 32 (Baseline vs Candidate): 1-0 {White mates}
+Started game 33 of 48 (Candidate vs Baseline)
+Finished game 33 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 34 of 48 (Baseline vs Candidate)
+Finished game 34 (Baseline vs Candidate): 1-0 {White mates}
+Started game 35 of 48 (Candidate vs Baseline)
+Finished game 35 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 36 of 48 (Baseline vs Candidate)
+Finished game 36 (Baseline vs Candidate): 1-0 {White mates}
+Started game 37 of 48 (Candidate vs Baseline)
+Finished game 37 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 38 of 48 (Baseline vs Candidate)
+Finished game 38 (Baseline vs Candidate): 1-0 {White mates}
+Started game 39 of 48 (Candidate vs Baseline)
+Finished game 39 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 40 of 48 (Baseline vs Candidate)
+Finished game 40 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 40, Wins: 0, Losses: 40, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [20, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 41 of 48 (Candidate vs Baseline)
+Finished game 41 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 42 of 48 (Baseline vs Candidate)
+Finished game 42 (Baseline vs Candidate): 1-0 {White mates}
+Started game 43 of 48 (Candidate vs Baseline)
+Finished game 43 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 44 of 48 (Baseline vs Candidate)
+Finished game 44 (Baseline vs Candidate): 1-0 {White mates}
+Started game 45 of 48 (Candidate vs Baseline)
+Finished game 45 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 46 of 48 (Baseline vs Candidate)
+Finished game 46 (Baseline vs Candidate): 1-0 {White mates}
+Started game 47 of 48 (Candidate vs Baseline)
+Finished game 47 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 48 of 48 (Baseline vs Candidate)
+Finished game 48 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 48, Wins: 0, Losses: 48, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [24, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Finished match
+Total Time: 00:00:19 (hours:minutes:seconds)
+

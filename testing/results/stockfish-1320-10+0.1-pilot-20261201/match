@@ -1,0 +1,1098 @@
+Started: 2026-12-01T11:45:07.583784+00:00
+Command: /opt/homebrew/bin/fastchess -engine 'cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine' name=Candidate proto=uci -engine cmd=/opt/homebrew/Cellar/stockfish/19/bin/stockfish name=Baseline proto=uci option.UCI_LimitStrength=true option.UCI_Elo=1320 -each tc=10+0.1 -openings 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd' format=epd order=random -srand 20261203 -rounds 10 -games 2 -concurrency 1 -pgnout 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1320-10+0.1-pilot-20261201/match.pgn' notation=uci append=false -config 'outname=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1320-10+0.1-pilot-20261201/match.fastchess.json'
+
+Indexing opening suite...
+Started game 1 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move f6e4 from Baseline
+Info; info depth 11 seldepth 15 multipv 1 score cp -23 nodes 56501 nps 346631 hashfull 16 tbhits 0 time 163 pv d7d6 d1d3 b8d7
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4
+Warning; Bestmove does not match beginning of last PV - move e4c3 from Baseline
+Info; info depth 12 seldepth 25 multipv 1 score cp 29 nodes 113639 nps 335218 hashfull 33 tbhits 0 time 339 pv d7d6 e5c4 e4c3 b2c3 b8d7 a2a4 e7e5 d4e5 d6e5 f4e3 e5e4 f2f3 d7f6 d1d8 f8d8 e3d4 f6d5 d4g7 g8g7
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5
+Warning; Bestmove does not match beginning of last PV - move b8d7 from Baseline
+Info; info depth 12 seldepth 18 multipv 1 score cp 28 nodes 99443 nps 329281 hashfull 28 tbhits 0 time 302 pv c8e6 c4b2 b8d7 d1d2 d7f6 a4a5 e6g8 f1b1 d8c7 f4h6 g7h6 d2h6
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4
+Warning; Bestmove does not match beginning of last PV - move e7e5 from Baseline
+Info; info depth 13 seldepth 18 multipv 1 score cp 104 nodes 140133 nps 363038 hashfull 44 tbhits 0 time 386 pv f5e4 a4a5 d6d5 c4e5 d7e5 d4e5 d8c7 d1d4 c8g4 c3c4 g6g5 f4g5 g7e5 d4d2 e5a1 f1a1
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4
+Warning; Bestmove does not match beginning of last PV - move d8c7 from Baseline
+Info; info depth 13 seldepth 18 multipv 1 score cp 16 nodes 208737 nps 353791 hashfull 60 tbhits 0 time 590 pv f5f4 e3c1 d7b6 c4b2
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3
+Warning; Bestmove does not match beginning of last PV - move c7b6 from Baseline
+Info; info depth 14 seldepth 22 multipv 1 score cp -1 nodes 119906 nps 343570 hashfull 39 tbhits 0 time 349 pv a7b6 f4e5 d6e5 d4e5 f8e8 a1b1 c7e5 e3d4 e5e7 e4f5 c8f5 d1d2 h8g8 f1e1
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6
+Warning; Bestmove does not match beginning of last PV - move b6d8 from Baseline
+Info; info depth 14 seldepth 16 multipv 1 score cp -56 nodes 182732 nps 390452 hashfull 58 tbhits 0 time 468 pv b6c7 f4e5 d6e5 d4e5 g7e5 a5a6 b7a6 e4f5 f8f5 f1e1 c8b7
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5
+Warning; Bestmove does not match beginning of last PV - move f8e8 from Baseline
+Info; info depth 14 seldepth 18 multipv 1 score cp -81 nodes 136231 nps 316081 hashfull 36 tbhits 0 time 431 pv d6e5 d4d5 c6d5 d1d5 d8e8 e4f5 g6f5 a1b1 f8f7 a5a6 c8e6 d5d6
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5 b6d8 f4e5
+Warning; Bestmove does not match beginning of last PV - move c8f5 from Baseline
+Info; info depth 13 seldepth 16 multipv 1 score cp -261 nodes 197077 nps 301802 hashfull 77 tbhits 0 time 653 pv g7f8 f4e5 h8g8 f1f6 f8g7 f6f4 g7f8 d1e2 f8d6 f4e4 c8f5 e4e3 d6e5 e3e5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5 b6d8 f4e5 f8e8 e5d6 f5e4 e3f4
+Warning; Bestmove does not match beginning of last PV - move f5c8 from Baseline
+Info; info depth 16 seldepth 26 multipv 1 score cp -348 nodes 358776 nps 315546 hashfull 136 tbhits 0 time 1137 pv g6g5 f4g3 f5g6 c3c4 d8d7 c2c3 b7b6 a5b6 a7b6 a1a8 e8a8 d1b3 c6c5 b3b6 c5d4 c3d4 d7g4 g3e5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5 b6d8 f4e5 f8e8 e5d6 f5e4 e3f4 c8f5 g3g4
+Warning; Bestmove does not match beginning of last PV - move h8g8 from Baseline
+Info; info depth 11 seldepth 14 multipv 1 score cp -233 nodes 44219 nps 304958 hashfull 15 tbhits 0 time 145 pv c8f5 d1e2 d8d7 e2e3 a8d8
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5 b6d8 f4e5 f8e8 e5d6 f5e4 e3f4 c8f5 g3g4 f5c8 g4g5
+Warning; Bestmove does not match beginning of last PV - move g7f8 from Baseline
+Info; info depth 14 seldepth 25 multipv 1 score cp -300 nodes 155029 nps 306381 hashfull 55 tbhits 0 time 506 pv a8b8 f1e1 c8f5 e1e3 g7f8 b1b3 g8h8 b3b4 b7b5 a5b6 a7b6
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5 b6d8 f4e5 f8e8 e5d6 f5e4 e3f4 c8f5 g3g4 f5c8 g4g5 h8g8 d1b1
+Warning; Bestmove does not match beginning of last PV - move d8d6 from Baseline
+Info; info depth 14 seldepth 19 multipv 1 score cp -224 nodes 135160 nps 366287 hashfull 48 tbhits 0 time 369 pv e6d6 a1e1 c8f5 g2e4 d8d7 e4f5 g6f5 e1e5 a8f8 f1f4 f8f7 b4c4 d6d5 c4e2 d5e5 e2e5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5 b6d8 f4e5 f8e8 e5d6 f5e4 e3f4 c8f5 g3g4 f5c8 g4g5 h8g8 d1b1 g7f8 b1b4 e8e6 h2h4 f8d6 f4d6
+Warning; Bestmove does not match beginning of last PV - move a8c8 from Baseline
+Info; info depth 10 seldepth 13 multipv 1 score cp -283 nodes 14277 nps 419911 hashfull 3 tbhits 0 time 34 pv b5d3 c2d3 a8b8 f2f4 b7b6 g1f2
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5 b6d8 f4e5 f8e8 e5d6 f5e4 e3f4 c8f5 g3g4 f5c8 g4g5 h8g8 d1b1 g7f8 b1b4 e8e6 h2h4 f8d6 f4d6 d8d6 b4d6 e6d6 g2e4 c8g4 a1b1 g4e2 f1f2 e2b5 e4d3
+Warning; Bestmove does not match beginning of last PV - move g8f7 from Baseline
+Info; info depth 10 seldepth 17 multipv 1 score cp -40 nodes 48423 nps 484230 hashfull 10 tbhits 0 time 100 pv b5d3 c2d3 c8c7 a5a6 b7b6 b1e1 g8f7 g1f2 c7d7 e1e5 f7f6
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; b1c3 c7c6 c1f4 f6e4 f3e5 e4c3 b2c3 d7d6 e5c4 g8h8 a2a4 b8d7 e2e4 e7e5 f4e3 d8c7 f2f4 d7b6 c4b6 c7b6 a4a5 b6d8 f4e5 f8e8 e5d6 f5e4 e3f4 c8f5 g3g4 f5c8 g4g5 h8g8 d1b1 g7f8 b1b4 e8e6 h2h4 f8d6 f4d6 d8d6 b4d6 e6d6 g2e4 c8g4 a1b1 g4e2 f1f2 e2b5 e4d3 a8c8 f2f6 d6f6 g5f6
+Finished game 1 (Candidate vs Baseline): 0-1 {White loses on time (3ms overrun)}
+Started game 2 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move b2b3 from Baseline
+Info; info depth 11 seldepth 13 multipv 1 score cp 139 nodes 69491 nps 306127 hashfull 19 tbhits 0 time 227 pv c4d5 f6d5 d1b3 b8c6 b1c3 e7e6 f1d1 f5f4 c1f4 d5f4 g3f4 f8f4
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5
+Warning; Bestmove does not match beginning of last PV - move e2e3 from Baseline
+Info; info depth 13 seldepth 25 multipv 1 score cp 174 nodes 365835 nps 260566 hashfull 121 tbhits 0 time 1404 pv a1c1 f8d8 d1c2 e4d2 f3d2 d5f7 g2c6 b7c6 c2c6 c8e6 c6c7 e6d5 d2f3 f7e6 f3e5 g7e5 c7e5 e6e5 d4e5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6
+Warning; Bestmove does not match beginning of last PV - move d1c1 from Baseline
+Info; info depth 13 seldepth 26 multipv 1 score cp 260 nodes 106643 nps 296230 hashfull 33 tbhits 0 time 360 pv d2e4 f5e4 f3d2 e7e5 d2e4 d5f7 d4d5 c6b4 d5d6 f8d8 a2a3 b4c6 a1c1 c8f5 h2h4 g8h7 g3g4 f5e4 g2e4 d8d6 d1e2 f7b3 h4h5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5
+Warning; Bestmove does not match beginning of last PV - move g3g4 from Baseline
+Info; info depth 13 seldepth 18 multipv 1 score cp 418 nodes 149030 nps 270471 hashfull 50 tbhits 0 time 551 pv a1d1 d5h5 g2e4 e6h3 e4d5 a5a4 f1e1 h3g4 d1d2 a8d8 d5g8 d8g8 e3e4
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8
+Warning; Bestmove does not match beginning of last PV - move f1d1 from Baseline
+Info; info depth 13 seldepth 27 multipv 1 score cp 530 nodes 94316 nps 250840 hashfull 36 tbhits 0 time 376 pv a1d1 d5e6 h4g5 a5a4 b3a4 f7e8 d1d5 f8f7 a2a3 g8f8 b2c3 b7b6 g4h5 f7f5 d5f5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7
+Warning; Bestmove does not match beginning of last PV - move d1d2 from Baseline
+Info; info depth 13 seldepth 14 multipv 1 score cp 518 nodes 87846 nps 279764 hashfull 33 tbhits 0 time 314 pv h4g5 c6b4 d1d4 b4d3 d4e4 e6c6 e4e7 c6c2 b2f6 c2f2 g1h2
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6
+Warning; Bestmove does not match beginning of last PV - move g3h2 from Baseline
+Info; info depth 10 seldepth 17 multipv 1 score cp 51 nodes 50254 nps 448696 hashfull 12 tbhits 0 time 112 pv g2e4 e7e4 g3c7 e4f3 c7b7 g8g6
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4
+Warning; Bestmove does not match beginning of last PV - move g2h1 from Baseline
+Info; info depth 7 seldepth 8 multipv 1 score cp 248 nodes 11322 nps 404357 hashfull 3 tbhits 0 time 28 pv b2d4 c6d4 d2d4
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6
+Warning; Bestmove does not match beginning of last PV - move b2c3 from Baseline
+Info; info depth 9 seldepth 12 multipv 1 score cp 262 nodes 29027 nps 446569 hashfull 8 tbhits 0 time 65 pv c1d1 g6d6 d2d6 c7d6 d1d6 c6b4 b2f6 e7c7 f6g5 c7c1 g1g2
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8
+Warning; Bestmove does not match beginning of last PV - move c3b2 from Baseline
+Info; info depth 9 seldepth 19 multipv 1 score cp 123 nodes 43269 nps 412085 hashfull 12 tbhits 0 time 105 pv c1d1 c6e5 h2e5 e7e5 c3e5 e8e5 d2d8 g8g7 d1d7 g6d6 d7d6 c7d6 d8d6
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8
+Warning; Bestmove does not match beginning of last PV - move c1d1 from Baseline
+Info; info depth 9 seldepth 15 multipv 1 score cp 265 nodes 27354 nps 329566 hashfull 13 tbhits 0 time 83 pv h1g2 a5a4 b3a4
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5
+Warning; Bestmove does not match beginning of last PV - move d1c1 from Baseline
+Info; info depth 10 seldepth 10 multipv 1 score cp 563 nodes 26604 nps 429096 hashfull 3 tbhits 0 time 62 pv d2d7 e7f8 h2c7 a4b3 a2b3 f7b3 d1d6 g6d6 d7d6
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4
+Warning; Bestmove does not match beginning of last PV - move f2f3 from Baseline
+Info; info depth 11 seldepth 17 multipv 1 score cp -6 nodes 45289 nps 476726 hashfull 10 tbhits 0 time 95 pv a2b3 f7b3 h1g2 b3c4 g2f1 c6a5 c1d1 c4f1
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3
+Warning; Bestmove does not match beginning of last PV - move a2b3 from Baseline
+Info; info depth 11 seldepth 24 multipv 1 score cp -125 nodes 57733 nps 427651 hashfull 19 tbhits 0 time 135 pv h1f3 e7e3 h2f2 e3f2 d2f2 c6b4 f3e2 g6e6 c1c7 e6e2 f2f7 e2e1 g1g2 e8e2 g2f3 e2e3 f3g2
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3
+Warning; Bestmove does not match beginning of last PV - move d2f2 from Baseline
+Info; info depth 10 seldepth 11 multipv 1 score cp -50 nodes 22682 nps 190605 hashfull 10 tbhits 0 time 119 pv g1f2 g6d6 d2d6 c7d6 h1f3 c6e5 f3e2 e8f8
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2
+Warning; Bestmove does not match beginning of last PV - move h1f3 from Baseline
+Info; info depth 10 seldepth 17 multipv 1 score cp -62 nodes 52242 nps 450362 hashfull 13 tbhits 0 time 116 pv f2f3 b3c4 f3f6 g6f6 b2f6 c6b4 f6g5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3
+Warning; Bestmove does not match beginning of last PV - move f3g2 from Baseline
+Info; info depth 9 seldepth 11 multipv 1 score cp -104 nodes 66856 nps 552528 hashfull 15 tbhits 0 time 121 pv b2c3 g6d6 f3c6 d6c6 f2f5 e8e3 c3e5 e3h3 f5g5 g8f8
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4
+Warning; Bestmove does not match beginning of last PV - move b2a3 from Baseline
+Info; info depth 10 seldepth 14 multipv 1 score cp -301 nodes 48453 nps 479732 hashfull 20 tbhits 0 time 101 pv c1d1 b4d3 b2c3 g6d6 c3a5 c7c5 g2e4 b5b4 a5c7
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4 f3g2 c6b4 f2f6 e8e6 f6g6 e6g6
+Warning; Bestmove does not match beginning of last PV - move c1b1 from Baseline
+Info; info depth 10 seldepth 13 multipv 1 score cp -235 nodes 18964 nps 474100 hashfull 25 tbhits 0 time 40 pv g2f1 c4f1 c1c5 b4d3 c5c8 g8h7 g1f1 g6f6 f1g1
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4 f3g2 c6b4 f2f6 e8e6 f6g6 e6g6 b2a3 c7c5
+Warning; Bestmove does not match beginning of last PV - move f1d3 from Baseline
+Info; info depth 11 seldepth 21 multipv 1 score cp -264 nodes 40219 nps 297918 hashfull 64 tbhits 0 time 135 pv a3c1 b4b3 c1e3 g6b6 e3g5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4 f3g2 c6b4 f2f6 e8e6 f6g6 e6g6 b2a3 c7c5 c1b1 b4d3 g2f1 b5b4
+Warning; Bestmove does not match beginning of last PV - move b4a3 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp -635 nodes 15793 nps 544586 hashfull 26 tbhits 0 time 29 pv b4c5 g6e6 g1f2 g8h7 c5a3 b1e4 a3b2 e6e8
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4 f3g2 c6b4 f2f6 e8e6 f6g6 e6g6 b2a3 c7c5 c1b1 b4d3 g2f1 b5b4 f1d3 c4d3 a3b4 d3b1
+Warning; Bestmove does not match beginning of last PV - move f2f3 from Baseline
+Info; info depth 13 seldepth 17 multipv 1 score cp -795 nodes 39244 nps 754692 hashfull 88 tbhits 0 time 52 pv a3c1 e6e2 f2f3 c3c2 c1g5 e2e1 f3f2 e1d1 g5e3 d3f1
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4 f3g2 c6b4 f2f6 e8e6 f6g6 e6g6 b2a3 c7c5 c1b1 b4d3 g2f1 b5b4 f1d3 c4d3 a3b4 d3b1 b4a3 c5c4 a3e7 c4c3 e7a3 g6e6 g1f2 b1d3
+Warning; Bestmove does not match beginning of last PV - move c5g1 from Baseline
+Info; info depth 13 seldepth 16 multipv 1 score cp -787 nodes 34017 nps 680340 hashfull 37 tbhits 0 time 50 pv c5e3 e6e5 f3f2 e5d5 e3c1 g8h7 c1e3 h7h6 e3g5 h6g5
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4 f3g2 c6b4 f2f6 e8e6 f6g6 e6g6 b2a3 c7c5 c1b1 b4d3 g2f1 b5b4 f1d3 c4d3 a3b4 d3b1 b4a3 c5c4 a3e7 c4c3 e7a3 g6e6 g1f2 b1d3 f2f3 d3f1 a3c5 f1h3
+Warning; Bestmove does not match beginning of last PV - move g1c5 from Baseline
+Info; info depth 14 seldepth 38 multipv 1 score cp -1329 nodes 32768 nps 595781 hashfull 91 tbhits 0 time 55 pv g1e3 e6e3 f3e3 c2c1q e3d4 h3f1 d4d5 h4h3 d5d6 c1c4 d6d7 c4d4 d7c8 g8f7 c8b7 h3h2 b7c8 h2h1q c8c7 d4f4 c7d7 h1d5 d7c8
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4 f3g2 c6b4 f2f6 e8e6 f6g6 e6g6 b2a3 c7c5 c1b1 b4d3 g2f1 b5b4 f1d3 c4d3 a3b4 d3b1 b4a3 c5c4 a3e7 c4c3 e7a3 g6e6 g1f2 b1d3 f2f3 d3f1 a3c5 f1h3 c5g1 c3c2
+Warning; Bestmove does not match beginning of last PV - move c5e3 from Baseline
+Info; info depth 1 seldepth 3 multipv 1 score mate -1 nodes 46 nps 46000 hashfull 18 tbhits 0 time 1 pv c5g1 c1f4
+Position; fen rnbq1rk1/ppppp1bp/5np1/5p2/3P4/5NP1/PPP1PPBP/RNBQ1RK1 w - - 0 1
+Moves; c2c4 d7d5 b2b3 f6e4 c4d5 d8d5 c1b2 b8c6 b1d2 h7h6 e2e3 a7a5 d1c1 e7e5 f3e5 g7e5 d2e4 f5e4 d4e5 c8f5 e5e6 g8h7 h2h3 f5e6 c1c3 f8g8 g3g4 h6h5 c3f6 a8f8 f6h4 e6f7 f1d1 d5e6 d1d2 g6g5 h4g3 e6e7 a1c1 h5h4 g3h2 g8g6 g2h1 f8e8 b2c3 h7g8 c3b2 b7b5 c1d1 a5a4 d1c1 a4b3 f2f3 e4f3 a2b3 e7e3 h2f2 e3f2 d2f2 f7b3 h1f3 b3c4 f3g2 c6b4 f2f6 e8e6 f6g6 e6g6 b2a3 c7c5 c1b1 b4d3 g2f1 b5b4 f1d3 c4d3 a3b4 d3b1 b4a3 c5c4 a3e7 c4c3 e7a3 g6e6 g1f2 b1d3 f2f3 d3f1 a3c5 f1h3 c5g1 c3c2 g1c5 c2c1q
+Finished game 2 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 3 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move b8c6 from Baseline
+Info; info depth 13 seldepth 19 multipv 1 score cp -21 nodes 145183 nps 310220 hashfull 41 tbhits 0 time 468 pv a7a5 g1f3 b8c6 e1g1 f8c5 d2d4 e5d4 c3b5 e8g8 c1g5 f7f6 g5f4
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4
+Warning; Bestmove does not match beginning of last PV - move a7a5 from Baseline
+Info; info depth 13 seldepth 13 multipv 1 score cp 62 nodes 160040 nps 287324 hashfull 50 tbhits 0 time 557 pv c6c5 d2d3 a7a5 g1f3 f8d6 d1c2 e8g8 c3e4 d8e7 c1g5 f7f6 g5e3
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4
+Warning; Bestmove does not match beginning of last PV - move f8d6 from Baseline
+Info; info depth 13 seldepth 25 multipv 1 score cp 48 nodes 253422 nps 288964 hashfull 82 tbhits 0 time 877 pv c8b7 f3e5 f8b4 e1g1 c6c5 d2d3 h7h6 e5c4 e8g8 e2e4 f7f5 c4e3
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3
+Warning; Bestmove does not match beginning of last PV - move b6d7 from Baseline
+Info; info depth 13 seldepth 26 multipv 1 score cp 36 nodes 136854 nps 351809 hashfull 34 tbhits 0 time 389 pv e5d4 d1d4 e8g8 c1f4 c6c5 d4d2 a8b8 f4d6 c7d6 e1g1 c8b7 c3b5 b6d5 f3g5 d8e7 e2e4 d5f6 b5d6
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4
+Warning; Bestmove does not match beginning of last PV - move e5d4 from Baseline
+Info; info depth 12 seldepth 22 multipv 1 score cp 146 nodes 73306 nps 306719 hashfull 27 tbhits 0 time 239 pv c8a6 c1g5 f7f6 d4e5 d6e5 g5e3 d8e7 d1c2 e5c3 b2c3 a8b8
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4
+Warning; Bestmove does not match beginning of last PV - move e5g4 from Baseline
+Info; info depth 15 seldepth 15 multipv 1 score cp 142 nodes 264440 nps 367788 hashfull 73 tbhits 0 time 719 pv d6c5 f4e5 d8d4 d1d4 c5d4 c1f4 c8g4 c3e2 d4b2 a1b1 b2a3 e2d4 a3b4 e1f2
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4
+Warning; Bestmove does not match beginning of last PV - move h7h6 from Baseline
+Info; info depth 14 seldepth 16 multipv 1 score cp 631 nodes 82511 nps 253101 hashfull 27 tbhits 0 time 326 pv c8b7 h1f1 e8c8 c1d2 b7e4 a1c1 c5b6 f4f5 h8e8 d2f4
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2
+Warning; Bestmove does not match beginning of last PV - move c8b7 from Baseline
+Info; info depth 15 seldepth 23 multipv 1 score cp 664 nodes 325537 nps 247745 hashfull 136 tbhits 0 time 1314 pv e8g8 h4h5 d7d5 h1h4 d5g2 f4f5 g2f2 e1d2
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5
+Warning; Bestmove does not match beginning of last PV - move e8g8 from Baseline
+Info; info depth 14 seldepth 42 multipv 1 score cp 610 nodes 201251 nps 280684 hashfull 83 tbhits 0 time 717 pv a8d8 e5e6 d7d5 f4f5 e8g8 c1d2 g4h2 d1b3 h2f1 b3d5 d8d5 e1f1
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1
+Warning; Bestmove does not match beginning of last PV - move g4h2 from Baseline
+Info; info depth 14 seldepth 20 multipv 1 score cp 750 nodes 186086 nps 281096 hashfull 73 tbhits 0 time 662 pv a8d8 d2d3 c5d4 d3d4 d7d4 e2d4 d8d4 c1d2 d4c4 b2b3 c4e4 e1d1 f8d8 d1c1 e4e2 d2c3
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2
+Warning; Bestmove does not match beginning of last PV - move h2g4 from Baseline
+Info; info depth 12 seldepth 17 multipv 1 score cp 772 nodes 120845 nps 253343 hashfull 46 tbhits 0 time 477 pv d7h3 b2b3 c5b4 e2c3 h2g4 c1a3 g4f2 a3b4 a5b4
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2
+Warning; Bestmove does not match beginning of last PV - move d7f5 from Baseline
+Info; info depth 15 seldepth 31 multipv 1 score cp 674 nodes 235595 nps 236778 hashfull 93 tbhits 0 time 995 pv d7e6 c2b4 a5b4 c3d1 b7a6 d1e3 g4e3 d2e3 a8d8 c1d2 a6f1 e1f1 e6d5 d2e1 d5h1 f1f2 h1h2 f2f3 h2b2 a1c1 b2a2
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2 h2g4 f2f1 c5b4 e2c3 f8e8 d4c2
+Warning; Bestmove does not match beginning of last PV - move f5c8 from Baseline
+Info; info depth 14 seldepth 27 multipv 1 score cp 648 nodes 92589 nps 289340 hashfull 35 tbhits 0 time 320 pv f5g6 d2e2 a8d8 c1e3 b7a6 f4f5 a6e2 f5g6 e2f1 e1f1 g4e3 f1e2 e3g4 g6f7 g8f7 a1f1 f7g8 d4c6 g4e5
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2 h2g4 f2f1 c5b4 e2c3 f8e8 d4c2 d7f5 c2d4
+Warning; Bestmove does not match beginning of last PV - move h6h5 from Baseline
+Info; info depth 12 seldepth 18 multipv 1 score cp 653 nodes 35799 nps 284119 hashfull 14 tbhits 0 time 126 pv b7a6 e2e4 c8d7 c1d2 a8d8 c3b5 a6b5 a4b5 d7d4 e4d4 d8d4 e1c1
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2 h2g4 f2f1 c5b4 e2c3 f8e8 d4c2 d7f5 c2d4 f5c8 d2e2
+Warning; Bestmove does not match beginning of last PV - move g4h2 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp 419 nodes 45830 nps 291910 hashfull 20 tbhits 0 time 157 pv c8f5 c1d2 f5c2 a1c1 c2b2 b5d6 e8e7 e1d1 a8d8 c1c2 b2a1 c2c1
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2 h2g4 f2f1 c5b4 e2c3 f8e8 d4c2 d7f5 c2d4 f5c8 d2e2 h6h5 e2c4 c7c5 d4b5
+Warning; Bestmove does not match beginning of last PV - move d7c8 from Baseline
+Info; info depth 11 seldepth 14 multipv 1 score cp 508 nodes 31247 nps 459514 hashfull 8 tbhits 0 time 68 pv b7c6 b5e2 h2f1 e2f1 e8d8 c1e3 d7g4 f1f2 d8d3 e3c5 d3g3 a1d1
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2 h2g4 f2f1 c5b4 e2c3 f8e8 d4c2 d7f5 c2d4 f5c8 d2e2 h6h5 e2c4 c7c5 d4b5 g4h2 b5d6 c8d7 d6e8 a8e8 c4b5 b4c3 b2c3
+Warning; Bestmove does not match beginning of last PV - move e8d8 from Baseline
+Info; info depth 10 seldepth 12 multipv 1 score cp 437 nodes 44445 nps 276055 hashfull 13 tbhits 0 time 161 pv h2g4 c3c4 c8c6 f2c2 c6e4 c2e2 e4h1 e1d2 a6c4 e2e1
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2 h2g4 f2f1 c5b4 e2c3 f8e8 d4c2 d7f5 c2d4 f5c8 d2e2 h6h5 e2c4 c7c5 d4b5 g4h2 b5d6 c8d7 d6e8 a8e8 c4b5 b4c3 b2c3 d7c8 f1f2 b7a6 b5a5
+Warning; Bestmove does not match beginning of last PV - move c8e6 from Baseline
+Info; info depth 8 seldepth 23 multipv 1 score cp -259 nodes 22824 nps 374163 hashfull 11 tbhits 0 time 61 pv c8b7 a1d1 d5d1 e1d1 b7b1 e3c1 b1b3 h2c2
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2 h2g4 f2f1 c5b4 e2c3 f8e8 d4c2 d7f5 c2d4 f5c8 d2e2 h6h5 e2c4 c7c5 d4b5 g4h2 b5d6 c8d7 d6e8 a8e8 c4b5 b4c3 b2c3 d7c8 f1f2 b7a6 b5a5 e8d8 f2h2 d8d5 c1e3
+Warning; Bestmove does not match beginning of last PV - move e6h3 from Baseline
+Info; info depth 12 seldepth 17 multipv 1 score cp -496 nodes 52582 nps 395353 hashfull 16 tbhits 0 time 133 pv d5d2 e3d2 e6c4 e1c1 g8h7 d1e1 g7g6 c1b2 a6c8 a5b5 c4d5 b2c1 d5a2 b5b2 a2a4
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a2a4 b8c6 g2c6 b7c6 h2h4 a7a5 g1f3 f8d6 d2d4 b6d7 e2e4 e5d4 f3d4 d7e5 f2f4 e5g4 d4c6 d8d7 c6d4 d6c5 c3e2 h7h6 e4e5 c8b7 h1f1 e8g8 d1d2 g4h2 f1f2 h2g4 f2f1 c5b4 e2c3 f8e8 d4c2 d7f5 c2d4 f5c8 d2e2 h6h5 e2c4 c7c5 d4b5 g4h2 b5d6 c8d7 d6e8 a8e8 c4b5 b4c3 b2c3 d7c8 f1f2 b7a6 b5a5 e8d8 f2h2 d8d5 c1e3 c8e6 h2d2
+Finished game 3 (Candidate vs Baseline): 1-0 {White mates}
+Started game 4 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move a2a4 from Baseline
+Info; info depth 13 seldepth 23 multipv 1 score cp 18 nodes 65479 nps 320975 hashfull 22 tbhits 0 time 204 pv e1g1 f8e7 a2a3 e8g8 b2b4 f8e8 d2d3 e7f8 c1g5 d8d7 b4b5 c6d4 a3a4
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6
+Warning; Bestmove does not match beginning of last PV - move e1g1 from Baseline
+Info; info depth 13 seldepth 19 multipv 1 score cp 49 nodes 120219 nps 361018 hashfull 26 tbhits 0 time 333 pv a4a5 c6a5 f3e5 e8g8 e5d3 d8e7 d3b4 e7b4
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4
+Warning; Bestmove does not match beginning of last PV - move d2d3 from Baseline
+Info; info depth 11 seldepth 14 multipv 1 score cp 162 nodes 128023 nps 290961 hashfull 41 tbhits 0 time 440 pv a4a5 c6a5 f3e5 h5h4 d2d4 e8g8
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5
+Warning; Bestmove does not match beginning of last PV - move c1e3 from Baseline
+Info; info depth 14 seldepth 24 multipv 1 score cp 32 nodes 266169 nps 231854 hashfull 91 tbhits 0 time 1148 pv c3b5 d8e7 d3d4 e5e4 c1g5 f7f6 f3h4 e8f7 g5f4
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5
+Warning; Bestmove does not match beginning of last PV - move f3g5 from Baseline
+Info; info depth 13 seldepth 16 multipv 1 score cp 278 nodes 183250 nps 257735 hashfull 60 tbhits 0 time 711 pv a1c1 e6d5 f3e5 d5g2 g1g2 d8d5 e5f3 e8c8 e3b6 c7b6
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5 c1e3 f7f5 c3b5 c8e6
+Warning; Bestmove does not match beginning of last PV - move a1c1 from Baseline
+Info; info depth 13 seldepth 17 multipv 1 score cp 496 nodes 91051 nps 232272 hashfull 35 tbhits 0 time 392 pv d1b3 e6g6 g2f3 e8d7 f3h5 g6f6 e3g5 d8h8 h5f3 f6e6 h2h4 g7g6 f1d1
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5 c1e3 f7f5 c3b5 c8e6 f3g5 h8h6 g5e6 h6e6
+Warning; Bestmove does not match beginning of last PV - move f2f4 from Baseline
+Info; info depth 14 seldepth 20 multipv 1 score cp 399 nodes 215808 nps 255696 hashfull 83 tbhits 0 time 844 pv d1b3 d8d7 f1d1 e8f8 d3d4 d7f7 d4d5 e6e7 e3g5 e7e8 e2e4 c6d4 b5d4 e5d4 d1d4
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5 c1e3 f7f5 c3b5 c8e6 f3g5 h8h6 g5e6 h6e6 a1c1 a8c8
+Warning; Bestmove does not match beginning of last PV - move d1c1 from Baseline
+Info; info depth 14 seldepth 23 multipv 1 score cp 291 nodes 114568 nps 350360 hashfull 32 tbhits 0 time 327 pv d1b3 d8d7 g2c6 b7c6 c5e5 e8e7 b5a7 e6e5 a7c8 d7c8 f4e5 e3f1 b3a3 e7d7 g1f1
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5 c1e3 f7f5 c3b5 c8e6 f3g5 h8h6 g5e6 h6e6 a1c1 a8c8 f2f4 b6d5 e3c5 b4c5 c1c5 d5e3
+Warning; Bestmove does not match beginning of last PV - move c1c4 from Baseline
+Info; info depth 11 seldepth 16 multipv 1 score cp 116 nodes 109527 nps 298438 hashfull 29 tbhits 0 time 367 pv g1f1 e5f4 c1c4 d8f6 g3f4 e8f8 g2c6 e6c6
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5 c1e3 f7f5 c3b5 c8e6 f3g5 h8h6 g5e6 h6e6 a1c1 a8c8 f2f4 b6d5 e3c5 b4c5 c1c5 d5e3 d1c1 e3f1
+Warning; Bestmove does not match beginning of last PV - move g2c6 from Baseline
+Info; info depth 12 seldepth 26 multipv 1 score cp 180 nodes 140799 nps 344251 hashfull 41 tbhits 0 time 409 pv g1f1 e8d7 g2d5 e6e7 d5c6 b7c6 b5a7 e5f4 a7c6 e7e6 c6d4 e6e5 c5e5 f6e5 c4f7 d7d6 d4f5 d6c6
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5 c1e3 f7f5 c3b5 c8e6 f3g5 h8h6 g5e6 h6e6 a1c1 a8c8 f2f4 b6d5 e3c5 b4c5 c1c5 d5e3 d1c1 e3f1 c1c4 d8f6
+Warning; Bestmove does not match beginning of last PV - move c5c6 from Baseline
+Info; info depth 11 seldepth 20 multipv 1 score cp -208 nodes 208605 nps 393594 hashfull 59 tbhits 0 time 530 pv g1f1 c6c5 c4c5 e5f4 g3f4 b7b6 c5c4 c7c6 b5d4 e8d7 d4f3 d7c7 f3e5
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5 c1e3 f7f5 c3b5 c8e6 f3g5 h8h6 g5e6 h6e6 a1c1 a8c8 f2f4 b6d5 e3c5 b4c5 c1c5 d5e3 d1c1 e3f1 c1c4 d8f6 g2c6 e6c6
+Warning; Bestmove does not match beginning of last PV - move f4e5 from Baseline
+Info; info depth 12 seldepth 17 multipv 1 score cp -262 nodes 124857 nps 390178 hashfull 36 tbhits 0 time 320 pv b5a7 c8d8 g1f1 e5f4 a7c6 d8d6 c6a5 f4g3 h2g3 f6b2 c4g8 e8e7 a5c4 b2a1 f1f2
+Position; fen rnbqkb1r/ppp2ppp/1n6/4p3/8/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g1f3 b8c6 a2a4 f8b4 e1g1 h7h5 d2d3 a7a5 c1e3 f7f5 c3b5 c8e6 f3g5 h8h6 g5e6 h6e6 a1c1 a8c8 f2f4 b6d5 e3c5 b4c5 c1c5 d5e3 d1c1 e3f1 c1c4 d8f6 g2c6 e6c6 c5c6 b7c6
+Finished game 4 (Baseline vs Candidate): 0-1 {White loses on time (1ms overrun)}
+Started game 5 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move d5c4 from Baseline
+Info; info depth 12 seldepth 17 multipv 1 score cp 12 nodes 98943 nps 319170 hashfull 32 tbhits 0 time 310 pv b8c6 d3d4 b7b6 b1c3 c6b4 f3e5 c8a6 c4d5 e6d5 c1f4 c7c6
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4
+Warning; Bestmove does not match beginning of last PV - move b8a6 from Baseline
+Info; info depth 13 seldepth 17 multipv 1 score cp 21 nodes 275575 nps 329635 hashfull 98 tbhits 0 time 836 pv f6d7 b1c3 b8a6 d1c2 f7f6 f1d1 d8e8 c3b5 e8g6 c2g6 h7g6 c1d2 c7c6 d2a5 c6b5 a4b5
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4
+Warning; Bestmove does not match beginning of last PV - move d8d1 from Baseline
+Info; info depth 12 seldepth 21 multipv 1 score cp 41 nodes 125945 nps 337654 hashfull 36 tbhits 0 time 373 pv f6d7 d1c2 c7c6 c1e3 a6b4 c2b1 e6e5 g2h3 d8c7 f3g5 g7g6
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4 b8a6 b1c3
+Warning; Bestmove does not match beginning of last PV - move c7c6 from Baseline
+Info; info depth 11 seldepth 16 multipv 1 score cp 39 nodes 120815 nps 344202 hashfull 29 tbhits 0 time 351 pv f6d7 c1e3 d7c5 f3d2 f7f5 f2f4 e7f6 d2f3 c8d7 f3e5 d7e8 c3b5
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4 b8a6 b1c3 d8d1 f1d1
+Warning; Bestmove does not match beginning of last PV - move f8d8 from Baseline
+Info; info depth 13 seldepth 20 multipv 1 score cp -21 nodes 241302 nps 328749 hashfull 75 tbhits 0 time 734 pv a6c5 c1e3 f6d7 e5d7 c5d7 c3e4 e7b4 f2f4 f7f5 e4f2 e6e5 f2d3 e5f4 g3f4 b4e7
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4 b8a6 b1c3 d8d1 f1d1 c7c6 f3e5
+Warning; Bestmove does not match beginning of last PV - move g8f8 from Baseline
+Info; info depth 14 seldepth 25 multipv 1 score cp -37 nodes 211355 nps 347052 hashfull 58 tbhits 0 time 609 pv c8d7 c3b5 d7e8 a1d1 c6b5 g2b7 a8b8 a4b5 a6b4 b7g2 d8c7 f2f4 b8d8 d1c1
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4 b8a6 b1c3 d8d1 f1d1 c7c6 f3e5 f8d8 d1d8 e7d8 c1e3
+Warning; Bestmove does not match beginning of last PV - move c8d7 from Baseline
+Info; info depth 12 seldepth 20 multipv 1 score cp -28 nodes 139466 nps 347795 hashfull 52 tbhits 0 time 401 pv f6d7 c3e4 d8c7 e5d3 h7h6 a1d1 f7f5 e4c5 a6c5 d3c5 d7c5 e3c5 f8e8
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4 b8a6 b1c3 d8d1 f1d1 c7c6 f3e5 f8d8 d1d8 e7d8 c1e3 g8f8 f2f4
+Warning; Bestmove does not match beginning of last PV - move f8e7 from Baseline
+Info; info depth 13 seldepth 19 multipv 1 score cp -30 nodes 162850 nps 360287 hashfull 48 tbhits 0 time 452 pv f6e4 g2e4 d7e8 g1f2 d8c7 e5d3 f7f6 a1a3 a8b8 a3b3
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4 b8a6 b1c3 d8d1 f1d1 c7c6 f3e5 f8d8 d1d8 e7d8 c1e3 g8f8 f2f4 c8d7 c3e4
+Warning; Bestmove does not match beginning of last PV - move a6b4 from Baseline
+Info; info depth 16 seldepth 43 multipv 1 score cp -342 nodes 466792 nps 358519 hashfull 164 tbhits 0 time 1302 pv a8b8 e3a7 b8a8 d6b7 a8a7 b7d8 a6b4 d8c6 e8c6 g2c6 f6g4 c6b5 g4e5 f4e5 a7c7 g1f2 b4c6 b5c6 c7c6 b2b3 c6c5 d1d6 c5e5 d6a6 h7h6 h2h3 g7g5 a6a7 e7f6 a7b7
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4 b8a6 b1c3 d8d1 f1d1 c7c6 f3e5 f8d8 d1d8 e7d8 c1e3 g8f8 f2f4 c8d7 c3e4 f8e7 a1d1 d7e8 e4d6
+Warning; Bestmove does not match beginning of last PV - move a8c8 from Baseline
+Info; info depth 22 seldepth 19 multipv 1 score cp -893 nodes 51578 nps 303400 hashfull 24 tbhits 0 time 170 pv e7f8 e3c5 d8e7 c5e7 f8g8 d1d8 h7h6 e7f6 g7f6 d8e8 g8g7 e5d7 b4a6
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d3 a7a5 a2a4 d5c4 d3c4 b8a6 b1c3 d8d1 f1d1 c7c6 f3e5 f8d8 d1d8 e7d8 c1e3 g8f8 f2f4 c8d7 c3e4 f8e7 a1d1 d7e8 e4d6 a6b4 d6c8
+Finished game 5 (Candidate vs Baseline): 1-0 {White mates}
+Started game 6 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move d1a4 from Baseline
+Info; info depth 14 seldepth 18 multipv 1 score cp 23 nodes 262677 nps 329582 hashfull 74 tbhits 0 time 797 pv d1c2 b7b5 a2a4 c8b7 a4b5 a7a6 b5a6 b8a6 c2c4 b7d5 c4c3 c7c5 c1e3 c5d4
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d4 d5c4
+Warning; Bestmove does not match beginning of last PV - move c1g5 from Baseline
+Info; info depth 13 seldepth 21 multipv 1 score cp 44 nodes 204114 nps 306477 hashfull 60 tbhits 0 time 666 pv b1c3 d5c6 a4c2 c6a6 e2e4 b8c6
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d4 d5c4 d1a4 d8d5
+Warning; Bestmove does not match beginning of last PV - move e2e4 from Baseline
+Info; info depth 13 seldepth 20 multipv 1 score cp 26 nodes 146173 nps 321259 hashfull 44 tbhits 0 time 455 pv a4c2 b8c6 e2e3 c6b4 c2e2 d7c6 b1c3 d5a5 f3e5 c6g2 g1g2 c7c5
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d4 d5c4 d1a4 d8d5 c1g5 c8d7
+Warning; Bestmove does not match beginning of last PV - move a4d7 from Baseline
+Info; info depth 15 seldepth 21 multipv 1 score cp -612 nodes 433710 nps 296858 hashfull 187 tbhits 0 time 1461 pv a4c4 g5a5 b1c3 c7c6 c4e2 a5c7 a2a3 g8h8 a1c1
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d4 d5c4 d1a4 d8d5 c1g5 c8d7 e2e4 d5g5
+Warning; Bestmove does not match beginning of last PV - move h2h4 from Baseline
+Info; info depth 14 seldepth 25 multipv 1 score cp -652 nodes 258167 nps 298458 hashfull 106 tbhits 0 time 865 pv f3g5 e7g5 b2b3 c4b3 a2b3 g5d8 b1c3 a7a5 f1d1 c7c6 a1b1 d8e7
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d4 d5c4 d1a4 d8d5 c1g5 c8d7 e2e4 d5g5 a4d7 f6d7
+Warning; Bestmove does not match beginning of last PV - move f3h2 from Baseline
+Info; info depth 14 seldepth 20 multipv 1 score cp -862 nodes 420864 nps 287475 hashfull 175 tbhits 0 time 1464 pv b1a3 e7a3 b2a3 g4h5 f3g5 h5h6 g2f3 c7c6 d4d5 e6d5
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d4 d5c4 d1a4 d8d5 c1g5 c8d7 e2e4 d5g5 a4d7 f6d7 h2h4 g5g4
+Warning; Bestmove does not match beginning of last PV - move f1e1 from Baseline
+Info; info depth 9 seldepth 13 multipv 1 score cp -1389 nodes 14073 nps 370342 hashfull 2 tbhits 0 time 38 pv d4d5 f8d8 e4e5 e6d5 e5f6 e7f6 f1e1 b8c6
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d4 d5c4 d1a4 d8d5 c1g5 c8d7 e2e4 d5g5 a4d7 f6d7 h2h4 g5g4 f3h2 g4e2 h2g4 e2b2 g4f6 g7f6 g1h2 b2a1 b1a3 a1a2 a3c4 a2c4
+Warning; Bestmove does not match beginning of last PV - move g4h5 from Baseline
+Info; info depth 50 seldepth 7 multipv 1 score mate -3 nodes 41905 nps 2205526 hashfull 1 tbhits 0 time 19 pv e4e5 f6f5 g4h5 g2g3 h5h6 g3h4
+Position; fen rnbq1rk1/ppp1bppp/4pn2/3p4/2P5/5NP1/PP1PPPBP/RNBQ1RK1 w - - 0 1
+Moves; d2d4 d5c4 d1a4 d8d5 c1g5 c8d7 e2e4 d5g5 a4d7 f6d7 h2h4 g5g4 f3h2 g4e2 h2g4 e2b2 g4f6 g7f6 g1h2 b2a1 b1a3 a1a2 a3c4 a2c4 f1e1 c4d4 e1c1 b8c6 c1d1 d4d1 f2f3 c6e5 f3f4 e5g4 h2h3 d1g1 h3g4 g1g2
+Finished game 6 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 7 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move d7c6 from Baseline
+Info; info depth 13 seldepth 19 multipv 1 score cp 52 nodes 134257 nps 310780 hashfull 46 tbhits 0 time 432 pv b7c6 d2d3 a8b8 d1a4 a7a5 a4c2 d7d6 c1d2 e7e5 h2h4
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6
+Warning; Bestmove does not match beginning of last PV - move c8h3 from Baseline
+Info; info depth 11 seldepth 21 multipv 1 score cp 58 nodes 78087 nps 312348 hashfull 17 tbhits 0 time 250 pv g8h6 h2h4 h6f5 h4h5 g6h5 d2d3
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3
+Warning; Bestmove does not match beginning of last PV - move b7b6 from Baseline
+Info; info depth 14 seldepth 20 multipv 1 score cp 120 nodes 219905 nps 280491 hashfull 73 tbhits 0 time 784 pv h3g2 h1g1 g2f3 e2f3 g8f6 d1e2 f6e4 f3e4 d8d4 d2d3 e8c8 c1e3 d4d3
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4
+Warning; Bestmove does not match beginning of last PV - move a8c8 from Baseline
+Info; info depth 12 seldepth 18 multipv 1 score cp 93 nodes 159250 nps 273625 hashfull 43 tbhits 0 time 582 pv d8c8 e4g5 h3d7 a4c2 h7h6 g5e4 d7h3 d2d3 f7f5 e4c3 c8e6 h1g1
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4
+Warning; Bestmove does not match beginning of last PV - move g8h6 from Baseline
+Info; info depth 14 seldepth 27 multipv 1 score cp 157 nodes 217846 nps 319422 hashfull 66 tbhits 0 time 682 pv h3g2 h1g1 g2f3 e2f3 g8h6 a7a3 h6f5 a3b3 f5d4 b3d1 d8d7 e1f1 d7h3 g1g2 f7f5 e4g5
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7
+Warning; Bestmove does not match beginning of last PV - move c8a8 from Baseline
+Info; info depth 12 seldepth 16 multipv 1 score cp 341 nodes 71599 nps 300836 hashfull 23 tbhits 0 time 238 pv h3g2 h1g1 g2f3 e2f3 h6f5 e1f1 c8a8 a7b7 f5d4 a1a3 e8g8 f1g2 f7f5
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4
+Warning; Bestmove does not match beginning of last PV - move h3d7 from Baseline
+Info; info depth 14 seldepth 29 multipv 1 score cp 125 nodes 217479 nps 319822 hashfull 67 tbhits 0 time 680 pv e8g8 b7c6 h3g2 h1g1 g2f3 e2f3 h6f5 e4c3 f5d4 c6e4 f7f5 e4d3 e7e5 e1f1 e5e4 f3e4 d8d7 f1g2 f5f4 a1a3 f4g3 h2g3 f8f3
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7
+Warning; Bestmove does not match beginning of last PV - move c5d4 from Baseline
+Info; info depth 16 seldepth 31 multipv 1 score cp 40 nodes 291559 nps 381621 hashfull 78 tbhits 0 time 764 pv a8b8 b7a7 d7f5 c1h6 g7h6 e4c3 c5d4 f3d4 h6d2 e1d2 e7e5 a7b8 d8b8 d4f5 g6f5 d2c2 b8d6 e2e3 e8g8 a1d1 d6e6 c2b3 f5f4 d1d2
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4
+Warning; Bestmove does not match beginning of last PV - move a8b8 from Baseline
+Info; info depth 15 seldepth 6 multipv 1 score cp 0 nodes 254054 nps 328659 hashfull 86 tbhits 0 time 773 pv g7h6 f3e5 a8b8 b7a7 b8a8
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6
+Warning; Bestmove does not match beginning of last PV - move d7f5 from Baseline
+Info; info depth 15 seldepth 32 multipv 1 score cp -565 nodes 183304 nps 295175 hashfull 69 tbhits 0 time 621 pv d8b8 h6g7 h8g8 g7d4 c6c5 d4e3 g6g5 e4c3 d7c6 h1g1 f7f6 e1c1 e8f7 b2b3 g5g4 f3h4
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8
+Warning; Bestmove does not match beginning of last PV - move d4d3 from Baseline
+Info; info depth 13 seldepth 23 multipv 1 score cp -916 nodes 196301 nps 322333 hashfull 78 tbhits 0 time 609 pv f5e4 g7h8 e4f3 e2f3 c6c5 a1d1 d8d7 h8d4 c5d4 d1d4 d7c8 d4d1 c8b7
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8 d7f5 b8d8 e8d8 h6g7
+Warning; Bestmove does not match beginning of last PV - move c6c5 from Baseline
+Info; info depth 13 seldepth 19 multipv 1 score cp -1043 nodes 251423 nps 337480 hashfull 102 tbhits 0 time 745 pv e7f6 h8f6 f5g4 f3e5 g4e2 h2h4 h7h5 e1d2 c8b7
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8 d7f5 b8d8 e8d8 h6g7 d4d3 e4f6 d8c8 g7h8
+Warning; Bestmove does not match beginning of last PV - move d3e2 from Baseline
+Info; info depth 12 seldepth 13 multipv 1 score cp -1007 nodes 72396 nps 316139 hashfull 32 tbhits 0 time 229 pv f5e4 d5e7 c8d8 e7d5 e4d5 c4d5
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8 d7f5 b8d8 e8d8 h6g7 d4d3 e4f6 d8c8 g7h8 c6c5 f6d5
+Warning; Bestmove does not match beginning of last PV - move b6b5 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp -1564 nodes 59224 nps 696752 hashfull 12 tbhits 0 time 85 pv g6g5 f4g5 b6b5 g5g6 b5c4 e1e2 c4c3 b2c3 c5c4
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8 d7f5 b8d8 e8d8 h6g7 d4d3 e4f6 d8c8 g7h8 c6c5 f6d5 d3e2 d5e7 c8b8 e7f5 h7h6 f5h6 f7f5 f3e5 f5f4 g3f4
+Warning; Bestmove does not match beginning of last PV - move b8c7 from Baseline
+Info; info depth 15 seldepth 31 multipv 1 score cp -2029 nodes 47637 nps 850660 hashfull 7 tbhits 0 time 56 pv b8c8 e1e2 c8c7 e5g6 c7d6 h2h4 d6c7 h4h5 c7d8 f4f5 d8c7 h6f7 c7d7 h1d1 d7c8 h5h6 c8c7
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8 d7f5 b8d8 e8d8 h6g7 d4d3 e4f6 d8c8 g7h8 c6c5 f6d5 d3e2 d5e7 c8b8 e7f5 h7h6 f5h6 f7f5 f3e5 f5f4 g3f4 b6b5 a4b5
+Warning; Bestmove does not match beginning of last PV - move c7b6 from Baseline
+Info; info depth 20 seldepth 11 multipv 1 score mate -5 nodes 52884 nps 801272 hashfull 14 tbhits 0 time 66 pv g6g5 g1g5 c7b6 g5g6 b6c7 g6g7 c7b8 e5c6 b8c8 a1a8
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8 d7f5 b8d8 e8d8 h6g7 d4d3 e4f6 d8c8 g7h8 c6c5 f6d5 d3e2 d5e7 c8b8 e7f5 h7h6 f5h6 f7f5 f3e5 f5f4 g3f4 b6b5 a4b5 b8c7 h1g1
+Warning; Bestmove does not match beginning of last PV - move b6b7 from Baseline
+Info; info depth 49 seldepth 7 multipv 1 score mate -3 nodes 22503 nps 2250300 hashfull 1 tbhits 0 time 10 pv b6c7 g6g7 c7b8 e5c6 b8c8 a1a8
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8 d7f5 b8d8 e8d8 h6g7 d4d3 e4f6 d8c8 g7h8 c6c5 f6d5 d3e2 d5e7 c8b8 e7f5 h7h6 f5h6 f7f5 f3e5 f5f4 g3f4 b6b5 a4b5 b8c7 h1g1 c7b6 g1g6
+Warning; Bestmove does not match beginning of last PV - move b7b6 from Baseline
+Info; info depth 245 seldepth 5 multipv 1 score mate -2 nodes 18916 nps 4729000 hashfull 0 tbhits 0 time 4 pv b7b8 e5c6 b8c8 a1a8
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; g2c6 d7c6 g1f3 c8h3 c3e4 b7b6 d1a4 a8c8 a4a7 g8h6 a2a4 c8a8 a7b7 h3d7 d2d4 c5d4 c1h6 a8b8 b7b8 d7f5 b8d8 e8d8 h6g7 d4d3 e4f6 d8c8 g7h8 c6c5 f6d5 d3e2 d5e7 c8b8 e7f5 h7h6 f5h6 f7f5 f3e5 f5f4 g3f4 b6b5 a4b5 b8c7 h1g1 c7b6 g1g6 b6b7 g6g7
+Finished game 7 (Candidate vs Baseline): 1-0 {White mates}
+Started game 8 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move a1b1 from Baseline
+Info; info depth 16 seldepth 20 multipv 1 score cp 23 nodes 401588 nps 270247 hashfull 147 tbhits 0 time 1486 pv g1f3 d7d6 e1g1 g8h6 a1b1 a8b8 d2d4 c5d4 c1h6 g7h6 f3d4 c8d7
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; 
+Warning; Bestmove does not match beginning of last PV - move g1f3 from Baseline
+Info; info depth 16 seldepth 20 multipv 1 score cp 7 nodes 325528 nps 304231 hashfull 99 tbhits 0 time 1070 pv d2d3 e8g8 a2a3 a7a5 c1g5 h7h6 g5f6 g7f6 c3e4 d7d6 e4f6 e7f6 e2e3 c8f5 h2h3 g8g7 g1e2
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6
+Warning; Bestmove does not match beginning of last PV - move h2h3 from Baseline
+Info; info depth 11 seldepth 12 multipv 1 score cp 36 nodes 57115 nps 324517 hashfull 13 tbhits 0 time 176 pv f3h4 a7a6 b2b3
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5
+Warning; Bestmove does not match beginning of last PV - move d2d3 from Baseline
+Info; info depth 14 seldepth 15 multipv 1 score cp 40 nodes 230427 nps 277957 hashfull 66 tbhits 0 time 829 pv f3g5 e7e6 d2d3 d7d5 e1g1 e8g8 e2e4 d5d4 c3b5 f6h7 g5h7 g8h7
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5
+Warning; Bestmove does not match beginning of last PV - move a2a3 from Baseline
+Info; info depth 14 seldepth 27 multipv 1 score cp -464 nodes 66483 nps 270256 hashfull 27 tbhits 0 time 246 pv b2c3 e8g8 e1g1 a8a6 c1e3 b7b6 d3d4 c8f5 b1b2 a5a4 f3g5
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3
+Warning; Bestmove does not match beginning of last PV - move g5e6 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp -363 nodes 89756 nps 279613 hashfull 32 tbhits 0 time 321 pv f1e1 c6d8 b1b2 b6d6 e2e4 h5h4 e4f5 g6f5 g3g4 f5g4 h3g4
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5
+Warning; Bestmove does not match beginning of last PV - move b1b2 from Baseline
+Info; info depth 9 seldepth 18 multipv 1 score cp -319 nodes 26119 nps 303709 hashfull 8 tbhits 0 time 86 pv d2b2 g5g4 d5c3 e8g8 c3b5 d6b8 d3d4 c5d4 b2d4
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6
+Warning; Bestmove does not match beginning of last PV - move d3d4 from Baseline
+Info; info depth 11 seldepth 14 multipv 1 score cp -251 nodes 22509 nps 346292 hashfull 6 tbhits 0 time 65 pv d5c3 e5f7 c3b5 d6b8 f2f4 g5f4 g3f4 a8a6 e2e4 f5e4 d2e3 e4d3
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6
+Warning; Bestmove does not match beginning of last PV - move d2c1 from Baseline
+Info; info depth 11 seldepth 15 multipv 1 score cp -604 nodes 23364 nps 396000 hashfull 5 tbhits 0 time 59 pv d2g5 e6d5 b2b3 a8a6 f1d1 e5f6 g5c1 h5h4 g2d5 c4e5 d5b7 c8b7 b3b7
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6 d3d4 e5c4 d4c5 d6e5
+Warning; Bestmove does not match beginning of last PV - move f2f4 from Baseline
+Info; info depth 11 seldepth 19 multipv 1 score cp -626 nodes 11557 nps 321027 hashfull 2 tbhits 0 time 36 pv b3b5 b7b6 c1g5 c8a6 g5g6 e8d8
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6 d3d4 e5c4 d4c5 d6e5 d2c1 e6d5 b2b3 d7c5
+Warning; Bestmove does not match beginning of last PV - move c1b1 from Baseline
+Info; info depth 13 seldepth 21 multipv 1 score cp -899 nodes 25923 nps 350310 hashfull 10 tbhits 0 time 74 pv f4e5 b3c1 f1c1 c8e6 c1b1 h5h4 a3a4 h4g3 b1b7 h8h4 b7b8 a8b8
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6 d3d4 e5c4 d4c5 d6e5 d2c1 e6d5 b2b3 d7c5 f2f4 c5b3
+Warning; Bestmove does not match beginning of last PV - move g1h2 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp -1008 nodes 38509 nps 296223 hashfull 17 tbhits 0 time 130 pv g1h1 g5f4 f1f3 e3c1 b1c1 b3c1 g3f4 h8g8 h1h2
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6 d3d4 e5c4 d4c5 d6e5 d2c1 e6d5 b2b3 d7c5 f2f4 c5b3 c1b1 e5e3
+Warning; Bestmove does not match beginning of last PV - move h2h1 from Baseline
+Info; info depth 19 seldepth 15 multipv 1 score mate -7 nodes 13354 nps 534160 hashfull 5 tbhits 0 time 25 pv h2g1 h8g8 b2b5 d4b5 g1f1 g3g2 f1e1 g2g1 e1d2 g1e3 d2c2 e3e2 c2b3 g8g3
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6 d3d4 e5c4 d4c5 d6e5 d2c1 e6d5 b2b3 d7c5 f2f4 c5b3 c1b1 e5e3 g1h2 c4d2 b1b2 d2f1 g2f1 b3d4 f1g2 g5f4 a3a4 e3g3
+Warning; Bestmove does not match beginning of last PV - move e2e3 from Baseline
+Info; info depth 42 seldepth 7 multipv 1 score mate -3 nodes 21060 nps 2340000 hashfull 1 tbhits 0 time 9 pv e2e4 g3e1 h1h2 d4f3 g2f3 e1g1
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6 d3d4 e5c4 d4c5 d6e5 d2c1 e6d5 b2b3 d7c5 f2f4 c5b3 c1b1 e5e3 g1h2 c4d2 b1b2 d2f1 g2f1 b3d4 f1g2 g5f4 a3a4 e3g3 h2h1 h8g8
+Warning; Bestmove does not match beginning of last PV - move b2e2 from Baseline
+Info; info depth 66 seldepth 7 multipv 1 score mate -3 nodes 48109 nps 2405450 hashfull 2 tbhits 0 time 20 pv h3h4 g3e1 g2f1 e1f1 h1h2 d4f3
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6 d3d4 e5c4 d4c5 d6e5 d2c1 e6d5 b2b3 d7c5 f2f4 c5b3 c1b1 e5e3 g1h2 c4d2 b1b2 d2f1 g2f1 b3d4 f1g2 g5f4 a3a4 e3g3 h2h1 h8g8 e2e3 f4e3
+Warning; Bestmove does not match beginning of last PV - move g2e4 from Baseline
+Info; info depth 1 seldepth 3 multipv 1 score mate -1 nodes 18 nps 18000 hashfull 0 tbhits 0 time 1 pv h3h4 g3g2
+Position; fen r1bqk1nr/pp1pppbp/2n3p1/2p5/2P5/2N3P1/PP1PPPBP/R1BQK1NR w KQkq - 0 1
+Moves; a1b1 g8f6 g1f3 h7h5 h2h3 a7a5 d2d3 d7d5 c1e3 d5d4 e3c1 d4c3 a2a3 f6d7 f3g5 d8b6 e1g1 c3b2 c1b2 g7b2 d1d2 f7f5 g5e6 c6e5 e6f4 g6g5 f4d5 b6d6 b1b2 e7e6 d3d4 e5c4 d4c5 d6e5 d2c1 e6d5 b2b3 d7c5 f2f4 c5b3 c1b1 e5e3 g1h2 c4d2 b1b2 d2f1 g2f1 b3d4 f1g2 g5f4 a3a4 e3g3 h2h1 h8g8 e2e3 f4e3 b2e2 d4e2
+Finished game 8 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 9 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move d7d5 from Baseline
+Info; info depth 11 seldepth 19 multipv 1 score cp 92 nodes 137220 nps 314724 hashfull 40 tbhits 0 time 436 pv f6e4 d1e2 d7d5 c4d5 d8d5 b1c3 d5e6 c3e4 b8c6 d2d4 f7f5 e4c3 f8d6 e1g1 e8g8
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; 
+Warning; Bestmove does not match beginning of last PV - move d8e7 from Baseline
+Info; info depth 15 seldepth 28 multipv 1 score cp 35 nodes 473027 nps 289136 hashfull 149 tbhits 0 time 1636 pv f6d5 d1e2 f8e7 d2d4 b8c6 e1g1 e8g8 c4d5 d8d5 c1f4 f8e8 e2f2 c8g4
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d7d5 e4d5
+Warning; Bestmove does not match beginning of last PV - move e7c7 from Baseline
+Info; info depth 15 seldepth 25 multipv 1 score cp 41 nodes 261770 nps 333040 hashfull 78 tbhits 0 time 786 pv b7b5 c4b3 b5b4 f3g5 b4c3 d5d6 e7d6 g5f7 d6c5 f7h8 c3d2 c1d2 c8a6 c2c4 b8d7
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d7d5 e4d5 d8e7 e1f1 c7c6 b1c3
+Warning; Bestmove does not match beginning of last PV - move e8d7 from Baseline
+Info; info depth 13 seldepth 24 multipv 1 score cp 22 nodes 108224 nps 327951 hashfull 30 tbhits 0 time 330 pv f8e7 e2e5 c7e5 f3e5 b8d7 d2d4 d7b6 d5d6 b6c4 d6e7 c4e3 c1e3 f4e3 a1e1 c8e6 e1e3
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d7d5 e4d5 d8e7 e1f1 c7c6 b1c3 e7c7 d1e2
+Warning; Bestmove does not match beginning of last PV - move f6d5 from Baseline
+Info; info depth 14 seldepth 19 multipv 1 score cp -965 nodes 110542 nps 260098 hashfull 48 tbhits 0 time 425 pv f7g6 d6c7 b8a6 g2g4 a6b4 h2h3 b7b5 c4b3 f8d6 e2f3 d6c7
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d7d5 e4d5 d8e7 e1f1 c7c6 b1c3 e7c7 d1e2 e8d7 f3e5 d7e7 e5f7 e7f7 d5d6
+Warning; Bestmove does not match beginning of last PV - move f7f6 from Baseline
+Info; info depth 34 seldepth 13 multipv 1 score mate -6 nodes 65100 nps 475182 hashfull 18 tbhits 0 time 137 pv f7g6 e2g4 g6h6 h2h4 f8e7 g4f4 g7g5 h4g5 h6g6 h1h6 g6g7 f4f7
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d7d5 e4d5 d8e7 e1f1 c7c6 b1c3 e7c7 d1e2 e8d7 f3e5 d7e7 e5f7 e7f7 d5d6 f6d5 d6c7 b8d7 c3d5 c6d5 c4d5
+Finished game 9 (Candidate vs Baseline): 1-0 {White mates}
+Started game 10 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move e4e5 from Baseline
+Info; info depth 13 seldepth 22 multipv 1 score cp -45 nodes 528163 nps 328051 hashfull 159 tbhits 0 time 1610 pv c4e2 f6e4 e1g1 d7d5 d2d3 e4f6 d3d4 c8e6 c1f4 e7d8 f3g5 f8d6
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7
+Warning; Bestmove does not match beginning of last PV - move e1g1 from Baseline
+Info; info depth 13 seldepth 29 multipv 1 score cp 104 nodes 254334 nps 311302 hashfull 82 tbhits 0 time 817 pv d1e2 f6h5 b1c3 d7d5 c3d5 e7d8 e2e4 c8e6 d5f4 h5f4 e4f4 d8d7 c4e6 d7e6 d2d4
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6
+Warning; Bestmove does not match beginning of last PV - move c4b3 from Baseline
+Info; info depth 14 seldepth 26 multipv 1 score cp 317 nodes 147576 nps 340036 hashfull 43 tbhits 0 time 434 pv f3e5 e7e5 f1e1 f6e4 d2d4 e5e7 d1f3 f7f5 b1c3 c7c6 c3e4
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5
+Warning; Bestmove does not match beginning of last PV - move d2d4 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp 396 nodes 57932 nps 371358 hashfull 13 tbhits 0 time 156 pv f3e5 e7e5 f1e1 f6e4 d2d3 f7f5 d1f3 e5d4 g1f1 d7d5
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5
+Warning; Bestmove does not match beginning of last PV - move g2f3 from Baseline
+Info; info depth 12 seldepth 13 multipv 1 score cp -9 nodes 139115 nps 318340 hashfull 48 tbhits 0 time 437 pv d1f3 c5d4 c1f4 e7c5 g1h1 f8e7 c2c3 c5h5 c3d4 h5f3 f1f3 e8g8
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5 d2d4 e5f3
+Warning; Bestmove does not match beginning of last PV - move g1h1 from Baseline
+Info; info depth 14 seldepth 23 multipv 1 score cp -69 nodes 278129 nps 343793 hashfull 88 tbhits 0 time 809 pv d1e2 e8g8 e2e7 d6d4 g1g2 c5c4 c2c3 d4d5 b3d1 d7d6 e7e2 c8h3 g2h3 a8e8
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5 d2d4 e5f3 g2f3 e7d6 f1e1 f8e7
+Warning; Bestmove does not match beginning of last PV - move e2e4 from Baseline
+Info; info depth 13 seldepth 18 multipv 1 score cp 262 nodes 134478 nps 387544 hashfull 37 tbhits 0 time 347 pv a3c4 d6f6 c1d2 d7d6
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5 d2d4 e5f3 g2f3 e7d6 f1e1 f8e7 g1h1 c5d4 d1e2 f6h5 b1a3 a7a6
+Warning; Bestmove does not match beginning of last PV - move h1g2 from Baseline
+Info; info depth 12 seldepth 21 multipv 1 score cp 47 nodes 148197 nps 385929 hashfull 40 tbhits 0 time 384 pv a3c4 d6e6 c4b6 e6e4 e1e4 a8b8 c1d2 h5f6 d2f4 d7d6 e4d4 c8e6 d4d6 b8d8 d6d1
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5 d2d4 e5f3 g2f3 e7d6 f1e1 f8e7 g1h1 c5d4 d1e2 f6h5 b1a3 a7a6 e2e4 e8f8
+Warning; Bestmove does not match beginning of last PV - move g2h1 from Baseline
+Info; info depth 13 seldepth 21 multipv 1 score cp -276 nodes 172651 nps 319724 hashfull 66 tbhits 0 time 540 pv e4g6 h7g6 a3c4 d7d6 c4b6 a8b8 c1d2 c8f5 b6d5 f5e6 d5e7 f8e7 d2b4 b8d8 a1d1
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5 d2d4 e5f3 g2f3 e7d6 f1e1 f8e7 g1h1 c5d4 d1e2 f6h5 b1a3 a7a6 e2e4 e8f8 h1g2 d6g6
+Warning; Bestmove does not match beginning of last PV - move b3d5 from Baseline
+Info; info depth 11 seldepth 26 multipv 1 score cp -22 nodes 184575 nps 330779 hashfull 58 tbhits 0 time 558 pv a3c4 f6h4 e4e5 d7d5 c4b6 h5g3 h1g1 g3e4 e1e4 d5e4 c1f4 e4f3 a1f1 h4h3
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5 d2d4 e5f3 g2f3 e7d6 f1e1 f8e7 g1h1 c5d4 d1e2 f6h5 b1a3 a7a6 e2e4 e8f8 h1g2 d6g6 g2h1 g6f6
+Warning; Bestmove does not match beginning of last PV - move h1g1 from Baseline
+Info; info depth 12 seldepth 31 multipv 1 score cp -892 nodes 240354 nps 319195 hashfull 101 tbhits 0 time 753 pv h1g2 g3e4 e1e4 h4g5 g2h1 g5d5 c1f4 d5c4 e4e7 f8e7 a1e1 e7f6 f4e5 f6f5 e5g7 f7f6 g7h8
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5 d2d4 e5f3 g2f3 e7d6 f1e1 f8e7 g1h1 c5d4 d1e2 f6h5 b1a3 a7a6 e2e4 e8f8 h1g2 d6g6 g2h1 g6f6 b3d5 f6h4 a3c4 h5g3
+Warning; Bestmove does not match beginning of last PV - move h2h3 from Baseline
+Info; info depth 15 seldepth 37 multipv 1 score cp -1717 nodes 42420 nps 298732 hashfull 17 tbhits 0 time 142 pv h1g1 f4h2 g1f1 h2f4 f1e2 d4d3 c2d3 f4e5 e2d1 e5b2 a1c1 b2g2 c1c3 g2a2 c3c4 d6a3 c4f4 a2b1 d1e2 b1c2 e2e1 c2c1 e1e2
+Position; fen rnbqkb1r/pppp1ppp/5n2/8/2B1Pp2/5N2/PPPP2PP/RNBQK2R b KQkq - 0 1
+Moves; d8e7 e4e5 b8c6 e1g1 c6e5 c4b3 c7c5 d2d4 e5f3 g2f3 e7d6 f1e1 f8e7 g1h1 c5d4 d1e2 f6h5 b1a3 a7a6 e2e4 e8f8 h1g2 d6g6 g2h1 g6f6 b3d5 f6h4 a3c4 h5g3 h1g1 g3e4 c1f4 h4f2 g1h1 f2f3 h1g1 f3g4 f4g3 e4g3 c4e5 g3e2 g1h1 g4h5 e1e2 h5e2 e5d3 e7d6 d3f2 e2f2 d5g2 f2f4
+Finished game 10 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 11 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move h7h6 from Baseline
+Info; info depth 13 seldepth 17 multipv 1 score cp -34 nodes 171279 nps 307502 hashfull 55 tbhits 0 time 557 pv e8g8 d4d5 e6d5 f3h4 c7c6 c4d5 c6d5 h4f5 f8e8 b1c3 b8a6 c3d5 b7d5
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; 
+Warning; Bestmove does not match beginning of last PV - move b8c6 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp -25 nodes 99903 nps 303656 hashfull 33 tbhits 0 time 329 pv e8g8 b1c3 f6e4 d1d3 e4c3 b2c3 d7d6 e2e4 b7a6 a2a4 b8c6
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4
+Warning; Bestmove does not match beginning of last PV - move d7d5 from Baseline
+Info; info depth 11 seldepth 14 multipv 1 score cp 23 nodes 48358 nps 294865 hashfull 11 tbhits 0 time 164 pv c6a5 b2b3 e8g8 b1c3 d7d5 c4d5 f6d5 c1b2 c7c5 d4c5
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4
+Warning; Bestmove does not match beginning of last PV - move a7a5 from Baseline
+Info; info depth 14 seldepth 21 multipv 1 score cp 48 nodes 127370 nps 230742 hashfull 38 tbhits 0 time 552 pv e8g8 b2b3 e7b4 d1c2 d8e7 e2e3 a8c8
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2
+Warning; Bestmove does not match beginning of last PV - move a6b7 from Baseline
+Info; info depth 14 seldepth 25 multipv 1 score cp 45 nodes 188641 nps 282396 hashfull 57 tbhits 0 time 668 pv c6e5 d4e5 f6d7 c4d5 e6d5 g2d5 d7e5 d2f3 c7c6 f3e5 c6d5 d1h5 e8g8 e5c6 d8d7 c6e7 d7e7 f1d1 a8c8 c1d2
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5
+Warning; Bestmove does not match beginning of last PV - move c6b4 from Baseline
+Info; info depth 11 seldepth 10 multipv 1 score cp 40 nodes 60950 nps 295873 hashfull 13 tbhits 0 time 206 pv e7b4 d2b3 h6h5 c1d2 c6e5 f4e5 f6g4 d2b4 a5b4
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4
+Warning; Bestmove does not match beginning of last PV - move e8g8 from Baseline
+Info; info depth 15 seldepth 21 multipv 1 score cp -5 nodes 271871 nps 258924 hashfull 97 tbhits 0 time 1050 pv c7c5 c1b2 c5d4 b2d4 e7c5 d1e2 e8g8 g3g4 f6d7 g4g5 d7e5 f4e5 h6g5
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4 c6b4 b2b3
+Warning; Bestmove does not match beginning of last PV - move f6e4 from Baseline
+Info; info depth 13 seldepth 18 multipv 1 score cp -4 nodes 129095 nps 325997 hashfull 39 tbhits 0 time 396 pv f6d7 d2f3 d7e5 f3e5 d8e8 c1a3 e7h4 a1c1 c7c5 a3b4 a5b4 d4c5 b6c5 c4d5 e6d5 g2d5
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4 c6b4 b2b3 e8g8 g3g4
+Warning; Bestmove does not match beginning of last PV - move e4d2 from Baseline
+Info; info depth 13 seldepth 28 multipv 1 score cp 113 nodes 179245 nps 346032 hashfull 53 tbhits 0 time 518 pv e4c3 d1f3 b7d5 e3e4 c3e4 d2e4 f7f5 g4g5 d5e4 f3e2 h6g5 f4g5 e4g2 g1g2 d8d4
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4 c6b4 b2b3 e8g8 g3g4 f6e4 c4d5
+Warning; Bestmove does not match beginning of last PV - move d5e4 from Baseline
+Info; info depth 13 seldepth 13 multipv 1 score cp 0 nodes 164019 nps 340995 hashfull 47 tbhits 0 time 481 pv d5b7 d2e3 e7d6 g4g5 f7f5 g5h6 d8f6 h6g7 f6g7 g1h2 g7h6
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4 c6b4 b2b3 e8g8 g3g4 f6e4 c4d5 e4d2 c1d2 b7d5 e3e4
+Warning; Bestmove does not match beginning of last PV - move g2f1 from Baseline
+Info; info depth 14 seldepth 27 multipv 1 score cp -484 nodes 156573 nps 261390 hashfull 59 tbhits 0 time 599 pv d8e7 g1g2 c7c5 d4c5 a8d8 d1e2 e7c5 a1d1 c5b4 e2f3 b6b5 e5c6
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4 c6b4 b2b3 e8g8 g3g4 f6e4 c4d5 e4d2 c1d2 b7d5 e3e4 d5e4 d2b4 e4g2 b4e7
+Warning; Bestmove does not match beginning of last PV - move c3c8 from Baseline
+Info; info depth 14 seldepth 26 multipv 1 score cp -793 nodes 244218 nps 326058 hashfull 103 tbhits 0 time 749 pv c3h3 g1g2 h3e3 a5d2 a6b7 g2h2 e3e4 e5f3 b7a6 b3b4 a6d3 b4b5 d3c4 h2g3 c4e2 d1h1 e2f3 h1f3
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4 c6b4 b2b3 e8g8 g3g4 f6e4 c4d5 e4d2 c1d2 b7d5 e3e4 d5e4 d2b4 e4g2 b4e7 g2f1 e7d8 f1a6 d8c7 a8c8 c7b6 c8c3 b6a5
+Warning; Bestmove does not match beginning of last PV - move c8c2 from Baseline
+Info; info depth 11 seldepth 16 multipv 1 score cp -930 nodes 88877 nps 358375 hashfull 35 tbhits 0 time 248 pv f8e8 d7c5 c8a8
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4 c6b4 b2b3 e8g8 g3g4 f6e4 c4d5 e4d2 c1d2 b7d5 e3e4 d5e4 d2b4 e4g2 b4e7 g2f1 e7d8 f1a6 d8c7 a8c8 c7b6 c8c3 b6a5 c3c8 e5d7
+Warning; Bestmove does not match beginning of last PV - move h5g4 from Baseline
+Info; info depth 1 seldepth 3 multipv 1 score mate -1 nodes 14 nps 14000 hashfull 0 tbhits 0 time 1 pv f6f5 f7h5
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; h7h6 h2h4 b8c6 a2a4 d7d5 b1d2 a7a5 e2e3 b7a6 f3e5 a6b7 f2f4 c6b4 b2b3 e8g8 g3g4 f6e4 c4d5 e4d2 c1d2 b7d5 e3e4 d5e4 d2b4 e4g2 b4e7 g2f1 e7d8 f1a6 d8c7 a8c8 c7b6 c8c3 b6a5 c3c8 e5d7 c8c2 d1c2 f8c8 c2e4 c8c1 a1c1 a6b7 e4b7 h6h5 c1c8 g8h7 d7e5 f7f6 b7f7
+Finished game 11 (Candidate vs Baseline): 1-0 {White mates}
+Started game 12 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move b1d2 from Baseline
+Info; info depth 14 seldepth 22 multipv 1 score cp 538 nodes 106568 nps 278245 hashfull 31 tbhits 0 time 383 pv c4d5 c6b4 d5d6 b7g2 d6e7 d8e7 g1g2 e8g8 b1c3
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6
+Warning; Bestmove does not match beginning of last PV - move b2b3 from Baseline
+Info; info depth 13 seldepth 22 multipv 1 score cp -74 nodes 152187 nps 138226 hashfull 41 tbhits 0 time 1101 pv h4f5 e8g8 e2e4 c6d4 e4e5 b7g2 f5e7 d8e7 e5f6 e7f6 g1g2 f8e8 d2f3 f6c6 c1e3 d4f5 g2g1
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4
+Warning; Bestmove does not match beginning of last PV - move h4f5 from Baseline
+Info; info depth 13 seldepth 24 multipv 1 score cp -201 nodes 288726 nps 247833 hashfull 102 tbhits 0 time 1165 pv e2e4 e8g8 h4f5 f6e8 c1b2 d7d6 a2b3 e7f6 b2f6 d8f6 d2c4 a8d8 f2f4 g7g6 f5h6 g8g7 h6g4
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3
+Warning; Bestmove does not match beginning of last PV - move d2e4 from Baseline
+Info; info depth 13 seldepth 16 multipv 1 score cp 12 nodes 57157 nps 322920 hashfull 12 tbhits 0 time 177 pv f5g7 e8f8 g7f5 h7h5 e2e4 d7d5 e4d5 f6d5 d2e4 d5b4 e4d6 e7d6 f5d6 b7a6 f1e1
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2
+Warning; Bestmove does not match beginning of last PV - move e4f6 from Baseline
+Info; info depth 13 seldepth 13 multipv 1 score cp 30 nodes 96172 nps 210442 hashfull 28 tbhits 0 time 457 pv f5g7 e8f8 c1h6 f8g8 e4f6 e7f6 g7f5 c6e7
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5
+Warning; Bestmove does not match beginning of last PV - move f5e3 from Baseline
+Info; info depth 10 seldepth 17 multipv 1 score cp -217 nodes 38287 nps 227898 hashfull 10 tbhits 0 time 168 pv f5h6 d8d7 g2d5 e8c8 e2e4 h8f8 c1f4 f6g7
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6
+Warning; Bestmove does not match beginning of last PV - move h4h5 from Baseline
+Info; info depth 12 seldepth 17 multipv 1 score cp -339 nodes 65520 nps 284869 hashfull 24 tbhits 0 time 230 pv e3g4 e8g8 g4f6 d8f6 a2d2
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5
+Warning; Bestmove does not match beginning of last PV - move b2a1 from Baseline
+Info; info depth 12 seldepth 24 multipv 1 score cp -417 nodes 88255 nps 271553 hashfull 32 tbhits 0 time 325 pv d1d2 a8b8 b2d4 f6d4 e3f5 d4g7 d2f4
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8
+Warning; Bestmove does not match beginning of last PV - move f1g1 from Baseline
+Info; info depth 17 seldepth 16 multipv 1 score cp -405 nodes 56671 nps 298268 hashfull 17 tbhits 0 time 190 pv a1d4 f6d4 e3f5 d4c3 g2d5 c3d2 d1d2 d8f6 f5h6 g8g7
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6
+Warning; Bestmove does not match beginning of last PV - move g1h1 from Baseline
+Info; info depth 14 seldepth 15 multipv 1 score cp -368 nodes 34106 nps 337683 hashfull 8 tbhits 0 time 101 pv d2d4 f6d4 a1d4 c5d4 d1d4 d8g5
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6
+Warning; Bestmove does not match beginning of last PV - move d2d4 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp -196 nodes 36395 nps 313750 hashfull 9 tbhits 0 time 116 pv h2g1 a8e8 h1h5 e8e3 f2e3 f6g5 e3d4 c5c4 e2e4
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6
+Warning; Bestmove does not match beginning of last PV - move a1d4 from Baseline
+Info; info depth 11 seldepth 19 multipv 1 score cp -142 nodes 34939 nps 335951 hashfull 10 tbhits 0 time 104 pv e3f5 d6e5 g2h3 f8e8 e2e3 c6d7 a1d4 d7f5 d4e5 e8e5 d1h5 f5h3 h5h3
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4
+Warning; Bestmove does not match beginning of last PV - move e3f5 from Baseline
+Info; info depth 8 seldepth 13 multipv 1 score cp -247 nodes 21908 nps 391214 hashfull 7 tbhits 0 time 56 pv f2f4 g5d8 e3f5 d6g6 f5h4 g6e6 g2h3
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4 a1d4 f6g5
+Warning; Bestmove does not match beginning of last PV - move f2f4 from Baseline
+Info; info depth 10 seldepth 8 multipv 1 score cp -165 nodes 27656 nps 453377 hashfull 6 tbhits 0 time 61 pv d4b2 c6d7 f5e3 g5e3 f2e3 e6g4 d3d5
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4 a1d4 f6g5 e3f5 d6e6 d1d3 f8b8
+Warning; Bestmove does not match beginning of last PV - move d3c2 from Baseline
+Info; info depth 8 seldepth 8 multipv 1 score cp -255 nodes 10612 nps 139631 hashfull 2 tbhits 0 time 76 pv d3b1 b5d7 e2e4 g5d8 b1d1 e6g6 g2f3
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4 a1d4 f6g5 e3f5 d6e6 d1d3 f8b8 f2f4 c6b5
+Warning; Bestmove does not match beginning of last PV - move g2f3 from Baseline
+Info; info depth 9 seldepth 17 multipv 1 score cp -282 nodes 31804 nps 341978 hashfull 12 tbhits 0 time 93 pv f5e3 b5d7 e3d5 a8a6 b1d3 a6d6 d4b2 h5h4 g3h4
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4 a1d4 f6g5 e3f5 d6e6 d1d3 f8b8 f2f4 c6b5 d3c2 b8c8 c2b1 g5d8
+Warning; Bestmove does not match beginning of last PV - move f3g4 from Baseline
+Info; info depth 10 seldepth 11 multipv 1 score cp -5 nodes 28388 nps 383621 hashfull 8 tbhits 0 time 74 pv h1e1 e2d3 b1d3 e6e1 f5h6 g8f8
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4 a1d4 f6g5 e3f5 d6e6 d1d3 f8b8 f2f4 c6b5 d3c2 b8c8 c2b1 g5d8 g2f3 b5e2
+Warning; Bestmove does not match beginning of last PV - move f5e7 from Baseline
+Info; info depth 12 seldepth 17 multipv 1 score cp -831 nodes 64029 nps 365880 hashfull 22 tbhits 0 time 175 pv h1e1 g4f5 e1e6 f5b1 e6e8 g8h7 e8f8 f7f6 f8f7 h7g8 f7d7 b1f5 d7b7 c8c2 h2g1
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4 a1d4 f6g5 e3f5 d6e6 d1d3 f8b8 f2f4 c6b5 d3c2 b8c8 c2b1 g5d8 g2f3 b5e2 f3g4 e2g4
+Warning; Bestmove does not match beginning of last PV - move g1g2 from Baseline
+Info; info depth 15 seldepth 17 multipv 1 score mate -8 nodes 13121 nps 504653 hashfull 3 tbhits 0 time 26 pv g1h2 e7e4 a2g2 g4f3 d4a7 f3g2 a7g1 g2f3 h2h3 f3g4 h3h2 c1c2 g1f2 c2f2 h2g1 e4g2
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4 a1d4 f6g5 e3f5 d6e6 d1d3 f8b8 f2f4 c6b5 d3c2 b8c8 c2b1 g5d8 g2f3 b5e2 f3g4 e2g4 f5e7 d8e7 h1e1 e6d7 e1e7 d7e7 h2g1 f7f5 b1a2 c8c1
+Warning; Bestmove does not match beginning of last PV - move g2f2 from Baseline
+Info; info depth 1 seldepth 3 multipv 1 score mate -1 nodes 5 nps 5000 hashfull 18 tbhits 0 time 1 pv g2h2 e4h1
+Position; fen rn1qk2r/pbppbppp/1p2pn2/8/2PP4/5NP1/PP2PPBP/RNBQ1RK1 b kq - 0 1
+Moves; c7c5 d4d5 e6d5 f3h4 b8c6 b1d2 d5c4 b2b3 c4b3 h4f5 b3a2 d2e4 d7d5 e4f6 e7f6 a1a2 g7g6 f5e3 c6d4 h2h4 a7a5 h4h5 g6h5 c1b2 e8g8 b2a1 b6b5 a2d2 b5b4 g1h2 h7h6 f1g1 b7c6 g1h1 d8d6 d2d4 c5d4 a1d4 f6g5 e3f5 d6e6 d1d3 f8b8 f2f4 c6b5 d3c2 b8c8 c2b1 g5d8 g2f3 b5e2 f3g4 e2g4 f5e7 d8e7 h1e1 e6d7 e1e7 d7e7 h2g1 f7f5 b1a2 c8c1 g1g2 e7e4
+Finished game 12 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 13 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move b4a5 from Baseline
+Info; info depth 12 seldepth 26 multipv 1 score cp 64 nodes 121347 nps 338013 hashfull 30 tbhits 0 time 359 pv b4c3 b2c3 d7d5 d4c6 b7c6 c1g5 h7h6 g5h4
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3
+Warning; Bestmove does not match beginning of last PV - move a5c3 from Baseline
+Info; info depth 12 seldepth 17 multipv 1 score cp 164 nodes 116482 nps 303338 hashfull 32 tbhits 0 time 384 pv d7d5 d4c6 b7c6 f1d3 a8b8 b2b4 a5b6 c1b2 b6d4 c3a4 d5e4 d3e4
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4
+Warning; Bestmove does not match beginning of last PV - move d8d6 from Baseline
+Info; info depth 12 seldepth 24 multipv 1 score cp 75 nodes 132666 nps 337572 hashfull 36 tbhits 0 time 393 pv c6e5 f3f4 e5g4 e4e5 c7c5 d4b5 d8b6 g5f6 g7f6 f1e2 g4e3 d1d2 d5d4 b5d6
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5
+Warning; Bestmove does not match beginning of last PV - move f8e8 from Baseline
+Info; info depth 11 seldepth 18 multipv 1 score cp 126 nodes 80759 nps 335099 hashfull 21 tbhits 0 time 241 pv c7c5 d4b3 e7f5 f1d3
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4
+Warning; Bestmove does not match beginning of last PV - move c7c6 from Baseline
+Info; info depth 13 seldepth 16 multipv 1 score cp 158 nodes 133103 nps 321504 hashfull 37 tbhits 0 time 414 pv c7c5 d4b3 e7f5 e1f2 b7b5 d1d2 b5c4 e2c4 f5d6 a1e1 e8e1
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2
+Warning; Bestmove does not match beginning of last PV - move c6c5 from Baseline
+Info; info depth 13 seldepth 17 multipv 1 score cp 571 nodes 87269 nps 288016 hashfull 36 tbhits 0 time 303 pv e8d8 d1d2 f6d4 d2d4 d8d4 c2c3 d4d7 e1f2 f7f5
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4
+Warning; Bestmove does not match beginning of last PV - move c8b7 from Baseline
+Info; info depth 14 seldepth 35 multipv 1 score cp 654 nodes 217368 nps 314115 hashfull 90 tbhits 0 time 692 pv g6f4 g4g5 f6e5 e2d3 f4d3 d1d2 c8h3 c2d3 e5g3 g1h1 h3f1 a1f1 g3h4 h1g1 a8d8
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1
+Warning; Bestmove does not match beginning of last PV - move f6h4 from Baseline
+Info; info depth 13 seldepth 19 multipv 1 score cp 1032 nodes 315067 nps 308889 hashfull 142 tbhits 0 time 1020 pv e8e2 d1e2 f4e2 g1f2 a8e8 f1h1 f6e5 f2f1 e2g3 f1g2 g3h1 a1h1
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7
+Warning; Bestmove does not match beginning of last PV - move h7h5 from Baseline
+Info; info depth 13 seldepth 18 multipv 1 score cp 1306 nodes 71945 nps 525145 hashfull 20 tbhits 0 time 137 pv f2g2 h3h4 h7h6 d6f4 g7g5 f4g5 h6g5 h4g5 e2e5 g5f6 e5e6 f6g5 e6g6 g5f4
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6
+Warning; Bestmove does not match beginning of last PV - move f2d4 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp 924 nodes 10682 nps 427280 hashfull 3 tbhits 0 time 25 pv h5g4 h3g4 f2d4 f3f4 d4a1 b7d6 a8f8 d6f5 a1d1 g4h5 e2d2 h5g5
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3
+Warning; Bestmove does not match beginning of last PV - move e6c6 from Baseline
+Info; info depth 11 seldepth 10 multipv 1 score cp 595 nodes 12187 nps 213807 hashfull 2 tbhits 0 time 57 pv e6e3 c5e4 e8e4 h5h6 g7g6 g1b1 e4e5 c2c3
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3 f2d4 a1g1 a8e8 g4h5 e2e6 b7c5
+Warning; Bestmove does not match beginning of last PV - move e8e3 from Baseline
+Info; info depth 12 seldepth 15 multipv 1 score cp 666 nodes 26674 nps 386579 hashfull 7 tbhits 0 time 69 pv c6c4 g4c4 f6f3 h3h4 e8e4 c4e4 f3e4 g1g4 e4e1 h4h3 e1f2 b3d4
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3 f2d4 a1g1 a8e8 g4h5 e2e6 b7c5 e6c6 c5b3 d4f6 g3g4
+Warning; Bestmove does not match beginning of last PV - move e5e7 from Baseline
+Info; info depth 13 seldepth 17 multipv 1 score cp 596 nodes 27596 nps 383277 hashfull 11 tbhits 0 time 72 pv e5e4 b3d2 e4f4 g4g5 f6g5 g3g5 f4d4 g5d5 d4d5 c4d5 c6c2
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3 f2d4 a1g1 a8e8 g4h5 e2e6 b7c5 e6c6 c5b3 d4f6 g3g4 e8e3 g1g3 e3e5 f3f4
+Warning; Bestmove does not match beginning of last PV - move e7e6 from Baseline
+Info; info depth 12 seldepth 17 multipv 1 score cp 563 nodes 52460 nps 366853 hashfull 17 tbhits 0 time 143 pv c5f5 d2f3 e7e4 g4g7 f6g7 h5h6 g7g6 f3h4 f5f4 h4g6 f7g6 g3g6 g8h8
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3 f2d4 a1g1 a8e8 g4h5 e2e6 b7c5 e6c6 c5b3 d4f6 g3g4 e8e3 g1g3 e3e5 f3f4 e5e7 b3d2 c6c5 h3g2
+Warning; Bestmove does not match beginning of last PV - move c5f5 from Baseline
+Info; info depth 10 seldepth 11 multipv 1 score cp 416 nodes 34738 nps 377586 hashfull 15 tbhits 0 time 92 pv f6d8 f3c3 f7f6 d2b3 c5h5 b3d4 d8a8 c3f3 a8f3 g3f3
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3 f2d4 a1g1 a8e8 g4h5 e2e6 b7c5 e6c6 c5b3 d4f6 g3g4 e8e3 g1g3 e3e5 f3f4 e5e7 b3d2 c6c5 h3g2 e7e6 g4f3
+Warning; Bestmove does not match beginning of last PV - move e6e2 from Baseline
+Info; info depth 11 seldepth 14 multipv 1 score cp 128 nodes 45836 nps 627890 hashfull 16 tbhits 0 time 73 pv b2c2 g2h1 c2d1 h1h2 d1h5 g3h3 e6e2 a8g2 h5h3 h2h3 e2g2 h3g2 h7g6
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3 f2d4 a1g1 a8e8 g4h5 e2e6 b7c5 e6c6 c5b3 d4f6 g3g4 e8e3 g1g3 e3e5 f3f4 e5e7 b3d2 c6c5 h3g2 e7e6 g4f3 c5f5 f3a8 g8h7 d2e4 f6b2 e4g5 f5g5 f4g5
+Warning; Bestmove does not match beginning of last PV - move b2b6 from Baseline
+Info; info depth 11 seldepth 17 multipv 1 score cp -137 nodes 100804 nps 550841 hashfull 39 tbhits 0 time 183 pv e2e6 a8d5 b2e5 d5e5 e6e5 h3g4 e5e4 g4f5 e4c4 g5g6 h7g8 g3d3
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3 f2d4 a1g1 a8e8 g4h5 e2e6 b7c5 e6c6 c5b3 d4f6 g3g4 e8e3 g1g3 e3e5 f3f4 e5e7 b3d2 c6c5 h3g2 e7e6 g4f3 c5f5 f3a8 g8h7 d2e4 f6b2 e4g5 f5g5 f4g5 e6e2 g2h3
+Warning; Bestmove does not match beginning of last PV - move h7h6 from Baseline
+Info; info depth 14 seldepth 30 multipv 1 score cp -802 nodes 58763 nps 534209 hashfull 33 tbhits 0 time 110 pv b6g6 g3g6 h7g6 h3g4 e2e5 a8c6 g6h7 a3a4 e5e3 c6d5 e3c3 c4c5
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; f2f3 e8g8 a2a3 b4a5 h2h4 a5c3 b2c3 d7d5 c1g5 d8d6 g5f6 d6f6 e4d5 c6e7 c3c4 f8e8 f1e2 c7c6 d5c6 b7c6 g2g4 c6c5 d4b3 e7g6 e1g1 c8b7 b3a5 g6f4 a5b7 f6h4 f1f2 f4h3 g1g2 h4f2 g2h3 e8e2 d1d6 h7h5 d6g3 f2d4 a1g1 a8e8 g4h5 e2e6 b7c5 e6c6 c5b3 d4f6 g3g4 e8e3 g1g3 e3e5 f3f4 e5e7 b3d2 c6c5 h3g2 e7e6 g4f3 c5f5 f3a8 g8h7 d2e4 f6b2 e4g5 f5g5 f4g5 e6e2 g2h3 b2b6 g5g6 f7g6 h5g6
+Finished game 13 (Candidate vs Baseline): 1-0 {White mates}
+Started game 14 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move d1d3 from Baseline
+Info; info depth 12 seldepth 20 multipv 1 score cp -5 nodes 182267 nps 311035 hashfull 57 tbhits 0 time 586 pv d4c6 b7c6 f1d3 e8g8 e1g1 d7d5 e4d5 c6d5 h2h3 f8e8 a2a3 b4c3 b2c3
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; 
+Warning; Bestmove does not match beginning of last PV - move e1c1 from Baseline
+Info; info depth 12 seldepth 23 multipv 1 score cp -182 nodes 111363 nps 258382 hashfull 30 tbhits 0 time 431 pv d4c6 b7c6 a2a3 b4c3 b2c3 e8g8 f2f3 e4d6 e1f2 a7a5
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; d1d3 d7d5 c1e3 f6e4
+Warning; Bestmove does not match beginning of last PV - move c1b1 from Baseline
+Info; info depth 13 seldepth 24 multipv 1 score cp -155 nodes 107738 nps 247673 hashfull 33 tbhits 0 time 435 pv c1b2 b7c6 f2f3 e4d6 d3c3 e8g8 g2g4 f7f5 g4g5 f5f4 e3f2 a8b8 b2a1 d8g5
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; d1d3 d7d5 c1e3 f6e4 e1c1 b4c3 d4c6 c3b2
+Warning; Bestmove does not match beginning of last PV - move f2f3 from Baseline
+Info; info depth 15 seldepth 30 multipv 1 score cp -348 nodes 208516 nps 299162 hashfull 81 tbhits 0 time 697 pv b1b2 e8g8 f2f3 e4g5 e3f2 g5e6 d3c3 c6c5 f2c5 e6c5 c3c5 d8f6 c2c3 a8b8 b2a1
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; d1d3 d7d5 c1e3 f6e4 e1c1 b4c3 d4c6 c3b2 c1b1 b7c6
+Warning; Bestmove does not match beginning of last PV - move b2b1 from Baseline
+Info; info depth 13 seldepth 20 multipv 1 score cp -682 nodes 72216 nps 167554 hashfull 27 tbhits 0 time 431 pv d3d1 e8g8 d1d2 d8e7 e3d4 c6c5 d2e3 e7e3 d4e3 a8b8 b2c1
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; d1d3 d7d5 c1e3 f6e4 e1c1 b4c3 d4c6 c3b2 c1b1 b7c6 f2f3 e4c3 b1b2 c3d1
+Warning; Bestmove does not match beginning of last PV - move h1e1 from Baseline
+Info; info depth 13 seldepth 27 multipv 1 score cp -1683 nodes 209503 nps 370146 hashfull 67 tbhits 0 time 566 pv b1c1 c4b4 c1d1 b4b1 d1e2 b1h1 e2f2 h1h2 f3f4 h2h4 f2g1
+Position; fen r1bqk2r/pppp1ppp/2n2n2/8/1b1NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 1
+Moves; d1d3 d7d5 c1e3 f6e4 e1c1 b4c3 d4c6 c3b2 c1b1 b7c6 f2f3 e4c3 b1b2 c3d1 b2b1 d1e3 d3e3 c8e6 e3c5 d8d6 c5c6 d6c6 f1c4 c6c4
+Finished game 14 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 15 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move c6e7 from Baseline
+Info; info depth 13 seldepth 30 multipv 1 score cp -45 nodes 180377 nps 284955 hashfull 53 tbhits 0 time 633 pv f8e7 g5f4 e7b4 b1c3 b4c3 b2c3 d8e7 d1d5 f7f6 e5f6 g4f6 d5d3
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; c1g5
+Warning; Bestmove does not match beginning of last PV - move e7c6 from Baseline
+Info; info depth 15 seldepth 27 multipv 1 score cp -390 nodes 142316 nps 299612 hashfull 47 tbhits 0 time 475 pv f7f6 e2e3 f6e5 f1d3 g7g6 b1c3 d7d6 e1g1 c8e6 c3d5 e6d5 c4d5 d8d7 a1c1
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; c1g5 c6e7 h2h3 g4e5 f3e5
+Warning; Bestmove does not match beginning of last PV - move e8d7 from Baseline
+Info; info depth 13 seldepth 16 multipv 1 score cp -1228 nodes 187117 nps 250827 hashfull 81 tbhits 0 time 746 pv f8e7 c7d6 e8g8 d6e7 f8f7 b1c3 c8f5 e7b4 a8c8
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; c1g5 c6e7 h2h3 g4e5 f3e5 e7c6 g5d8 c6e5 d8c7 e5c4 d1d4 f7f5 d4c4 d7d5 c4d5 f5f4 d5e5
+Warning; Bestmove does not match beginning of last PV - move f8b4 from Baseline
+Info; info depth 12 seldepth 16 multipv 1 score cp -1085 nodes 28465 nps 296510 hashfull 7 tbhits 0 time 96 pv a8b8 b1c3 a7a6 e1c1 d7c6 e5b8 f8c5 b8e5
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; c1g5 c6e7 h2h3 g4e5 f3e5 e7c6 g5d8 c6e5 d8c7 e5c4 d1d4 f7f5 d4c4 d7d5 c4d5 f5f4 d5e5 e8d7 c7b8
+Warning; Bestmove does not match beginning of last PV - move d8c7 from Baseline
+Info; info depth 245 seldepth 5 multipv 1 score mate -2 nodes 20605 nps 2943571 hashfull 0 tbhits 0 time 7 pv d8d7 c3b5 a7a6 d1d6
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; c1g5 c6e7 h2h3 g4e5 f3e5 e7c6 g5d8 c6e5 d8c7 e5c4 d1d4 f7f5 d4c4 d7d5 c4d5 f5f4 d5e5 e8d7 c7b8 f8b4 b1c3 b4d6 a1d1 d7d8 b8c7
+Finished game 15 (Candidate vs Baseline): 1-0 {White mates}
+Started game 16 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move b1c3 from Baseline
+Info; info depth 15 seldepth 27 multipv 1 score cp 60 nodes 184858 nps 264839 hashfull 57 tbhits 0 time 698 pv c1g5 f8e7 g5f4 e7b4 b1c3 b4c3 b2c3 d8e7 d1d5 f7f6 e5f6 g4f6 d5d3 d7d6
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; 
+Warning; Bestmove does not match beginning of last PV - move c1f4 from Baseline
+Info; info depth 11 seldepth 16 multipv 1 score cp 56 nodes 56107 nps 248261 hashfull 19 tbhits 0 time 226 pv f3e5 c6e5 e2e3 g7g6 b2b3 d7d6 c1b2 f8g7 f1e2 e8g8 d1d2 e5d7
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; b1c3 g4e5
+Warning; Bestmove does not match beginning of last PV - move c3d5 from Baseline
+Info; info depth 14 seldepth 26 multipv 1 score cp -1 nodes 436400 nps 255953 hashfull 128 tbhits 0 time 1705 pv e2e4 c4b6 c3d5 d7d6 a2a4 f8e7 a4a5 b6d7 a5a6 d7b6 f1b5
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; b1c3 g4e5 c1f4 e5c4
+Warning; Bestmove does not match beginning of last PV - move g5h4 from Baseline
+Info; info depth 14 seldepth 25 multipv 1 score cp -46 nodes 348748 nps 245943 hashfull 138 tbhits 0 time 1418 pv e2e3 c4b2 d1c2 f6g5 c2b2 e8g8 h2h4 g5g4 f3g5 d6e5 b2c2 g7g6 a1b1 g8g7 f1d3 d7d6 g2g3
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; b1c3 g4e5 c1f4 e5c4 c3d5 f8d6 f4g5 f7f6
+Warning; Bestmove does not match beginning of last PV - move d1c2 from Baseline
+Info; info depth 11 seldepth 13 multipv 1 score cp 233 nodes 79625 nps 233504 hashfull 25 tbhits 0 time 341 pv e2e3 d6g3 f1c4 g3d6 f3d4 e8g8 h2h4 g5g4
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; b1c3 g4e5 c1f4 e5c4 c3d5 f8d6 f4g5 f7f6 g5h4 g7g5 h4g3 a7a5
+Warning; Bestmove does not match beginning of last PV - move d5c7 from Baseline
+Info; info depth 14 seldepth 17 multipv 1 score cp 141 nodes 202747 nps 357578 hashfull 51 tbhits 0 time 567 pv d5b4 a5b4 c2d2 d7d6 e2e3 a8b8 f1e2 c8e6 d1c1
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; b1c3 g4e5 c1f4 e5c4 c3d5 f8d6 f4g5 f7f6 g5h4 g7g5 h4g3 a7a5 d1c2 b7b5 a1d1 d6b4 f3d2 c4d2
+Warning; Bestmove does not match beginning of last PV - move e2e3 from Baseline
+Info; info depth 14 seldepth 20 multipv 1 score cp -650 nodes 147434 nps 253323 hashfull 65 tbhits 0 time 582 pv d1d2 b4d2 e1d2 c7b6 e2e3 c6e7
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; b1c3 g4e5 c1f4 e5c4 c3d5 f8d6 f4g5 f7f6 g5h4 g7g5 h4g3 a7a5 d1c2 b7b5 a1d1 d6b4 f3d2 c4d2 d5c7 d8c7
+Warning; Bestmove does not match beginning of last PV - move d1d4 from Baseline
+Info; info depth 24 seldepth 21 multipv 1 score mate -10 nodes 47575 nps 399789 hashfull 15 tbhits 0 time 119 pv e3d4 c7c2 e2e3 b4d2 e3f3 c2d1 f3e4 d7d5 e4d5 c8b7 d5d6 a8a6 d6c7 d1c1 f1c4 c1c4 c7b7 c4c6 b7b8 a6a8
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; b1c3 g4e5 c1f4 e5c4 c3d5 f8d6 f4g5 f7f6 g5h4 g7g5 h4g3 a7a5 d1c2 b7b5 a1d1 d6b4 f3d2 c4d2 d5c7 d8c7 e2e3 d2f3 e1e2 c6d4
+Warning; Bestmove does not match beginning of last PV - move e2d3 from Baseline
+Info; info depth 39 seldepth 11 multipv 1 score mate -5 nodes 62916 nps 850216 hashfull 8 tbhits 0 time 74 pv e3d4 c7c2 e2f3 c8b7 d4d5 b7d5 f3g4 h7h5 g4h3 c2f5
+Position; fen r1bqkb1r/pppp1ppp/2n5/4P3/2P3n1/5N2/PP2PPPP/RNBQKB1R w KQkq - 0 1
+Moves; b1c3 g4e5 c1f4 e5c4 c3d5 f8d6 f4g5 f7f6 g5h4 g7g5 h4g3 a7a5 d1c2 b7b5 a1d1 d6b4 f3d2 c4d2 d5c7 d8c7 e2e3 d2f3 e1e2 c6d4 d1d4 f3d4
+Finished game 16 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 17 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move h5g4 from Baseline
+Info; info depth 14 seldepth 19 multipv 1 score cp 102 nodes 186525 nps 278395 hashfull 46 tbhits 0 time 670 pv g6d3 c2d3 d8b6 c1e3 h5g4 a1b1 g8h6 h4h5 b6a6 b2b4 b8d7 g1e2
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; g2g4 f5g6 h2h4 h7h5 f1d3
+Warning; Bestmove does not match beginning of last PV - move f7g6 from Baseline
+Info; info depth 14 seldepth 22 multipv 1 score cp -291 nodes 240282 nps 286050 hashfull 83 tbhits 0 time 840 pv h8h4 h1h4 d8h4 g6d3 a7a6 c3e2 c6c5 c2c3 b8c6 c1f4 g7g6 d1d2 f8h6 f4h6 g8h6 d2f4 h6f5 d3f5 e6f5
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; g2g4 f5g6 h2h4 h7h5 f1d3 h5g4 d3g6
+Warning; Bestmove does not match beginning of last PV - move e8e7 from Baseline
+Info; info depth 13 seldepth 18 multipv 1 score cp -278 nodes 84416 nps 254265 hashfull 31 tbhits 0 time 332 pv d7f7 g6f7 e8f7 g1f3 c6c5 f3g5 f7e7 d4c5 b8c6 c3e2 e7d7 e2f4 h8h6 g5f7 h6h7 c1e3
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; g2g4 f5g6 h2h4 h7h5 f1d3 h5g4 d3g6 f7g6 d1g4 d8d7 g4g6
+Warning; Bestmove does not match beginning of last PV - move g7f6 from Baseline
+Info; info depth 15 seldepth 40 multipv 1 score cp -1669 nodes 224800 nps 281351 hashfull 94 tbhits 0 time 799 pv e7d8 f6g7 d8c7 g7h8q f8d6 g6h7 c7b6 h7d7 b8d7 h8a8 d6b8 c3a4 b6c7 h1h3 b7b5 a4c5 d7c5 d4c5 e6e5 b2b4 e5e4
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; g2g4 f5g6 h2h4 h7h5 f1d3 h5g4 d3g6 f7g6 d1g4 d8d7 g4g6 e8e7 c1g5 g8f6 e5f6
+Finished game 17 (Candidate vs Baseline): 1-0 {White mates}
+Started game 18 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move c2c3 from Baseline
+Info; info depth 10 seldepth 17 multipv 1 score cp 37 nodes 55557 nps 340840 hashfull 12 tbhits 0 time 163 pv e2g3 f5g6 h2h4 h7h5 c2c3 c6c5 f1e2 c5d4 c3d4 d8a5 c1d2
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7
+Warning; Bestmove does not match beginning of last PV - move h2h4 from Baseline
+Info; info depth 13 seldepth 14 multipv 1 score cp 118 nodes 176888 nps 231226 hashfull 65 tbhits 0 time 765 pv g1f3 h7h5 h2h3 a7a5 e3g5 f8h6 g5h6 h8h6 g3f5 g6f5 a2a4 b5a4 f1d3
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5
+Warning; Bestmove does not match beginning of last PV - move h4h5 from Baseline
+Info; info depth 13 seldepth 18 multipv 1 score cp 149 nodes 141323 nps 311971 hashfull 43 tbhits 0 time 453 pv e5f6 d7f6 h4h5 d8c7 f1e2 h8g8 d1c1 g6h5 e3f4 c7d7 g3h5 f6h5 e2h5 e7g6
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6
+Warning; Bestmove does not match beginning of last PV - move h5g6 from Baseline
+Info; info depth 16 seldepth 15 multipv 1 score cp 93 nodes 287400 nps 306070 hashfull 90 tbhits 0 time 939 pv d4e5 d7e5 e3d4 d8d6 f2f4 e5f7 h5g6 f5g6 d4h8 f7h8 d1f3 h8f7 g1h3 e8c8
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5
+Warning; Bestmove does not match beginning of last PV - move e3f4 from Baseline
+Info; info depth 16 seldepth 27 multipv 1 score cp 270 nodes 321937 nps 351076 hashfull 101 tbhits 0 time 917 pv g3f5 e6f5 e2h5 e8e7 e1f1 f4e6 d4e5 d7e5 g1f3 f8g7 f3d4 e7d7 d4e6 d7e6 h5e2 e5c4 e2c4 b5c4
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4
+Warning; Bestmove does not match beginning of last PV - move e1d2 from Baseline
+Info; info depth 11 seldepth 15 multipv 1 score cp 245 nodes 120642 nps 310932 hashfull 42 tbhits 0 time 388 pv e1c1 d7f8 g2g4 f4g3 f2g3 h8g8 d1f1 f6g7 d3f5
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6
+Warning; Bestmove does not match beginning of last PV - move d2c2 from Baseline
+Info; info depth 9 seldepth 14 multipv 1 score cp 162 nodes 60550 nps 323796 hashfull 20 tbhits 0 time 187 pv a1e1 a8b8 d2c1 d7f8 d3e2 f6g7
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8
+Warning; Bestmove does not match beginning of last PV - move d3f3 from Baseline
+Info; info depth 11 seldepth 16 multipv 1 score cp 218 nodes 77530 nps 250906 hashfull 27 tbhits 0 time 309 pv a1e1 d7f8 g2g3 f8g6 g3f4 d8c7 h5g6 h7g6 d3g3 g8h8 h1g1 a8g8
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5
+Warning; Bestmove does not match beginning of last PV - move h1e1 from Baseline
+Info; info depth 11 seldepth 13 multipv 1 score cp 114 nodes 153663 nps 347653 hashfull 52 tbhits 0 time 442 pv a1g1 d7b6 f2g3 f6e7 g1e1 e7d8 f3f5 g8f8 f5g4 c7d7
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3
+Warning; Bestmove does not match beginning of last PV - move e1e2 from Baseline
+Info; info depth 12 seldepth 18 multipv 1 score cp 101 nodes 106720 nps 351052 hashfull 31 tbhits 0 time 304 pv f3e3 f6g7 h3g5 d7f8 g5e6 f8e6 e3e6 a8f8 e6g6 g7h8 g6h6 c7h7 e1e6 g8g7
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6
+Warning; Bestmove does not match beginning of last PV - move a1e1 from Baseline
+Info; info depth 8 seldepth 9 multipv 1 score cp 209 nodes 12259 nps 371484 hashfull 4 tbhits 0 time 33 pv a1g1 d7f8 f2g3 f8e6 g1f1 c7h7 g3g4
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6 e1e2 a5a4
+Warning; Bestmove does not match beginning of last PV - move f3d3 from Baseline
+Info; info depth 11 seldepth 17 multipv 1 score cp 1494 nodes 11687 nps 486958 hashfull 1 tbhits 0 time 24 pv e2e6 f6g7 f3g4 g7h7 g4f5 g8g6 f5g6 h7h8 g6h6 h8g8 e6g6 g8f7 g6d6 f7g8
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6 e1e2 a5a4 a1e1 f5f4
+Warning; Bestmove does not match beginning of last PV - move c2c1 from Baseline
+Info; info depth 11 seldepth 14 multipv 1 score cp 95 nodes 32925 nps 346578 hashfull 9 tbhits 0 time 95 pv c2d2 g3g2 h3f4 g8g5 f4g2 h7f5 f3f5 g5f5
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6 e1e2 a5a4 a1e1 f5f4 f3d3 d7f8 d3f3 c7h7
+Warning; Bestmove does not match beginning of last PV - move h5e8 from Baseline
+Info; info depth 9 seldepth 11 multipv 1 score cp 92 nodes 42291 nps 406644 hashfull 12 tbhits 0 time 104 pv e2e5 d6e5 e1e5 f5h3 f3f4 f6g7
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6 e1e2 a5a4 a1e1 f5f4 f3d3 d7f8 d3f3 c7h7 c2c1 h7f5
+Warning; Bestmove does not match beginning of last PV - move e2e5 from Baseline
+Info; info depth 9 seldepth 20 multipv 1 score cp -457 nodes 24888 nps 408000 hashfull 7 tbhits 0 time 61 pv e2e8 f5h3 f2g3 h3g3 f3h5 g8g6 e8f8 d6f8 h5e5 f6f7 e5f5 f7g7
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6 e1e2 a5a4 a1e1 f5f4 f3d3 d7f8 d3f3 c7h7 c2c1 h7f5 h5e8 a8e8
+Warning; Bestmove does not match beginning of last PV - move e5e8 from Baseline
+Info; info depth 13 seldepth 20 multipv 1 score cp -1044 nodes 43867 nps 378163 hashfull 17 tbhits 0 time 116 pv f3h5 f1f2 d2d1 f2g1 d1d2 g1h2 h5h2 g3h2 e5h5 f4f3 h5h6 e8e2 d2d1
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6 e1e2 a5a4 a1e1 f5f4 f3d3 d7f8 d3f3 c7h7 c2c1 h7f5 h5e8 a8e8 e2e5 d6e5 e1e2 f5h3 e2e5 h3f1 c1d2 f8g6
+Warning; Bestmove does not match beginning of last PV - move d2c2 from Baseline
+Info; info depth 12 seldepth 14 multipv 1 score cp -1422 nodes 32560 nps 516825 hashfull 8 tbhits 0 time 63 pv c3c4 f1e1 d2d3 b5c4 d3c2 e8e2 f3e2 e1e2 c2c3 e2e1 c3c2 e1f2 c2b1
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6 e1e2 a5a4 a1e1 f5f4 f3d3 d7f8 d3f3 c7h7 c2c1 h7f5 h5e8 a8e8 e2e5 d6e5 e1e2 f5h3 e2e5 h3f1 c1d2 f8g6 e5e8 g8e8
+Warning; Bestmove does not match beginning of last PV - move c2d3 from Baseline
+Info; info depth 65 seldepth 7 multipv 1 score mate -3 nodes 15429 nps 1928625 hashfull 0 tbhits 0 time 8 pv f3e2 f1e2 c2c1 g3g2 b2b3 g2g1q
+Position; fen rn1qkbnr/pp3ppp/2p1p3/3pPb2/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 0 1
+Moves; c3e2 b8d7 c2c3 g8e7 e2g3 g7g6 c1e3 b7b5 h2h4 f7f6 h4h5 f6e5 h5g6 e7g6 f1e2 g6f4 e3f4 e5f4 e2h5 e8e7 g3f5 e6f5 d1d3 e7f6 g1h3 f8d6 e1d2 h8g8 d2c2 a7a5 d3f3 d8c7 g2g3 f4g3 h1e1 h7h6 e1e2 a5a4 a1e1 f5f4 f3d3 d7f8 d3f3 c7h7 c2c1 h7f5 h5e8 a8e8 e2e5 d6e5 e1e2 f5h3 e2e5 h3f1 c1d2 f8g6 e5e8 g8e8 d2c2 e8e2
+Finished game 18 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 19 of 20 (Candidate vs Baseline)
+Warning; Bestmove does not match beginning of last PV - move d5b4 from Baseline
+Info; info depth 13 seldepth 20 multipv 1 score cp -35 nodes 161623 nps 300414 hashfull 55 tbhits 0 time 538 pv d5c3 b2c3 c7c5 a1b1 c5d4 c3d4 e8g8 c1e3 c8g4 f1e2 d8a5 d1d2 b8c6
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; e2e4
+Warning; Bestmove does not match beginning of last PV - move d8d6 from Baseline
+Info; info depth 13 seldepth 22 multipv 1 score cp -639 nodes 151562 nps 219655 hashfull 52 tbhits 0 time 690 pv c8g4 c4e2 g4f3 e2f3 g7c3 b2c3 d8d3 a4d4 f8d8 d4d3 d8d3 c1d2 b8c6
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; e2e4 d5b4 d1a4 b4c6 d4d5 e8g8 d5c6 b7b6 f1c4
+Warning; Bestmove does not match beginning of last PV - move e7e6 from Baseline
+Info; info depth 14 seldepth 29 multipv 1 score cp -654 nodes 230182 nps 277327 hashfull 100 tbhits 0 time 830 pv g7c3 b2c3 e7e6 d5c4 d6c6 a4c6 b8c6 c4e2 c8b7 h2h4 h7h5 c1g5
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; e2e4 d5b4 d1a4 b4c6 d4d5 e8g8 d5c6 b7b6 f1c4 d8d6 c4d5
+Warning; Bestmove does not match beginning of last PV - move e6d5 from Baseline
+Info; info depth 14 seldepth 30 multipv 1 score cp -568 nodes 238930 nps 273062 hashfull 100 tbhits 0 time 875 pv d6c5 c1e3 c5e7 d5c4 b8c6 b5c3 c8b7 e1g1 c6a5 c4e2 c7c5 e3g5 e7c7 a1d1
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; e2e4 d5b4 d1a4 b4c6 d4d5 e8g8 d5c6 b7b6 f1c4 d8d6 c4d5 e7e6 c3b5
+Warning; Bestmove does not match beginning of last PV - move b6b5 from Baseline
+Info; info depth 15 seldepth 36 multipv 1 score cp -1527 nodes 102563 nps 286488 hashfull 47 tbhits 0 time 358 pv f7f6 d4d5 g8g7 b2f6 f8f6 d6e8 g7h8 e8f6 b8c6 d5c6 g4f3 c6a8 h8g7 g2f3
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; e2e4 d5b4 d1a4 b4c6 d4d5 e8g8 d5c6 b7b6 f1c4 d8d6 c4d5 e7e6 c3b5 e6d5 b5d6 g7b2 c1b2 c8g4 a4d4
+Finished game 19 (Candidate vs Baseline): 1-0 {White mates}
+Started game 20 of 20 (Baseline vs Candidate)
+Warning; Bestmove does not match beginning of last PV - move g2g3 from Baseline
+Info; info depth 13 seldepth 22 multipv 1 score cp 37 nodes 221161 nps 312816 hashfull 63 tbhits 0 time 707 pv e2e4 d5c3 b2c3 c7c5 a1b1 e8g8 f1e2 b8c6 d4d5 g7c3 c1d2 c3d2 d1d2 c6d4 f3d4 c5d4 e1g1
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; 
+Warning; Bestmove does not match beginning of last PV - move a2a4 from Baseline
+Info; info depth 14 seldepth 21 multipv 1 score cp 376 nodes 194297 nps 262918 hashfull 79 tbhits 0 time 739 pv d1b3 e7e6 f1e1 f8e8 e2e4 f5e4 e1e4 c6e7 c1f4 d5f4 e4f4 c7c6
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8
+Warning; Bestmove does not match beginning of last PV - move f3d4 from Baseline
+Info; info depth 15 seldepth 20 multipv 1 score cp 431 nodes 201959 nps 300534 hashfull 77 tbhits 0 time 672 pv f1d1 d4g7 d1d5 d8f6 c1e3 h7h6 d5d2 f6f7 f3h4 g7f6 g2d5 f7e8 d5c6 b7c6 b3c2 c8e6 e3d4 f6d4 d2d4
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5
+Warning; Bestmove does not match beginning of last PV - move b3e3 from Baseline
+Info; info depth 14 seldepth 19 multipv 1 score cp 421 nodes 241243 nps 302688 hashfull 86 tbhits 0 time 797 pv b3d1 c7c5 c1e3 a8a6 a3c3 a6c6 e3d4 c5d4 d1d4
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4
+Warning; Bestmove does not match beginning of last PV - move e3d3 from Baseline
+Info; info depth 13 seldepth 15 multipv 1 score cp 451 nodes 98595 nps 309075 hashfull 37 tbhits 0 time 319 pv f1d1 c7c5 e3h6 f6g7 h6h4 f8f7 c1h6 g7f6 g2d5 c8e6 h6g5 f6e5 d5e6 e5e6
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6
+Warning; Bestmove does not match beginning of last PV - move f1d1 from Baseline
+Info; info depth 13 seldepth 19 multipv 1 score cp 163 nodes 353237 nps 355012 hashfull 101 tbhits 0 time 995 pv a3a2 d4e6 b2b4 a5b4 c1b2 d5d4 e2e3 c6c5 e3d4 e6d4 f1c1 f6d6
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6
+Warning; Bestmove does not match beginning of last PV - move b2b3 from Baseline
+Info; info depth 10 seldepth 10 multipv 1 score cp 225 nodes 45972 nps 289132 hashfull 15 tbhits 0 time 159 pv b2b4 a5b4 d2b4 f8e8 c1b2 f6f8 b4d2 h8g8 a4a5
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5
+Warning; Bestmove does not match beginning of last PV - move h2h3 from Baseline
+Info; info depth 11 seldepth 19 multipv 1 score cp 288 nodes 148797 nps 341277 hashfull 43 tbhits 0 time 436 pv c1b2 f6e7 b3b4 a5b4 a3f3 e6g7 f3e3 c8e6 e3e6 e7e6 d2b4 f8f7 b4b7 e6e7 b7e7 f7e7 b2g7
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5
+Warning; Bestmove does not match beginning of last PV - move a3a2 from Baseline
+Info; info depth 14 seldepth 25 multipv 1 score cp 211 nodes 283661 nps 319438 hashfull 91 tbhits 0 time 888 pv c1b2 f6e7 g2d5 c6d5 b2h8 e7a3 d2d5 a3e7 d5d7 a8d8 d7e7 f8e7 d1d8 e7d8 f2f3
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7
+Warning; Bestmove does not match beginning of last PV - move g2d5 from Baseline
+Info; info depth 9 seldepth 17 multipv 1 score cp 174 nodes 44164 nps 347748 hashfull 13 tbhits 0 time 127 pv d2d3 f8g8 d3f5 h8h6 f5d3 d8f8 e2e4 d5d4 f2f4
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8
+Warning; Bestmove does not match beginning of last PV - move d5e5 from Baseline
+Info; info depth 12 seldepth 23 multipv 1 score cp 295 nodes 183067 nps 342822 hashfull 49 tbhits 0 time 534 pv a2d2 h8h7 d5e5 d8c7
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8
+Warning; Bestmove does not match beginning of last PV - move e2e4 from Baseline
+Info; info depth 10 seldepth 18 multipv 1 score cp 293 nodes 32618 nps 465971 hashfull 6 tbhits 0 time 70 pv a2d2 d8c7 e5f6 e6f8 c1a3 h7f7 f6h8 d7e6 d2d3 f5f4
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8 d5e5 h8h7
+Warning; Bestmove does not match beginning of last PV - move d2d6 from Baseline
+Info; info depth 11 seldepth 9 multipv 1 score cp 281 nodes 48752 nps 380875 hashfull 14 tbhits 0 time 128 pv c1a3 h7f7 e5h8 e6f8 a3f8 f7f8 h8h5 f8f7
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8 d5e5 h8h7 e2e4 f5e4 a2d2 d8b6
+Warning; Bestmove does not match beginning of last PV - move c1e3 from Baseline
+Info; info depth 10 seldepth 13 multipv 1 score cp 221 nodes 51099 nps 425825 hashfull 14 tbhits 0 time 120 pv e5e4 h7g7 d1d3 b3a2 c1g5 a8a6 d6a6 b7a6
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8 d5e5 h8h7 e2e4 f5e4 a2d2 d8b6 d2d6 b6b3
+Warning; Bestmove does not match beginning of last PV - move d1d4 from Baseline
+Info; info depth 9 seldepth 12 multipv 1 score cp 117 nodes 38596 nps 465012 hashfull 5 tbhits 0 time 83 pv e3c5 e4e3 d5d7 e3f2 g1f2 h7f7 d7f7 e8f7
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8 d5e5 h8h7 e2e4 f5e4 a2d2 d8b6 d2d6 b6b3 c1e3 a8a6 d6d5 b3c4
+Warning; Bestmove does not match beginning of last PV - move g1h2 from Baseline
+Info; info depth 10 seldepth 15 multipv 1 score cp 60 nodes 43012 nps 438897 hashfull 11 tbhits 0 time 98 pv d4e4 a6c6 e3g5 e8f8 d5d7 h7d7 e5h8 f8f7 h8h5 f7f8 h5h8 f8f7
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8 d5e5 h8h7 e2e4 f5e4 a2d2 d8b6 d2d6 b6b3 c1e3 a8a6 d6d5 b3c4 d1d4 c4c2
+Warning; Bestmove does not match beginning of last PV - move d4e4 from Baseline
+Info; info depth 9 seldepth 11 multipv 1 score cp 151 nodes 45649 nps 461101 hashfull 8 tbhits 0 time 99 pv h3h4 c2c3 e5e4 h7f7 d5h5 c3c6 h5h8 f7f8
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8 d5e5 h8h7 e2e4 f5e4 a2d2 d8b6 d2d6 b6b3 c1e3 a8a6 d6d5 b3c4 d1d4 c4c2 g1h2 g5g4
+Warning; Bestmove does not match beginning of last PV - move c5d5 from Baseline
+Info; info depth 9 seldepth 11 multipv 1 score cp -79 nodes 33922 nps 424025 hashfull 11 tbhits 0 time 80 pv b8e5 g7g8 e5b8 e6f8 e4f4 h7f7 f4f7 g8f7
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8 d5e5 h8h7 e2e4 f5e4 a2d2 d8b6 d2d6 b6b3 c1e3 a8a6 d6d5 b3c4 d1d4 c4c2 g1h2 g5g4 d4e4 g4h3 d5c5 c2b1 e3g5 e8f8 e5b8 f8g7
+Warning; Bestmove does not match beginning of last PV - move h2h1 from Baseline
+Info; info depth 245 seldepth 5 multipv 1 score mate -2 nodes 19234 nps 4808500 hashfull 18 tbhits 0 time 4 pv h2h3 e6g5 h3h4 e2h2
+Position; fen rnbqk2r/ppp1ppbp/6p1/3n4/3P4/2N2N2/PP2PPPP/R1BQKB1R w KQkq - 0 1
+Moves; g2g3 f7f5 f1g2 b8c6 e1g1 e8f8 a2a4 a7a5 d1b3 e7e6 a1a3 g7d4 c3d5 e6d5 f3d4 c6d4 b3e3 d8f6 e3d3 c7c6 f1d1 d4e6 d3d2 g6g5 b2b3 h7h5 h2h3 c8d7 a3a2 f6d8 g2d5 c6d5 d2d5 f8e8 d5e5 h8h7 e2e4 f5e4 a2d2 d8b6 d2d6 b6b3 c1e3 a8a6 d6d5 b3c4 d1d4 c4c2 g1h2 g5g4 d4e4 g4h3 d5c5 c2b1 e3g5 e8f8 e5b8 f8g7 c5d5 b1e4 d5d7 g7g6 f2f3 e4e2
+Finished game 20 (Baseline vs Candidate): 0-1 {Black mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (10+0.1, 1t, NULL - 16MB, varied-openings.epd):
+Elo: 511.50 +/- nan, nElo: 737.02 +/- 152.27
+LOS: 100.00 %, DrawRatio: 10.00 %, PairsRatio: inf
+Games: 20, Wins: 19, Losses: 1, Draws: 0, Points: 19.0 (95.00 %)
+Ptnml(0-2): [0, 0, 1, 0, 9], WL/DD Ratio: inf
+--------------------------------------------------
+
+Player: Baseline
+  Timeouts: 1
+  Crashed: 0
+Player: Candidate
+  Timeouts: 1
+  Crashed: 0
+
+Finished match
+Total Time: 00:07:32 (hours:minutes:seconds)
+

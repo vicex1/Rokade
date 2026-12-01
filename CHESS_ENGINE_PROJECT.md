@@ -207,6 +207,8 @@ Add features **one at a time**. After each, run an SPRT test. Keep it only if it
 
 **Acceptance:** each feature has an SPRT result logged in `docs/decisions.md`. The engine should reach roughly **3000+ Elo** on common rating lists/gauntlets before moving on.
 
+Local test tooling lives in `testing/scripts/`: `run_match.py` runs paired-color Fastchess matches with node or time limits, optional logistic-model SPRT, and randomized supplied openings; `run_spsa.py` tunes bounded UCI search parameters through paired-color matches. They save experiment logs and metadata but do not replace the need for a suitable opening suite, a baseline build, and recorded strength-validation results.
+
 ---
 
 ### Phase 4: Neural Evaluation, NNUE (Months 3-6)

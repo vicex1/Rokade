@@ -1,0 +1,107 @@
+{
+  "started_at": "2026-12-01T10:03:09.246416+00:00",
+  "finished_at": "2026-12-01T10:03:35.737800+00:00",
+  "exit_code": 0,
+  "command": [
+    "/opt/homebrew/bin/fastchess",
+    "-engine",
+    "cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine",
+    "name=Candidate",
+    "proto=uci",
+    "nodes=2000",
+    "option.AspirationWindow=63",
+    "option.NullMoveBaseReduction=1",
+    "option.ReverseFutilityMargin=68",
+    "option.LmrDeepReduction=1",
+    "option.RazoringMargin=161",
+    "-engine",
+    "cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine",
+    "name=Baseline",
+    "proto=uci",
+    "nodes=2000",
+    "option.AspirationWindow=115",
+    "option.NullMoveBaseReduction=2",
+    "option.ReverseFutilityMargin=90",
+    "option.LmrDeepReduction=2",
+    "option.RazoringMargin=217",
+    "-openings",
+    "file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd",
+    "format=epd",
+    "order=random",
+    "-srand",
+    "20261201",
+    "-rounds",
+    "10",
+    "-games",
+    "2",
+    "-concurrency",
+    "1",
+    "-pgnout",
+    "file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-20261201/iteration-0002.log.pgn",
+    "notation=uci",
+    "append=false",
+    "-config",
+    "outname=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-20261201/iteration-0002.log.fastchess.json"
+  ],
+  "config": {
+    "fastchess": "/opt/homebrew/bin/fastchess",
+    "candidate": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine",
+    "baseline": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine",
+    "openings": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd",
+    "opening_format": "epd",
+    "output": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-20261201/iteration-0002.log",
+    "nodes": 2000,
+    "time_control": null,
+    "rounds": 10,
+    "concurrency": 1,
+    "maxmoves": null,
+    "seed": 20261201,
+    "candidate_options": [
+      [
+        "AspirationWindow",
+        "63"
+      ],
+      [
+        "NullMoveBaseReduction",
+        "1"
+      ],
+      [
+        "ReverseFutilityMargin",
+        "68"
+      ],
+      [
+        "LmrDeepReduction",
+        "1"
+      ],
+      [
+        "RazoringMargin",
+        "161"
+      ]
+    ],
+    "baseline_options": [
+      [
+        "AspirationWindow",
+        "115"
+      ],
+      [
+        "NullMoveBaseReduction",
+        "2"
+      ],
+      [
+        "ReverseFutilityMargin",
+        "90"
+      ],
+      [
+        "LmrDeepReduction",
+        "2"
+      ],
+      [
+        "RazoringMargin",
+        "217"
+      ]
+    ],
+    "sprt": null
+  },
+  "pgn": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-20261201/iteration-0002.log.pgn",
+  "fastchess_resume_config": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-20261201/iteration-0002.log.fastchess.json"
+}

@@ -12,3 +12,8 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: Run engine tests
         run: cargo test --manifest-path engine/Cargo.toml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Test match runner
+        run: python -m unittest discover -s testing/scripts -p 'test_*.py'

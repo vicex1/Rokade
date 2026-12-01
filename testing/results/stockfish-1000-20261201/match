@@ -1,0 +1,2357 @@
+Started: 2026-12-01T10:28:57.635597+00:00
+Command: /opt/homebrew/bin/fastchess -engine 'cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine' name=Candidate proto=uci nodes=2000 -engine cmd=/opt/homebrew/Cellar/stockfish/19/bin/stockfish name=Baseline proto=uci nodes=2000 -openings 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd' format=epd order=random -srand 20261201 -rounds 500 -games 2 -concurrency 1 -pgnout 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1000-20261201/match.pgn' notation=uci append=false -config 'outname=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1000-20261201/match.fastchess.json'
+
+Indexing opening suite...
+Started game 1 of 1000 (Candidate vs Baseline)
+Finished game 1 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 2 of 1000 (Baseline vs Candidate)
+Finished game 2 (Baseline vs Candidate): 1-0 {White mates}
+Started game 3 of 1000 (Candidate vs Baseline)
+Finished game 3 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 4 of 1000 (Baseline vs Candidate)
+Finished game 4 (Baseline vs Candidate): 1-0 {White mates}
+Started game 5 of 1000 (Candidate vs Baseline)
+Finished game 5 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 6 of 1000 (Baseline vs Candidate)
+Finished game 6 (Baseline vs Candidate): 1-0 {White mates}
+Started game 7 of 1000 (Candidate vs Baseline)
+Finished game 7 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 8 of 1000 (Baseline vs Candidate)
+Finished game 8 (Baseline vs Candidate): 1-0 {White mates}
+Started game 9 of 1000 (Candidate vs Baseline)
+Finished game 9 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 10 of 1000 (Baseline vs Candidate)
+Finished game 10 (Baseline vs Candidate): 1-0 {White mates}
+Started game 11 of 1000 (Candidate vs Baseline)
+Finished game 11 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 12 of 1000 (Baseline vs Candidate)
+Finished game 12 (Baseline vs Candidate): 1-0 {White mates}
+Started game 13 of 1000 (Candidate vs Baseline)
+Finished game 13 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 14 of 1000 (Baseline vs Candidate)
+Finished game 14 (Baseline vs Candidate): 1-0 {White mates}
+Started game 15 of 1000 (Candidate vs Baseline)
+Finished game 15 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 16 of 1000 (Baseline vs Candidate)
+Finished game 16 (Baseline vs Candidate): 1-0 {White mates}
+Started game 17 of 1000 (Candidate vs Baseline)
+Finished game 17 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 18 of 1000 (Baseline vs Candidate)
+Finished game 18 (Baseline vs Candidate): 1-0 {White mates}
+Started game 19 of 1000 (Candidate vs Baseline)
+Finished game 19 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 20 of 1000 (Baseline vs Candidate)
+Finished game 20 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 20, Wins: 0, Losses: 20, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [10, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 21 of 1000 (Candidate vs Baseline)
+Finished game 21 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 22 of 1000 (Baseline vs Candidate)
+Finished game 22 (Baseline vs Candidate): 1-0 {White mates}
+Started game 23 of 1000 (Candidate vs Baseline)
+Finished game 23 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 24 of 1000 (Baseline vs Candidate)
+Finished game 24 (Baseline vs Candidate): 1-0 {White mates}
+Started game 25 of 1000 (Candidate vs Baseline)
+Finished game 25 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 26 of 1000 (Baseline vs Candidate)
+Finished game 26 (Baseline vs Candidate): 1-0 {White mates}
+Started game 27 of 1000 (Candidate vs Baseline)
+Finished game 27 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 28 of 1000 (Baseline vs Candidate)
+Finished game 28 (Baseline vs Candidate): 1-0 {White mates}
+Started game 29 of 1000 (Candidate vs Baseline)
+Finished game 29 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 30 of 1000 (Baseline vs Candidate)
+Finished game 30 (Baseline vs Candidate): 1-0 {White mates}
+Started game 31 of 1000 (Candidate vs Baseline)
+Finished game 31 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 32 of 1000 (Baseline vs Candidate)
+Finished game 32 (Baseline vs Candidate): 1-0 {White mates}
+Started game 33 of 1000 (Candidate vs Baseline)
+Finished game 33 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 34 of 1000 (Baseline vs Candidate)
+Finished game 34 (Baseline vs Candidate): 1-0 {White mates}
+Started game 35 of 1000 (Candidate vs Baseline)
+Finished game 35 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 36 of 1000 (Baseline vs Candidate)
+Finished game 36 (Baseline vs Candidate): 1-0 {White mates}
+Started game 37 of 1000 (Candidate vs Baseline)
+Finished game 37 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 38 of 1000 (Baseline vs Candidate)
+Finished game 38 (Baseline vs Candidate): 1-0 {White mates}
+Started game 39 of 1000 (Candidate vs Baseline)
+Finished game 39 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 40 of 1000 (Baseline vs Candidate)
+Finished game 40 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 40, Wins: 0, Losses: 40, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [20, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 41 of 1000 (Candidate vs Baseline)
+Finished game 41 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 42 of 1000 (Baseline vs Candidate)
+Finished game 42 (Baseline vs Candidate): 1-0 {White mates}
+Started game 43 of 1000 (Candidate vs Baseline)
+Finished game 43 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 44 of 1000 (Baseline vs Candidate)
+Finished game 44 (Baseline vs Candidate): 1-0 {White mates}
+Started game 45 of 1000 (Candidate vs Baseline)
+Finished game 45 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 46 of 1000 (Baseline vs Candidate)
+Finished game 46 (Baseline vs Candidate): 1-0 {White mates}
+Started game 47 of 1000 (Candidate vs Baseline)
+Finished game 47 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 48 of 1000 (Baseline vs Candidate)
+Finished game 48 (Baseline vs Candidate): 1-0 {White mates}
+Started game 49 of 1000 (Candidate vs Baseline)
+Finished game 49 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 50 of 1000 (Baseline vs Candidate)
+Finished game 50 (Baseline vs Candidate): 1-0 {White mates}
+Started game 51 of 1000 (Candidate vs Baseline)
+Finished game 51 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 52 of 1000 (Baseline vs Candidate)
+Finished game 52 (Baseline vs Candidate): 1-0 {White mates}
+Started game 53 of 1000 (Candidate vs Baseline)
+Finished game 53 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 54 of 1000 (Baseline vs Candidate)
+Finished game 54 (Baseline vs Candidate): 1-0 {White mates}
+Started game 55 of 1000 (Candidate vs Baseline)
+Finished game 55 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 56 of 1000 (Baseline vs Candidate)
+Finished game 56 (Baseline vs Candidate): 1-0 {White mates}
+Started game 57 of 1000 (Candidate vs Baseline)
+Finished game 57 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 58 of 1000 (Baseline vs Candidate)
+Finished game 58 (Baseline vs Candidate): 1-0 {White mates}
+Started game 59 of 1000 (Candidate vs Baseline)
+Finished game 59 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 60 of 1000 (Baseline vs Candidate)
+Finished game 60 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 60, Wins: 0, Losses: 60, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [30, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 61 of 1000 (Candidate vs Baseline)
+Finished game 61 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 62 of 1000 (Baseline vs Candidate)
+Finished game 62 (Baseline vs Candidate): 1-0 {White mates}
+Started game 63 of 1000 (Candidate vs Baseline)
+Finished game 63 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 64 of 1000 (Baseline vs Candidate)
+Finished game 64 (Baseline vs Candidate): 1-0 {White mates}
+Started game 65 of 1000 (Candidate vs Baseline)
+Finished game 65 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 66 of 1000 (Baseline vs Candidate)
+Finished game 66 (Baseline vs Candidate): 1-0 {White mates}
+Started game 67 of 1000 (Candidate vs Baseline)
+Finished game 67 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 68 of 1000 (Baseline vs Candidate)
+Finished game 68 (Baseline vs Candidate): 1-0 {White mates}
+Started game 69 of 1000 (Candidate vs Baseline)
+Finished game 69 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 70 of 1000 (Baseline vs Candidate)
+Finished game 70 (Baseline vs Candidate): 1-0 {White mates}
+Started game 71 of 1000 (Candidate vs Baseline)
+Finished game 71 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 72 of 1000 (Baseline vs Candidate)
+Finished game 72 (Baseline vs Candidate): 1-0 {White mates}
+Started game 73 of 1000 (Candidate vs Baseline)
+Finished game 73 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 74 of 1000 (Baseline vs Candidate)
+Finished game 74 (Baseline vs Candidate): 1-0 {White mates}
+Started game 75 of 1000 (Candidate vs Baseline)
+Finished game 75 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 76 of 1000 (Baseline vs Candidate)
+Finished game 76 (Baseline vs Candidate): 1-0 {White mates}
+Started game 77 of 1000 (Candidate vs Baseline)
+Finished game 77 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 78 of 1000 (Baseline vs Candidate)
+Finished game 78 (Baseline vs Candidate): 1-0 {White mates}
+Started game 79 of 1000 (Candidate vs Baseline)
+Finished game 79 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 80 of 1000 (Baseline vs Candidate)
+Finished game 80 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 80, Wins: 0, Losses: 80, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [40, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 81 of 1000 (Candidate vs Baseline)
+Finished game 81 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 82 of 1000 (Baseline vs Candidate)
+Finished game 82 (Baseline vs Candidate): 1-0 {White mates}
+Started game 83 of 1000 (Candidate vs Baseline)
+Finished game 83 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 84 of 1000 (Baseline vs Candidate)
+Finished game 84 (Baseline vs Candidate): 1-0 {White mates}
+Started game 85 of 1000 (Candidate vs Baseline)
+Finished game 85 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 86 of 1000 (Baseline vs Candidate)
+Finished game 86 (Baseline vs Candidate): 1-0 {White mates}
+Started game 87 of 1000 (Candidate vs Baseline)
+Finished game 87 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 88 of 1000 (Baseline vs Candidate)
+Finished game 88 (Baseline vs Candidate): 1-0 {White mates}
+Started game 89 of 1000 (Candidate vs Baseline)
+Finished game 89 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 90 of 1000 (Baseline vs Candidate)
+Finished game 90 (Baseline vs Candidate): 1-0 {White mates}
+Started game 91 of 1000 (Candidate vs Baseline)
+Finished game 91 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 92 of 1000 (Baseline vs Candidate)
+Finished game 92 (Baseline vs Candidate): 1-0 {White mates}
+Started game 93 of 1000 (Candidate vs Baseline)
+Finished game 93 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 94 of 1000 (Baseline vs Candidate)
+Finished game 94 (Baseline vs Candidate): 1-0 {White mates}
+Started game 95 of 1000 (Candidate vs Baseline)
+Finished game 95 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 96 of 1000 (Baseline vs Candidate)
+Finished game 96 (Baseline vs Candidate): 1-0 {White mates}
+Started game 97 of 1000 (Candidate vs Baseline)
+Finished game 97 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 98 of 1000 (Baseline vs Candidate)
+Finished game 98 (Baseline vs Candidate): 1-0 {White mates}
+Started game 99 of 1000 (Candidate vs Baseline)
+Finished game 99 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 100 of 1000 (Baseline vs Candidate)
+Finished game 100 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 100, Wins: 0, Losses: 100, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [50, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 101 of 1000 (Candidate vs Baseline)
+Finished game 101 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 102 of 1000 (Baseline vs Candidate)
+Finished game 102 (Baseline vs Candidate): 1-0 {White mates}
+Started game 103 of 1000 (Candidate vs Baseline)
+Finished game 103 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 104 of 1000 (Baseline vs Candidate)
+Finished game 104 (Baseline vs Candidate): 1-0 {White mates}
+Started game 105 of 1000 (Candidate vs Baseline)
+Finished game 105 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 106 of 1000 (Baseline vs Candidate)
+Finished game 106 (Baseline vs Candidate): 1-0 {White mates}
+Started game 107 of 1000 (Candidate vs Baseline)
+Finished game 107 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 108 of 1000 (Baseline vs Candidate)
+Finished game 108 (Baseline vs Candidate): 1-0 {White mates}
+Started game 109 of 1000 (Candidate vs Baseline)
+Finished game 109 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 110 of 1000 (Baseline vs Candidate)
+Finished game 110 (Baseline vs Candidate): 1-0 {White mates}
+Started game 111 of 1000 (Candidate vs Baseline)
+Finished game 111 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 112 of 1000 (Baseline vs Candidate)
+Finished game 112 (Baseline vs Candidate): 1-0 {White mates}
+Started game 113 of 1000 (Candidate vs Baseline)
+Finished game 113 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 114 of 1000 (Baseline vs Candidate)
+Finished game 114 (Baseline vs Candidate): 1-0 {White mates}
+Started game 115 of 1000 (Candidate vs Baseline)
+Finished game 115 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 116 of 1000 (Baseline vs Candidate)
+Finished game 116 (Baseline vs Candidate): 1-0 {White mates}
+Started game 117 of 1000 (Candidate vs Baseline)
+Finished game 117 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 118 of 1000 (Baseline vs Candidate)
+Finished game 118 (Baseline vs Candidate): 1-0 {White mates}
+Started game 119 of 1000 (Candidate vs Baseline)
+Finished game 119 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 120 of 1000 (Baseline vs Candidate)
+Finished game 120 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 120, Wins: 0, Losses: 120, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [60, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 121 of 1000 (Candidate vs Baseline)
+Finished game 121 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 122 of 1000 (Baseline vs Candidate)
+Finished game 122 (Baseline vs Candidate): 1-0 {White mates}
+Started game 123 of 1000 (Candidate vs Baseline)
+Finished game 123 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 124 of 1000 (Baseline vs Candidate)
+Finished game 124 (Baseline vs Candidate): 1-0 {White mates}
+Started game 125 of 1000 (Candidate vs Baseline)
+Finished game 125 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 126 of 1000 (Baseline vs Candidate)
+Finished game 126 (Baseline vs Candidate): 1-0 {White mates}
+Started game 127 of 1000 (Candidate vs Baseline)
+Finished game 127 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 128 of 1000 (Baseline vs Candidate)
+Finished game 128 (Baseline vs Candidate): 1-0 {White mates}
+Started game 129 of 1000 (Candidate vs Baseline)
+Finished game 129 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 130 of 1000 (Baseline vs Candidate)
+Finished game 130 (Baseline vs Candidate): 1-0 {White mates}
+Started game 131 of 1000 (Candidate vs Baseline)
+Finished game 131 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 132 of 1000 (Baseline vs Candidate)
+Finished game 132 (Baseline vs Candidate): 1-0 {White mates}
+Started game 133 of 1000 (Candidate vs Baseline)
+Finished game 133 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 134 of 1000 (Baseline vs Candidate)
+Finished game 134 (Baseline vs Candidate): 1-0 {White mates}
+Started game 135 of 1000 (Candidate vs Baseline)
+Finished game 135 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 136 of 1000 (Baseline vs Candidate)
+Finished game 136 (Baseline vs Candidate): 1-0 {White mates}
+Started game 137 of 1000 (Candidate vs Baseline)
+Finished game 137 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 138 of 1000 (Baseline vs Candidate)
+Finished game 138 (Baseline vs Candidate): 1-0 {White mates}
+Started game 139 of 1000 (Candidate vs Baseline)
+Finished game 139 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 140 of 1000 (Baseline vs Candidate)
+Finished game 140 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 140, Wins: 0, Losses: 140, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [70, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 141 of 1000 (Candidate vs Baseline)
+Finished game 141 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 142 of 1000 (Baseline vs Candidate)
+Finished game 142 (Baseline vs Candidate): 1-0 {White mates}
+Started game 143 of 1000 (Candidate vs Baseline)
+Finished game 143 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 144 of 1000 (Baseline vs Candidate)
+Finished game 144 (Baseline vs Candidate): 1-0 {White mates}
+Started game 145 of 1000 (Candidate vs Baseline)
+Finished game 145 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 146 of 1000 (Baseline vs Candidate)
+Finished game 146 (Baseline vs Candidate): 1-0 {White mates}
+Started game 147 of 1000 (Candidate vs Baseline)
+Finished game 147 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 148 of 1000 (Baseline vs Candidate)
+Finished game 148 (Baseline vs Candidate): 1-0 {White mates}
+Started game 149 of 1000 (Candidate vs Baseline)
+Finished game 149 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 150 of 1000 (Baseline vs Candidate)
+Finished game 150 (Baseline vs Candidate): 1-0 {White mates}
+Started game 151 of 1000 (Candidate vs Baseline)
+Finished game 151 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 152 of 1000 (Baseline vs Candidate)
+Finished game 152 (Baseline vs Candidate): 1-0 {White mates}
+Started game 153 of 1000 (Candidate vs Baseline)
+Finished game 153 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 154 of 1000 (Baseline vs Candidate)
+Finished game 154 (Baseline vs Candidate): 1-0 {White mates}
+Started game 155 of 1000 (Candidate vs Baseline)
+Finished game 155 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 156 of 1000 (Baseline vs Candidate)
+Finished game 156 (Baseline vs Candidate): 1-0 {White mates}
+Started game 157 of 1000 (Candidate vs Baseline)
+Finished game 157 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 158 of 1000 (Baseline vs Candidate)
+Finished game 158 (Baseline vs Candidate): 1-0 {White mates}
+Started game 159 of 1000 (Candidate vs Baseline)
+Finished game 159 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 160 of 1000 (Baseline vs Candidate)
+Finished game 160 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 160, Wins: 0, Losses: 160, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [80, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 161 of 1000 (Candidate vs Baseline)
+Finished game 161 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 162 of 1000 (Baseline vs Candidate)
+Finished game 162 (Baseline vs Candidate): 1-0 {White mates}
+Started game 163 of 1000 (Candidate vs Baseline)
+Finished game 163 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 164 of 1000 (Baseline vs Candidate)
+Finished game 164 (Baseline vs Candidate): 1-0 {White mates}
+Started game 165 of 1000 (Candidate vs Baseline)
+Finished game 165 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 166 of 1000 (Baseline vs Candidate)
+Finished game 166 (Baseline vs Candidate): 1-0 {White mates}
+Started game 167 of 1000 (Candidate vs Baseline)
+Finished game 167 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 168 of 1000 (Baseline vs Candidate)
+Finished game 168 (Baseline vs Candidate): 1-0 {White mates}
+Started game 169 of 1000 (Candidate vs Baseline)
+Finished game 169 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 170 of 1000 (Baseline vs Candidate)
+Finished game 170 (Baseline vs Candidate): 1-0 {White mates}
+Started game 171 of 1000 (Candidate vs Baseline)
+Finished game 171 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 172 of 1000 (Baseline vs Candidate)
+Finished game 172 (Baseline vs Candidate): 1-0 {White mates}
+Started game 173 of 1000 (Candidate vs Baseline)
+Finished game 173 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 174 of 1000 (Baseline vs Candidate)
+Finished game 174 (Baseline vs Candidate): 1-0 {White mates}
+Started game 175 of 1000 (Candidate vs Baseline)
+Finished game 175 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 176 of 1000 (Baseline vs Candidate)
+Finished game 176 (Baseline vs Candidate): 1-0 {White mates}
+Started game 177 of 1000 (Candidate vs Baseline)
+Finished game 177 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 178 of 1000 (Baseline vs Candidate)
+Finished game 178 (Baseline vs Candidate): 1-0 {White mates}
+Started game 179 of 1000 (Candidate vs Baseline)
+Finished game 179 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 180 of 1000 (Baseline vs Candidate)
+Finished game 180 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 180, Wins: 0, Losses: 180, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [90, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 181 of 1000 (Candidate vs Baseline)
+Finished game 181 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 182 of 1000 (Baseline vs Candidate)
+Finished game 182 (Baseline vs Candidate): 1-0 {White mates}
+Started game 183 of 1000 (Candidate vs Baseline)
+Finished game 183 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 184 of 1000 (Baseline vs Candidate)
+Finished game 184 (Baseline vs Candidate): 1-0 {White mates}
+Started game 185 of 1000 (Candidate vs Baseline)
+Finished game 185 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 186 of 1000 (Baseline vs Candidate)
+Finished game 186 (Baseline vs Candidate): 1-0 {White mates}
+Started game 187 of 1000 (Candidate vs Baseline)
+Finished game 187 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 188 of 1000 (Baseline vs Candidate)
+Finished game 188 (Baseline vs Candidate): 1-0 {White mates}
+Started game 189 of 1000 (Candidate vs Baseline)
+Finished game 189 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 190 of 1000 (Baseline vs Candidate)
+Finished game 190 (Baseline vs Candidate): 1-0 {White mates}
+Started game 191 of 1000 (Candidate vs Baseline)
+Finished game 191 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 192 of 1000 (Baseline vs Candidate)
+Finished game 192 (Baseline vs Candidate): 1-0 {White mates}
+Started game 193 of 1000 (Candidate vs Baseline)
+Finished game 193 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 194 of 1000 (Baseline vs Candidate)
+Finished game 194 (Baseline vs Candidate): 1-0 {White mates}
+Started game 195 of 1000 (Candidate vs Baseline)
+Finished game 195 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 196 of 1000 (Baseline vs Candidate)
+Finished game 196 (Baseline vs Candidate): 1-0 {White mates}
+Started game 197 of 1000 (Candidate vs Baseline)
+Finished game 197 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 198 of 1000 (Baseline vs Candidate)
+Finished game 198 (Baseline vs Candidate): 1-0 {White mates}
+Started game 199 of 1000 (Candidate vs Baseline)
+Finished game 199 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 200 of 1000 (Baseline vs Candidate)
+Finished game 200 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 200, Wins: 0, Losses: 200, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [100, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 201 of 1000 (Candidate vs Baseline)
+Finished game 201 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 202 of 1000 (Baseline vs Candidate)
+Finished game 202 (Baseline vs Candidate): 1-0 {White mates}
+Started game 203 of 1000 (Candidate vs Baseline)
+Finished game 203 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 204 of 1000 (Baseline vs Candidate)
+Finished game 204 (Baseline vs Candidate): 1-0 {White mates}
+Started game 205 of 1000 (Candidate vs Baseline)
+Finished game 205 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 206 of 1000 (Baseline vs Candidate)
+Finished game 206 (Baseline vs Candidate): 1-0 {White mates}
+Started game 207 of 1000 (Candidate vs Baseline)
+Finished game 207 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 208 of 1000 (Baseline vs Candidate)
+Finished game 208 (Baseline vs Candidate): 1-0 {White mates}
+Started game 209 of 1000 (Candidate vs Baseline)
+Finished game 209 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 210 of 1000 (Baseline vs Candidate)
+Finished game 210 (Baseline vs Candidate): 1-0 {White mates}
+Started game 211 of 1000 (Candidate vs Baseline)
+Finished game 211 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 212 of 1000 (Baseline vs Candidate)
+Finished game 212 (Baseline vs Candidate): 1-0 {White mates}
+Started game 213 of 1000 (Candidate vs Baseline)
+Finished game 213 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 214 of 1000 (Baseline vs Candidate)
+Finished game 214 (Baseline vs Candidate): 1-0 {White mates}
+Started game 215 of 1000 (Candidate vs Baseline)
+Finished game 215 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 216 of 1000 (Baseline vs Candidate)
+Finished game 216 (Baseline vs Candidate): 1-0 {White mates}
+Started game 217 of 1000 (Candidate vs Baseline)
+Finished game 217 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 218 of 1000 (Baseline vs Candidate)
+Finished game 218 (Baseline vs Candidate): 1-0 {White mates}
+Started game 219 of 1000 (Candidate vs Baseline)
+Finished game 219 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 220 of 1000 (Baseline vs Candidate)
+Finished game 220 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 220, Wins: 0, Losses: 220, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [110, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 221 of 1000 (Candidate vs Baseline)
+Finished game 221 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 222 of 1000 (Baseline vs Candidate)
+Finished game 222 (Baseline vs Candidate): 1-0 {White mates}
+Started game 223 of 1000 (Candidate vs Baseline)
+Finished game 223 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 224 of 1000 (Baseline vs Candidate)
+Finished game 224 (Baseline vs Candidate): 1-0 {White mates}
+Started game 225 of 1000 (Candidate vs Baseline)
+Finished game 225 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 226 of 1000 (Baseline vs Candidate)
+Finished game 226 (Baseline vs Candidate): 1-0 {White mates}
+Started game 227 of 1000 (Candidate vs Baseline)
+Finished game 227 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 228 of 1000 (Baseline vs Candidate)
+Finished game 228 (Baseline vs Candidate): 1-0 {White mates}
+Started game 229 of 1000 (Candidate vs Baseline)
+Finished game 229 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 230 of 1000 (Baseline vs Candidate)
+Finished game 230 (Baseline vs Candidate): 1-0 {White mates}
+Started game 231 of 1000 (Candidate vs Baseline)
+Finished game 231 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 232 of 1000 (Baseline vs Candidate)
+Finished game 232 (Baseline vs Candidate): 1-0 {White mates}
+Started game 233 of 1000 (Candidate vs Baseline)
+Finished game 233 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 234 of 1000 (Baseline vs Candidate)
+Finished game 234 (Baseline vs Candidate): 1-0 {White mates}
+Started game 235 of 1000 (Candidate vs Baseline)
+Finished game 235 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 236 of 1000 (Baseline vs Candidate)
+Finished game 236 (Baseline vs Candidate): 1-0 {White mates}
+Started game 237 of 1000 (Candidate vs Baseline)
+Finished game 237 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 238 of 1000 (Baseline vs Candidate)
+Finished game 238 (Baseline vs Candidate): 1-0 {White mates}
+Started game 239 of 1000 (Candidate vs Baseline)
+Finished game 239 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 240 of 1000 (Baseline vs Candidate)
+Finished game 240 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 240, Wins: 0, Losses: 240, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [120, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 241 of 1000 (Candidate vs Baseline)
+Finished game 241 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 242 of 1000 (Baseline vs Candidate)
+Finished game 242 (Baseline vs Candidate): 1-0 {White mates}
+Started game 243 of 1000 (Candidate vs Baseline)
+Finished game 243 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 244 of 1000 (Baseline vs Candidate)
+Finished game 244 (Baseline vs Candidate): 1-0 {White mates}
+Started game 245 of 1000 (Candidate vs Baseline)
+Finished game 245 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 246 of 1000 (Baseline vs Candidate)
+Finished game 246 (Baseline vs Candidate): 1-0 {White mates}
+Started game 247 of 1000 (Candidate vs Baseline)
+Finished game 247 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 248 of 1000 (Baseline vs Candidate)
+Finished game 248 (Baseline vs Candidate): 1-0 {White mates}
+Started game 249 of 1000 (Candidate vs Baseline)
+Finished game 249 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 250 of 1000 (Baseline vs Candidate)
+Finished game 250 (Baseline vs Candidate): 1-0 {White mates}
+Started game 251 of 1000 (Candidate vs Baseline)
+Finished game 251 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 252 of 1000 (Baseline vs Candidate)
+Finished game 252 (Baseline vs Candidate): 1-0 {White mates}
+Started game 253 of 1000 (Candidate vs Baseline)
+Finished game 253 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 254 of 1000 (Baseline vs Candidate)
+Finished game 254 (Baseline vs Candidate): 1-0 {White mates}
+Started game 255 of 1000 (Candidate vs Baseline)
+Finished game 255 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 256 of 1000 (Baseline vs Candidate)
+Finished game 256 (Baseline vs Candidate): 1-0 {White mates}
+Started game 257 of 1000 (Candidate vs Baseline)
+Finished game 257 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 258 of 1000 (Baseline vs Candidate)
+Finished game 258 (Baseline vs Candidate): 1-0 {White mates}
+Started game 259 of 1000 (Candidate vs Baseline)
+Finished game 259 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 260 of 1000 (Baseline vs Candidate)
+Finished game 260 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 260, Wins: 0, Losses: 260, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [130, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 261 of 1000 (Candidate vs Baseline)
+Finished game 261 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 262 of 1000 (Baseline vs Candidate)
+Finished game 262 (Baseline vs Candidate): 1-0 {White mates}
+Started game 263 of 1000 (Candidate vs Baseline)
+Finished game 263 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 264 of 1000 (Baseline vs Candidate)
+Finished game 264 (Baseline vs Candidate): 1-0 {White mates}
+Started game 265 of 1000 (Candidate vs Baseline)
+Finished game 265 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 266 of 1000 (Baseline vs Candidate)
+Finished game 266 (Baseline vs Candidate): 1-0 {White mates}
+Started game 267 of 1000 (Candidate vs Baseline)
+Finished game 267 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 268 of 1000 (Baseline vs Candidate)
+Finished game 268 (Baseline vs Candidate): 1-0 {White mates}
+Started game 269 of 1000 (Candidate vs Baseline)
+Finished game 269 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 270 of 1000 (Baseline vs Candidate)
+Finished game 270 (Baseline vs Candidate): 1-0 {White mates}
+Started game 271 of 1000 (Candidate vs Baseline)
+Finished game 271 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 272 of 1000 (Baseline vs Candidate)
+Finished game 272 (Baseline vs Candidate): 1-0 {White mates}
+Started game 273 of 1000 (Candidate vs Baseline)
+Finished game 273 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 274 of 1000 (Baseline vs Candidate)
+Finished game 274 (Baseline vs Candidate): 1-0 {White mates}
+Started game 275 of 1000 (Candidate vs Baseline)
+Finished game 275 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 276 of 1000 (Baseline vs Candidate)
+Finished game 276 (Baseline vs Candidate): 1-0 {White mates}
+Started game 277 of 1000 (Candidate vs Baseline)
+Finished game 277 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 278 of 1000 (Baseline vs Candidate)
+Finished game 278 (Baseline vs Candidate): 1-0 {White mates}
+Started game 279 of 1000 (Candidate vs Baseline)
+Finished game 279 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 280 of 1000 (Baseline vs Candidate)
+Finished game 280 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 280, Wins: 0, Losses: 280, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [140, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 281 of 1000 (Candidate vs Baseline)
+Finished game 281 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 282 of 1000 (Baseline vs Candidate)
+Finished game 282 (Baseline vs Candidate): 1-0 {White mates}
+Started game 283 of 1000 (Candidate vs Baseline)
+Finished game 283 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 284 of 1000 (Baseline vs Candidate)
+Finished game 284 (Baseline vs Candidate): 1-0 {White mates}
+Started game 285 of 1000 (Candidate vs Baseline)
+Finished game 285 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 286 of 1000 (Baseline vs Candidate)
+Finished game 286 (Baseline vs Candidate): 1-0 {White mates}
+Started game 287 of 1000 (Candidate vs Baseline)
+Finished game 287 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 288 of 1000 (Baseline vs Candidate)
+Finished game 288 (Baseline vs Candidate): 1-0 {White mates}
+Started game 289 of 1000 (Candidate vs Baseline)
+Finished game 289 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 290 of 1000 (Baseline vs Candidate)
+Finished game 290 (Baseline vs Candidate): 1-0 {White mates}
+Started game 291 of 1000 (Candidate vs Baseline)
+Finished game 291 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 292 of 1000 (Baseline vs Candidate)
+Finished game 292 (Baseline vs Candidate): 1-0 {White mates}
+Started game 293 of 1000 (Candidate vs Baseline)
+Finished game 293 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 294 of 1000 (Baseline vs Candidate)
+Finished game 294 (Baseline vs Candidate): 1-0 {White mates}
+Started game 295 of 1000 (Candidate vs Baseline)
+Finished game 295 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 296 of 1000 (Baseline vs Candidate)
+Finished game 296 (Baseline vs Candidate): 1-0 {White mates}
+Started game 297 of 1000 (Candidate vs Baseline)
+Finished game 297 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 298 of 1000 (Baseline vs Candidate)
+Finished game 298 (Baseline vs Candidate): 1-0 {White mates}
+Started game 299 of 1000 (Candidate vs Baseline)
+Finished game 299 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 300 of 1000 (Baseline vs Candidate)
+Finished game 300 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 300, Wins: 0, Losses: 300, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [150, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 301 of 1000 (Candidate vs Baseline)
+Finished game 301 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 302 of 1000 (Baseline vs Candidate)
+Finished game 302 (Baseline vs Candidate): 1-0 {White mates}
+Started game 303 of 1000 (Candidate vs Baseline)
+Finished game 303 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 304 of 1000 (Baseline vs Candidate)
+Finished game 304 (Baseline vs Candidate): 1-0 {White mates}
+Started game 305 of 1000 (Candidate vs Baseline)
+Finished game 305 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 306 of 1000 (Baseline vs Candidate)
+Finished game 306 (Baseline vs Candidate): 1-0 {White mates}
+Started game 307 of 1000 (Candidate vs Baseline)
+Finished game 307 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 308 of 1000 (Baseline vs Candidate)
+Finished game 308 (Baseline vs Candidate): 1-0 {White mates}
+Started game 309 of 1000 (Candidate vs Baseline)
+Finished game 309 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 310 of 1000 (Baseline vs Candidate)
+Finished game 310 (Baseline vs Candidate): 1-0 {White mates}
+Started game 311 of 1000 (Candidate vs Baseline)
+Finished game 311 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 312 of 1000 (Baseline vs Candidate)
+Finished game 312 (Baseline vs Candidate): 1-0 {White mates}
+Started game 313 of 1000 (Candidate vs Baseline)
+Finished game 313 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 314 of 1000 (Baseline vs Candidate)
+Finished game 314 (Baseline vs Candidate): 1-0 {White mates}
+Started game 315 of 1000 (Candidate vs Baseline)
+Finished game 315 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 316 of 1000 (Baseline vs Candidate)
+Finished game 316 (Baseline vs Candidate): 1-0 {White mates}
+Started game 317 of 1000 (Candidate vs Baseline)
+Finished game 317 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 318 of 1000 (Baseline vs Candidate)
+Finished game 318 (Baseline vs Candidate): 1-0 {White mates}
+Started game 319 of 1000 (Candidate vs Baseline)
+Finished game 319 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 320 of 1000 (Baseline vs Candidate)
+Finished game 320 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 320, Wins: 0, Losses: 320, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [160, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 321 of 1000 (Candidate vs Baseline)
+Finished game 321 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 322 of 1000 (Baseline vs Candidate)
+Finished game 322 (Baseline vs Candidate): 1-0 {White mates}
+Started game 323 of 1000 (Candidate vs Baseline)
+Finished game 323 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 324 of 1000 (Baseline vs Candidate)
+Finished game 324 (Baseline vs Candidate): 1-0 {White mates}
+Started game 325 of 1000 (Candidate vs Baseline)
+Finished game 325 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 326 of 1000 (Baseline vs Candidate)
+Finished game 326 (Baseline vs Candidate): 1-0 {White mates}
+Started game 327 of 1000 (Candidate vs Baseline)
+Finished game 327 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 328 of 1000 (Baseline vs Candidate)
+Finished game 328 (Baseline vs Candidate): 1-0 {White mates}
+Started game 329 of 1000 (Candidate vs Baseline)
+Finished game 329 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 330 of 1000 (Baseline vs Candidate)
+Finished game 330 (Baseline vs Candidate): 1-0 {White mates}
+Started game 331 of 1000 (Candidate vs Baseline)
+Finished game 331 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 332 of 1000 (Baseline vs Candidate)
+Finished game 332 (Baseline vs Candidate): 1-0 {White mates}
+Started game 333 of 1000 (Candidate vs Baseline)
+Finished game 333 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 334 of 1000 (Baseline vs Candidate)
+Finished game 334 (Baseline vs Candidate): 1-0 {White mates}
+Started game 335 of 1000 (Candidate vs Baseline)
+Finished game 335 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 336 of 1000 (Baseline vs Candidate)
+Finished game 336 (Baseline vs Candidate): 1-0 {White mates}
+Started game 337 of 1000 (Candidate vs Baseline)
+Finished game 337 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 338 of 1000 (Baseline vs Candidate)
+Finished game 338 (Baseline vs Candidate): 1-0 {White mates}
+Started game 339 of 1000 (Candidate vs Baseline)
+Finished game 339 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 340 of 1000 (Baseline vs Candidate)
+Finished game 340 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 340, Wins: 0, Losses: 340, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [170, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 341 of 1000 (Candidate vs Baseline)
+Finished game 341 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 342 of 1000 (Baseline vs Candidate)
+Finished game 342 (Baseline vs Candidate): 1-0 {White mates}
+Started game 343 of 1000 (Candidate vs Baseline)
+Finished game 343 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 344 of 1000 (Baseline vs Candidate)
+Finished game 344 (Baseline vs Candidate): 1-0 {White mates}
+Started game 345 of 1000 (Candidate vs Baseline)
+Finished game 345 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 346 of 1000 (Baseline vs Candidate)
+Finished game 346 (Baseline vs Candidate): 1-0 {White mates}
+Started game 347 of 1000 (Candidate vs Baseline)
+Finished game 347 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 348 of 1000 (Baseline vs Candidate)
+Finished game 348 (Baseline vs Candidate): 1-0 {White mates}
+Started game 349 of 1000 (Candidate vs Baseline)
+Finished game 349 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 350 of 1000 (Baseline vs Candidate)
+Finished game 350 (Baseline vs Candidate): 1-0 {White mates}
+Started game 351 of 1000 (Candidate vs Baseline)
+Finished game 351 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 352 of 1000 (Baseline vs Candidate)
+Finished game 352 (Baseline vs Candidate): 1-0 {White mates}
+Started game 353 of 1000 (Candidate vs Baseline)
+Finished game 353 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 354 of 1000 (Baseline vs Candidate)
+Finished game 354 (Baseline vs Candidate): 1-0 {White mates}
+Started game 355 of 1000 (Candidate vs Baseline)
+Finished game 355 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 356 of 1000 (Baseline vs Candidate)
+Finished game 356 (Baseline vs Candidate): 1-0 {White mates}
+Started game 357 of 1000 (Candidate vs Baseline)
+Finished game 357 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 358 of 1000 (Baseline vs Candidate)
+Finished game 358 (Baseline vs Candidate): 1-0 {White mates}
+Started game 359 of 1000 (Candidate vs Baseline)
+Finished game 359 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 360 of 1000 (Baseline vs Candidate)
+Finished game 360 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 360, Wins: 0, Losses: 360, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [180, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 361 of 1000 (Candidate vs Baseline)
+Finished game 361 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 362 of 1000 (Baseline vs Candidate)
+Finished game 362 (Baseline vs Candidate): 1-0 {White mates}
+Started game 363 of 1000 (Candidate vs Baseline)
+Finished game 363 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 364 of 1000 (Baseline vs Candidate)
+Finished game 364 (Baseline vs Candidate): 1-0 {White mates}
+Started game 365 of 1000 (Candidate vs Baseline)
+Finished game 365 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 366 of 1000 (Baseline vs Candidate)
+Finished game 366 (Baseline vs Candidate): 1-0 {White mates}
+Started game 367 of 1000 (Candidate vs Baseline)
+Finished game 367 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 368 of 1000 (Baseline vs Candidate)
+Finished game 368 (Baseline vs Candidate): 1-0 {White mates}
+Started game 369 of 1000 (Candidate vs Baseline)
+Finished game 369 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 370 of 1000 (Baseline vs Candidate)
+Finished game 370 (Baseline vs Candidate): 1-0 {White mates}
+Started game 371 of 1000 (Candidate vs Baseline)
+Finished game 371 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 372 of 1000 (Baseline vs Candidate)
+Finished game 372 (Baseline vs Candidate): 1-0 {White mates}
+Started game 373 of 1000 (Candidate vs Baseline)
+Finished game 373 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 374 of 1000 (Baseline vs Candidate)
+Finished game 374 (Baseline vs Candidate): 1-0 {White mates}
+Started game 375 of 1000 (Candidate vs Baseline)
+Finished game 375 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 376 of 1000 (Baseline vs Candidate)
+Finished game 376 (Baseline vs Candidate): 1-0 {White mates}
+Started game 377 of 1000 (Candidate vs Baseline)
+Finished game 377 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 378 of 1000 (Baseline vs Candidate)
+Finished game 378 (Baseline vs Candidate): 1-0 {White mates}
+Started game 379 of 1000 (Candidate vs Baseline)
+Finished game 379 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 380 of 1000 (Baseline vs Candidate)
+Finished game 380 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 380, Wins: 0, Losses: 380, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [190, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 381 of 1000 (Candidate vs Baseline)
+Finished game 381 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 382 of 1000 (Baseline vs Candidate)
+Finished game 382 (Baseline vs Candidate): 1-0 {White mates}
+Started game 383 of 1000 (Candidate vs Baseline)
+Finished game 383 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 384 of 1000 (Baseline vs Candidate)
+Finished game 384 (Baseline vs Candidate): 1-0 {White mates}
+Started game 385 of 1000 (Candidate vs Baseline)
+Finished game 385 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 386 of 1000 (Baseline vs Candidate)
+Finished game 386 (Baseline vs Candidate): 1-0 {White mates}
+Started game 387 of 1000 (Candidate vs Baseline)
+Finished game 387 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 388 of 1000 (Baseline vs Candidate)
+Finished game 388 (Baseline vs Candidate): 1-0 {White mates}
+Started game 389 of 1000 (Candidate vs Baseline)
+Finished game 389 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 390 of 1000 (Baseline vs Candidate)
+Finished game 390 (Baseline vs Candidate): 1-0 {White mates}
+Started game 391 of 1000 (Candidate vs Baseline)
+Finished game 391 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 392 of 1000 (Baseline vs Candidate)
+Finished game 392 (Baseline vs Candidate): 1-0 {White mates}
+Started game 393 of 1000 (Candidate vs Baseline)
+Finished game 393 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 394 of 1000 (Baseline vs Candidate)
+Finished game 394 (Baseline vs Candidate): 1-0 {White mates}
+Started game 395 of 1000 (Candidate vs Baseline)
+Finished game 395 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 396 of 1000 (Baseline vs Candidate)
+Finished game 396 (Baseline vs Candidate): 1-0 {White mates}
+Started game 397 of 1000 (Candidate vs Baseline)
+Finished game 397 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 398 of 1000 (Baseline vs Candidate)
+Finished game 398 (Baseline vs Candidate): 1-0 {White mates}
+Started game 399 of 1000 (Candidate vs Baseline)
+Finished game 399 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 400 of 1000 (Baseline vs Candidate)
+Finished game 400 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 400, Wins: 0, Losses: 400, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [200, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 401 of 1000 (Candidate vs Baseline)
+Finished game 401 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 402 of 1000 (Baseline vs Candidate)
+Finished game 402 (Baseline vs Candidate): 1-0 {White mates}
+Started game 403 of 1000 (Candidate vs Baseline)
+Finished game 403 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 404 of 1000 (Baseline vs Candidate)
+Finished game 404 (Baseline vs Candidate): 1-0 {White mates}
+Started game 405 of 1000 (Candidate vs Baseline)
+Finished game 405 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 406 of 1000 (Baseline vs Candidate)
+Finished game 406 (Baseline vs Candidate): 1-0 {White mates}
+Started game 407 of 1000 (Candidate vs Baseline)
+Finished game 407 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 408 of 1000 (Baseline vs Candidate)
+Finished game 408 (Baseline vs Candidate): 1-0 {White mates}
+Started game 409 of 1000 (Candidate vs Baseline)
+Finished game 409 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 410 of 1000 (Baseline vs Candidate)
+Finished game 410 (Baseline vs Candidate): 1-0 {White mates}
+Started game 411 of 1000 (Candidate vs Baseline)
+Finished game 411 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 412 of 1000 (Baseline vs Candidate)
+Finished game 412 (Baseline vs Candidate): 1-0 {White mates}
+Started game 413 of 1000 (Candidate vs Baseline)
+Finished game 413 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 414 of 1000 (Baseline vs Candidate)
+Finished game 414 (Baseline vs Candidate): 1-0 {White mates}
+Started game 415 of 1000 (Candidate vs Baseline)
+Finished game 415 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 416 of 1000 (Baseline vs Candidate)
+Finished game 416 (Baseline vs Candidate): 1-0 {White mates}
+Started game 417 of 1000 (Candidate vs Baseline)
+Finished game 417 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 418 of 1000 (Baseline vs Candidate)
+Finished game 418 (Baseline vs Candidate): 1-0 {White mates}
+Started game 419 of 1000 (Candidate vs Baseline)
+Finished game 419 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 420 of 1000 (Baseline vs Candidate)
+Finished game 420 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 420, Wins: 0, Losses: 420, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [210, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 421 of 1000 (Candidate vs Baseline)
+Finished game 421 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 422 of 1000 (Baseline vs Candidate)
+Finished game 422 (Baseline vs Candidate): 1-0 {White mates}
+Started game 423 of 1000 (Candidate vs Baseline)
+Finished game 423 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 424 of 1000 (Baseline vs Candidate)
+Finished game 424 (Baseline vs Candidate): 1-0 {White mates}
+Started game 425 of 1000 (Candidate vs Baseline)
+Finished game 425 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 426 of 1000 (Baseline vs Candidate)
+Finished game 426 (Baseline vs Candidate): 1-0 {White mates}
+Started game 427 of 1000 (Candidate vs Baseline)
+Finished game 427 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 428 of 1000 (Baseline vs Candidate)
+Finished game 428 (Baseline vs Candidate): 1-0 {White mates}
+Started game 429 of 1000 (Candidate vs Baseline)
+Finished game 429 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 430 of 1000 (Baseline vs Candidate)
+Finished game 430 (Baseline vs Candidate): 1-0 {White mates}
+Started game 431 of 1000 (Candidate vs Baseline)
+Finished game 431 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 432 of 1000 (Baseline vs Candidate)
+Finished game 432 (Baseline vs Candidate): 1-0 {White mates}
+Started game 433 of 1000 (Candidate vs Baseline)
+Finished game 433 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 434 of 1000 (Baseline vs Candidate)
+Finished game 434 (Baseline vs Candidate): 1-0 {White mates}
+Started game 435 of 1000 (Candidate vs Baseline)
+Finished game 435 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 436 of 1000 (Baseline vs Candidate)
+Finished game 436 (Baseline vs Candidate): 1-0 {White mates}
+Started game 437 of 1000 (Candidate vs Baseline)
+Finished game 437 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 438 of 1000 (Baseline vs Candidate)
+Finished game 438 (Baseline vs Candidate): 1-0 {White mates}
+Started game 439 of 1000 (Candidate vs Baseline)
+Finished game 439 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 440 of 1000 (Baseline vs Candidate)
+Finished game 440 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 440, Wins: 0, Losses: 440, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [220, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 441 of 1000 (Candidate vs Baseline)
+Finished game 441 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 442 of 1000 (Baseline vs Candidate)
+Finished game 442 (Baseline vs Candidate): 1-0 {White mates}
+Started game 443 of 1000 (Candidate vs Baseline)
+Finished game 443 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 444 of 1000 (Baseline vs Candidate)
+Finished game 444 (Baseline vs Candidate): 1-0 {White mates}
+Started game 445 of 1000 (Candidate vs Baseline)
+Finished game 445 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 446 of 1000 (Baseline vs Candidate)
+Finished game 446 (Baseline vs Candidate): 1-0 {White mates}
+Started game 447 of 1000 (Candidate vs Baseline)
+Finished game 447 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 448 of 1000 (Baseline vs Candidate)
+Finished game 448 (Baseline vs Candidate): 1-0 {White mates}
+Started game 449 of 1000 (Candidate vs Baseline)
+Finished game 449 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 450 of 1000 (Baseline vs Candidate)
+Finished game 450 (Baseline vs Candidate): 1-0 {White mates}
+Started game 451 of 1000 (Candidate vs Baseline)
+Finished game 451 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 452 of 1000 (Baseline vs Candidate)
+Finished game 452 (Baseline vs Candidate): 1-0 {White mates}
+Started game 453 of 1000 (Candidate vs Baseline)
+Finished game 453 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 454 of 1000 (Baseline vs Candidate)
+Finished game 454 (Baseline vs Candidate): 1-0 {White mates}
+Started game 455 of 1000 (Candidate vs Baseline)
+Finished game 455 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 456 of 1000 (Baseline vs Candidate)
+Finished game 456 (Baseline vs Candidate): 1-0 {White mates}
+Started game 457 of 1000 (Candidate vs Baseline)
+Finished game 457 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 458 of 1000 (Baseline vs Candidate)
+Finished game 458 (Baseline vs Candidate): 1-0 {White mates}
+Started game 459 of 1000 (Candidate vs Baseline)
+Finished game 459 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 460 of 1000 (Baseline vs Candidate)
+Finished game 460 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 460, Wins: 0, Losses: 460, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [230, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 461 of 1000 (Candidate vs Baseline)
+Finished game 461 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 462 of 1000 (Baseline vs Candidate)
+Finished game 462 (Baseline vs Candidate): 1-0 {White mates}
+Started game 463 of 1000 (Candidate vs Baseline)
+Finished game 463 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 464 of 1000 (Baseline vs Candidate)
+Finished game 464 (Baseline vs Candidate): 1-0 {White mates}
+Started game 465 of 1000 (Candidate vs Baseline)
+Finished game 465 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 466 of 1000 (Baseline vs Candidate)
+Finished game 466 (Baseline vs Candidate): 1-0 {White mates}
+Started game 467 of 1000 (Candidate vs Baseline)
+Finished game 467 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 468 of 1000 (Baseline vs Candidate)
+Finished game 468 (Baseline vs Candidate): 1-0 {White mates}
+Started game 469 of 1000 (Candidate vs Baseline)
+Finished game 469 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 470 of 1000 (Baseline vs Candidate)
+Finished game 470 (Baseline vs Candidate): 1-0 {White mates}
+Started game 471 of 1000 (Candidate vs Baseline)
+Finished game 471 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 472 of 1000 (Baseline vs Candidate)
+Finished game 472 (Baseline vs Candidate): 1-0 {White mates}
+Started game 473 of 1000 (Candidate vs Baseline)
+Finished game 473 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 474 of 1000 (Baseline vs Candidate)
+Finished game 474 (Baseline vs Candidate): 1-0 {White mates}
+Started game 475 of 1000 (Candidate vs Baseline)
+Finished game 475 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 476 of 1000 (Baseline vs Candidate)
+Finished game 476 (Baseline vs Candidate): 1-0 {White mates}
+Started game 477 of 1000 (Candidate vs Baseline)
+Finished game 477 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 478 of 1000 (Baseline vs Candidate)
+Finished game 478 (Baseline vs Candidate): 1-0 {White mates}
+Started game 479 of 1000 (Candidate vs Baseline)
+Finished game 479 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 480 of 1000 (Baseline vs Candidate)
+Finished game 480 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 480, Wins: 0, Losses: 480, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [240, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 481 of 1000 (Candidate vs Baseline)
+Finished game 481 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 482 of 1000 (Baseline vs Candidate)
+Finished game 482 (Baseline vs Candidate): 1-0 {White mates}
+Started game 483 of 1000 (Candidate vs Baseline)
+Finished game 483 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 484 of 1000 (Baseline vs Candidate)
+Finished game 484 (Baseline vs Candidate): 1-0 {White mates}
+Started game 485 of 1000 (Candidate vs Baseline)
+Finished game 485 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 486 of 1000 (Baseline vs Candidate)
+Finished game 486 (Baseline vs Candidate): 1-0 {White mates}
+Started game 487 of 1000 (Candidate vs Baseline)
+Finished game 487 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 488 of 1000 (Baseline vs Candidate)
+Finished game 488 (Baseline vs Candidate): 1-0 {White mates}
+Started game 489 of 1000 (Candidate vs Baseline)
+Finished game 489 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 490 of 1000 (Baseline vs Candidate)
+Finished game 490 (Baseline vs Candidate): 1-0 {White mates}
+Started game 491 of 1000 (Candidate vs Baseline)
+Finished game 491 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 492 of 1000 (Baseline vs Candidate)
+Finished game 492 (Baseline vs Candidate): 1-0 {White mates}
+Started game 493 of 1000 (Candidate vs Baseline)
+Finished game 493 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 494 of 1000 (Baseline vs Candidate)
+Finished game 494 (Baseline vs Candidate): 1-0 {White mates}
+Started game 495 of 1000 (Candidate vs Baseline)
+Finished game 495 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 496 of 1000 (Baseline vs Candidate)
+Finished game 496 (Baseline vs Candidate): 1-0 {White mates}
+Started game 497 of 1000 (Candidate vs Baseline)
+Finished game 497 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 498 of 1000 (Baseline vs Candidate)
+Finished game 498 (Baseline vs Candidate): 1-0 {White mates}
+Started game 499 of 1000 (Candidate vs Baseline)
+Finished game 499 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 500 of 1000 (Baseline vs Candidate)
+Finished game 500 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 500, Wins: 0, Losses: 500, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [250, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 501 of 1000 (Candidate vs Baseline)
+Finished game 501 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 502 of 1000 (Baseline vs Candidate)
+Finished game 502 (Baseline vs Candidate): 1-0 {White mates}
+Started game 503 of 1000 (Candidate vs Baseline)
+Finished game 503 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 504 of 1000 (Baseline vs Candidate)
+Finished game 504 (Baseline vs Candidate): 1-0 {White mates}
+Started game 505 of 1000 (Candidate vs Baseline)
+Finished game 505 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 506 of 1000 (Baseline vs Candidate)
+Finished game 506 (Baseline vs Candidate): 1-0 {White mates}
+Started game 507 of 1000 (Candidate vs Baseline)
+Finished game 507 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 508 of 1000 (Baseline vs Candidate)
+Finished game 508 (Baseline vs Candidate): 1-0 {White mates}
+Started game 509 of 1000 (Candidate vs Baseline)
+Finished game 509 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 510 of 1000 (Baseline vs Candidate)
+Finished game 510 (Baseline vs Candidate): 1-0 {White mates}
+Started game 511 of 1000 (Candidate vs Baseline)
+Finished game 511 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 512 of 1000 (Baseline vs Candidate)
+Finished game 512 (Baseline vs Candidate): 1-0 {White mates}
+Started game 513 of 1000 (Candidate vs Baseline)
+Finished game 513 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 514 of 1000 (Baseline vs Candidate)
+Finished game 514 (Baseline vs Candidate): 1-0 {White mates}
+Started game 515 of 1000 (Candidate vs Baseline)
+Finished game 515 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 516 of 1000 (Baseline vs Candidate)
+Finished game 516 (Baseline vs Candidate): 1-0 {White mates}
+Started game 517 of 1000 (Candidate vs Baseline)
+Finished game 517 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 518 of 1000 (Baseline vs Candidate)
+Finished game 518 (Baseline vs Candidate): 1-0 {White mates}
+Started game 519 of 1000 (Candidate vs Baseline)
+Finished game 519 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 520 of 1000 (Baseline vs Candidate)
+Finished game 520 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 520, Wins: 0, Losses: 520, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [260, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 521 of 1000 (Candidate vs Baseline)
+Finished game 521 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 522 of 1000 (Baseline vs Candidate)
+Finished game 522 (Baseline vs Candidate): 1-0 {White mates}
+Started game 523 of 1000 (Candidate vs Baseline)
+Finished game 523 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 524 of 1000 (Baseline vs Candidate)
+Finished game 524 (Baseline vs Candidate): 1-0 {White mates}
+Started game 525 of 1000 (Candidate vs Baseline)
+Finished game 525 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 526 of 1000 (Baseline vs Candidate)
+Finished game 526 (Baseline vs Candidate): 1-0 {White mates}
+Started game 527 of 1000 (Candidate vs Baseline)
+Finished game 527 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 528 of 1000 (Baseline vs Candidate)
+Finished game 528 (Baseline vs Candidate): 1-0 {White mates}
+Started game 529 of 1000 (Candidate vs Baseline)
+Finished game 529 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 530 of 1000 (Baseline vs Candidate)
+Finished game 530 (Baseline vs Candidate): 1-0 {White mates}
+Started game 531 of 1000 (Candidate vs Baseline)
+Finished game 531 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 532 of 1000 (Baseline vs Candidate)
+Finished game 532 (Baseline vs Candidate): 1-0 {White mates}
+Started game 533 of 1000 (Candidate vs Baseline)
+Finished game 533 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 534 of 1000 (Baseline vs Candidate)
+Finished game 534 (Baseline vs Candidate): 1-0 {White mates}
+Started game 535 of 1000 (Candidate vs Baseline)
+Finished game 535 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 536 of 1000 (Baseline vs Candidate)
+Finished game 536 (Baseline vs Candidate): 1-0 {White mates}
+Started game 537 of 1000 (Candidate vs Baseline)
+Finished game 537 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 538 of 1000 (Baseline vs Candidate)
+Finished game 538 (Baseline vs Candidate): 1-0 {White mates}
+Started game 539 of 1000 (Candidate vs Baseline)
+Finished game 539 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 540 of 1000 (Baseline vs Candidate)
+Finished game 540 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 540, Wins: 0, Losses: 540, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [270, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 541 of 1000 (Candidate vs Baseline)
+Finished game 541 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 542 of 1000 (Baseline vs Candidate)
+Finished game 542 (Baseline vs Candidate): 1-0 {White mates}
+Started game 543 of 1000 (Candidate vs Baseline)
+Finished game 543 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 544 of 1000 (Baseline vs Candidate)
+Finished game 544 (Baseline vs Candidate): 1-0 {White mates}
+Started game 545 of 1000 (Candidate vs Baseline)
+Finished game 545 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 546 of 1000 (Baseline vs Candidate)
+Finished game 546 (Baseline vs Candidate): 1-0 {White mates}
+Started game 547 of 1000 (Candidate vs Baseline)
+Finished game 547 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 548 of 1000 (Baseline vs Candidate)
+Finished game 548 (Baseline vs Candidate): 1-0 {White mates}
+Started game 549 of 1000 (Candidate vs Baseline)
+Finished game 549 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 550 of 1000 (Baseline vs Candidate)
+Finished game 550 (Baseline vs Candidate): 1-0 {White mates}
+Started game 551 of 1000 (Candidate vs Baseline)
+Finished game 551 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 552 of 1000 (Baseline vs Candidate)
+Finished game 552 (Baseline vs Candidate): 1-0 {White mates}
+Started game 553 of 1000 (Candidate vs Baseline)
+Finished game 553 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 554 of 1000 (Baseline vs Candidate)
+Finished game 554 (Baseline vs Candidate): 1-0 {White mates}
+Started game 555 of 1000 (Candidate vs Baseline)
+Finished game 555 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 556 of 1000 (Baseline vs Candidate)
+Finished game 556 (Baseline vs Candidate): 1-0 {White mates}
+Started game 557 of 1000 (Candidate vs Baseline)
+Finished game 557 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 558 of 1000 (Baseline vs Candidate)
+Finished game 558 (Baseline vs Candidate): 1-0 {White mates}
+Started game 559 of 1000 (Candidate vs Baseline)
+Finished game 559 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 560 of 1000 (Baseline vs Candidate)
+Finished game 560 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 560, Wins: 0, Losses: 560, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [280, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 561 of 1000 (Candidate vs Baseline)
+Finished game 561 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 562 of 1000 (Baseline vs Candidate)
+Finished game 562 (Baseline vs Candidate): 1-0 {White mates}
+Started game 563 of 1000 (Candidate vs Baseline)
+Finished game 563 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 564 of 1000 (Baseline vs Candidate)
+Finished game 564 (Baseline vs Candidate): 1-0 {White mates}
+Started game 565 of 1000 (Candidate vs Baseline)
+Finished game 565 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 566 of 1000 (Baseline vs Candidate)
+Finished game 566 (Baseline vs Candidate): 1-0 {White mates}
+Started game 567 of 1000 (Candidate vs Baseline)
+Finished game 567 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 568 of 1000 (Baseline vs Candidate)
+Finished game 568 (Baseline vs Candidate): 1-0 {White mates}
+Started game 569 of 1000 (Candidate vs Baseline)
+Finished game 569 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 570 of 1000 (Baseline vs Candidate)
+Finished game 570 (Baseline vs Candidate): 1-0 {White mates}
+Started game 571 of 1000 (Candidate vs Baseline)
+Finished game 571 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 572 of 1000 (Baseline vs Candidate)
+Finished game 572 (Baseline vs Candidate): 1-0 {White mates}
+Started game 573 of 1000 (Candidate vs Baseline)
+Finished game 573 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 574 of 1000 (Baseline vs Candidate)
+Finished game 574 (Baseline vs Candidate): 1-0 {White mates}
+Started game 575 of 1000 (Candidate vs Baseline)
+Finished game 575 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 576 of 1000 (Baseline vs Candidate)
+Finished game 576 (Baseline vs Candidate): 1-0 {White mates}
+Started game 577 of 1000 (Candidate vs Baseline)
+Finished game 577 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 578 of 1000 (Baseline vs Candidate)
+Finished game 578 (Baseline vs Candidate): 1-0 {White mates}
+Started game 579 of 1000 (Candidate vs Baseline)
+Finished game 579 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 580 of 1000 (Baseline vs Candidate)
+Finished game 580 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 580, Wins: 0, Losses: 580, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [290, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 581 of 1000 (Candidate vs Baseline)
+Finished game 581 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 582 of 1000 (Baseline vs Candidate)
+Finished game 582 (Baseline vs Candidate): 1-0 {White mates}
+Started game 583 of 1000 (Candidate vs Baseline)
+Finished game 583 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 584 of 1000 (Baseline vs Candidate)
+Finished game 584 (Baseline vs Candidate): 1-0 {White mates}
+Started game 585 of 1000 (Candidate vs Baseline)
+Finished game 585 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 586 of 1000 (Baseline vs Candidate)
+Finished game 586 (Baseline vs Candidate): 1-0 {White mates}
+Started game 587 of 1000 (Candidate vs Baseline)
+Finished game 587 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 588 of 1000 (Baseline vs Candidate)
+Finished game 588 (Baseline vs Candidate): 1-0 {White mates}
+Started game 589 of 1000 (Candidate vs Baseline)
+Finished game 589 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 590 of 1000 (Baseline vs Candidate)
+Finished game 590 (Baseline vs Candidate): 1-0 {White mates}
+Started game 591 of 1000 (Candidate vs Baseline)
+Finished game 591 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 592 of 1000 (Baseline vs Candidate)
+Finished game 592 (Baseline vs Candidate): 1-0 {White mates}
+Started game 593 of 1000 (Candidate vs Baseline)
+Finished game 593 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 594 of 1000 (Baseline vs Candidate)
+Finished game 594 (Baseline vs Candidate): 1-0 {White mates}
+Started game 595 of 1000 (Candidate vs Baseline)
+Finished game 595 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 596 of 1000 (Baseline vs Candidate)
+Finished game 596 (Baseline vs Candidate): 1-0 {White mates}
+Started game 597 of 1000 (Candidate vs Baseline)
+Finished game 597 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 598 of 1000 (Baseline vs Candidate)
+Finished game 598 (Baseline vs Candidate): 1-0 {White mates}
+Started game 599 of 1000 (Candidate vs Baseline)
+Finished game 599 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 600 of 1000 (Baseline vs Candidate)
+Finished game 600 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 600, Wins: 0, Losses: 600, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [300, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 601 of 1000 (Candidate vs Baseline)
+Finished game 601 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 602 of 1000 (Baseline vs Candidate)
+Finished game 602 (Baseline vs Candidate): 1-0 {White mates}
+Started game 603 of 1000 (Candidate vs Baseline)
+Finished game 603 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 604 of 1000 (Baseline vs Candidate)
+Finished game 604 (Baseline vs Candidate): 1-0 {White mates}
+Started game 605 of 1000 (Candidate vs Baseline)
+Finished game 605 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 606 of 1000 (Baseline vs Candidate)
+Finished game 606 (Baseline vs Candidate): 1-0 {White mates}
+Started game 607 of 1000 (Candidate vs Baseline)
+Finished game 607 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 608 of 1000 (Baseline vs Candidate)
+Finished game 608 (Baseline vs Candidate): 1-0 {White mates}
+Started game 609 of 1000 (Candidate vs Baseline)
+Finished game 609 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 610 of 1000 (Baseline vs Candidate)
+Finished game 610 (Baseline vs Candidate): 1-0 {White mates}
+Started game 611 of 1000 (Candidate vs Baseline)
+Finished game 611 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 612 of 1000 (Baseline vs Candidate)
+Finished game 612 (Baseline vs Candidate): 1-0 {White mates}
+Started game 613 of 1000 (Candidate vs Baseline)
+Finished game 613 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 614 of 1000 (Baseline vs Candidate)
+Finished game 614 (Baseline vs Candidate): 1-0 {White mates}
+Started game 615 of 1000 (Candidate vs Baseline)
+Finished game 615 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 616 of 1000 (Baseline vs Candidate)
+Finished game 616 (Baseline vs Candidate): 1-0 {White mates}
+Started game 617 of 1000 (Candidate vs Baseline)
+Finished game 617 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 618 of 1000 (Baseline vs Candidate)
+Finished game 618 (Baseline vs Candidate): 1-0 {White mates}
+Started game 619 of 1000 (Candidate vs Baseline)
+Finished game 619 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 620 of 1000 (Baseline vs Candidate)
+Finished game 620 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 620, Wins: 0, Losses: 620, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [310, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 621 of 1000 (Candidate vs Baseline)
+Finished game 621 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 622 of 1000 (Baseline vs Candidate)
+Finished game 622 (Baseline vs Candidate): 1-0 {White mates}
+Started game 623 of 1000 (Candidate vs Baseline)
+Finished game 623 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 624 of 1000 (Baseline vs Candidate)
+Finished game 624 (Baseline vs Candidate): 1-0 {White mates}
+Started game 625 of 1000 (Candidate vs Baseline)
+Finished game 625 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 626 of 1000 (Baseline vs Candidate)
+Finished game 626 (Baseline vs Candidate): 1-0 {White mates}
+Started game 627 of 1000 (Candidate vs Baseline)
+Finished game 627 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 628 of 1000 (Baseline vs Candidate)
+Finished game 628 (Baseline vs Candidate): 1-0 {White mates}
+Started game 629 of 1000 (Candidate vs Baseline)
+Finished game 629 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 630 of 1000 (Baseline vs Candidate)
+Finished game 630 (Baseline vs Candidate): 1-0 {White mates}
+Started game 631 of 1000 (Candidate vs Baseline)
+Finished game 631 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 632 of 1000 (Baseline vs Candidate)
+Finished game 632 (Baseline vs Candidate): 1-0 {White mates}
+Started game 633 of 1000 (Candidate vs Baseline)
+Finished game 633 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 634 of 1000 (Baseline vs Candidate)
+Finished game 634 (Baseline vs Candidate): 1-0 {White mates}
+Started game 635 of 1000 (Candidate vs Baseline)
+Finished game 635 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 636 of 1000 (Baseline vs Candidate)
+Finished game 636 (Baseline vs Candidate): 1-0 {White mates}
+Started game 637 of 1000 (Candidate vs Baseline)
+Finished game 637 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 638 of 1000 (Baseline vs Candidate)
+Finished game 638 (Baseline vs Candidate): 1-0 {White mates}
+Started game 639 of 1000 (Candidate vs Baseline)
+Finished game 639 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 640 of 1000 (Baseline vs Candidate)
+Finished game 640 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 640, Wins: 0, Losses: 640, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [320, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 641 of 1000 (Candidate vs Baseline)
+Finished game 641 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 642 of 1000 (Baseline vs Candidate)
+Finished game 642 (Baseline vs Candidate): 1-0 {White mates}
+Started game 643 of 1000 (Candidate vs Baseline)
+Finished game 643 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 644 of 1000 (Baseline vs Candidate)
+Finished game 644 (Baseline vs Candidate): 1-0 {White mates}
+Started game 645 of 1000 (Candidate vs Baseline)
+Finished game 645 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 646 of 1000 (Baseline vs Candidate)
+Finished game 646 (Baseline vs Candidate): 1-0 {White mates}
+Started game 647 of 1000 (Candidate vs Baseline)
+Finished game 647 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 648 of 1000 (Baseline vs Candidate)
+Finished game 648 (Baseline vs Candidate): 1-0 {White mates}
+Started game 649 of 1000 (Candidate vs Baseline)
+Finished game 649 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 650 of 1000 (Baseline vs Candidate)
+Finished game 650 (Baseline vs Candidate): 1-0 {White mates}
+Started game 651 of 1000 (Candidate vs Baseline)
+Finished game 651 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 652 of 1000 (Baseline vs Candidate)
+Finished game 652 (Baseline vs Candidate): 1-0 {White mates}
+Started game 653 of 1000 (Candidate vs Baseline)
+Finished game 653 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 654 of 1000 (Baseline vs Candidate)
+Finished game 654 (Baseline vs Candidate): 1-0 {White mates}
+Started game 655 of 1000 (Candidate vs Baseline)
+Finished game 655 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 656 of 1000 (Baseline vs Candidate)
+Finished game 656 (Baseline vs Candidate): 1-0 {White mates}
+Started game 657 of 1000 (Candidate vs Baseline)
+Finished game 657 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 658 of 1000 (Baseline vs Candidate)
+Finished game 658 (Baseline vs Candidate): 1-0 {White mates}
+Started game 659 of 1000 (Candidate vs Baseline)
+Finished game 659 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 660 of 1000 (Baseline vs Candidate)
+Finished game 660 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 660, Wins: 0, Losses: 660, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [330, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 661 of 1000 (Candidate vs Baseline)
+Finished game 661 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 662 of 1000 (Baseline vs Candidate)
+Finished game 662 (Baseline vs Candidate): 1-0 {White mates}
+Started game 663 of 1000 (Candidate vs Baseline)
+Finished game 663 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 664 of 1000 (Baseline vs Candidate)
+Finished game 664 (Baseline vs Candidate): 1-0 {White mates}
+Started game 665 of 1000 (Candidate vs Baseline)
+Finished game 665 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 666 of 1000 (Baseline vs Candidate)
+Finished game 666 (Baseline vs Candidate): 1-0 {White mates}
+Started game 667 of 1000 (Candidate vs Baseline)
+Finished game 667 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 668 of 1000 (Baseline vs Candidate)
+Finished game 668 (Baseline vs Candidate): 1-0 {White mates}
+Started game 669 of 1000 (Candidate vs Baseline)
+Finished game 669 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 670 of 1000 (Baseline vs Candidate)
+Finished game 670 (Baseline vs Candidate): 1-0 {White mates}
+Started game 671 of 1000 (Candidate vs Baseline)
+Finished game 671 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 672 of 1000 (Baseline vs Candidate)
+Finished game 672 (Baseline vs Candidate): 1-0 {White mates}
+Started game 673 of 1000 (Candidate vs Baseline)
+Finished game 673 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 674 of 1000 (Baseline vs Candidate)
+Finished game 674 (Baseline vs Candidate): 1-0 {White mates}
+Started game 675 of 1000 (Candidate vs Baseline)
+Finished game 675 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 676 of 1000 (Baseline vs Candidate)
+Finished game 676 (Baseline vs Candidate): 1-0 {White mates}
+Started game 677 of 1000 (Candidate vs Baseline)
+Finished game 677 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 678 of 1000 (Baseline vs Candidate)
+Finished game 678 (Baseline vs Candidate): 1-0 {White mates}
+Started game 679 of 1000 (Candidate vs Baseline)
+Finished game 679 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 680 of 1000 (Baseline vs Candidate)
+Finished game 680 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 680, Wins: 0, Losses: 680, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [340, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 681 of 1000 (Candidate vs Baseline)
+Finished game 681 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 682 of 1000 (Baseline vs Candidate)
+Finished game 682 (Baseline vs Candidate): 1-0 {White mates}
+Started game 683 of 1000 (Candidate vs Baseline)
+Finished game 683 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 684 of 1000 (Baseline vs Candidate)
+Finished game 684 (Baseline vs Candidate): 1-0 {White mates}
+Started game 685 of 1000 (Candidate vs Baseline)
+Finished game 685 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 686 of 1000 (Baseline vs Candidate)
+Finished game 686 (Baseline vs Candidate): 1-0 {White mates}
+Started game 687 of 1000 (Candidate vs Baseline)
+Finished game 687 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 688 of 1000 (Baseline vs Candidate)
+Finished game 688 (Baseline vs Candidate): 1-0 {White mates}
+Started game 689 of 1000 (Candidate vs Baseline)
+Finished game 689 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 690 of 1000 (Baseline vs Candidate)
+Finished game 690 (Baseline vs Candidate): 1-0 {White mates}
+Started game 691 of 1000 (Candidate vs Baseline)
+Finished game 691 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 692 of 1000 (Baseline vs Candidate)
+Finished game 692 (Baseline vs Candidate): 1-0 {White mates}
+Started game 693 of 1000 (Candidate vs Baseline)
+Finished game 693 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 694 of 1000 (Baseline vs Candidate)
+Finished game 694 (Baseline vs Candidate): 1-0 {White mates}
+Started game 695 of 1000 (Candidate vs Baseline)
+Finished game 695 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 696 of 1000 (Baseline vs Candidate)
+Finished game 696 (Baseline vs Candidate): 1-0 {White mates}
+Started game 697 of 1000 (Candidate vs Baseline)
+Finished game 697 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 698 of 1000 (Baseline vs Candidate)
+Finished game 698 (Baseline vs Candidate): 1-0 {White mates}
+Started game 699 of 1000 (Candidate vs Baseline)
+Finished game 699 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 700 of 1000 (Baseline vs Candidate)
+Finished game 700 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 700, Wins: 0, Losses: 700, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [350, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 701 of 1000 (Candidate vs Baseline)
+Finished game 701 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 702 of 1000 (Baseline vs Candidate)
+Finished game 702 (Baseline vs Candidate): 1-0 {White mates}
+Started game 703 of 1000 (Candidate vs Baseline)
+Finished game 703 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 704 of 1000 (Baseline vs Candidate)
+Finished game 704 (Baseline vs Candidate): 1-0 {White mates}
+Started game 705 of 1000 (Candidate vs Baseline)
+Finished game 705 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 706 of 1000 (Baseline vs Candidate)
+Finished game 706 (Baseline vs Candidate): 1-0 {White mates}
+Started game 707 of 1000 (Candidate vs Baseline)
+Finished game 707 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 708 of 1000 (Baseline vs Candidate)
+Finished game 708 (Baseline vs Candidate): 1-0 {White mates}
+Started game 709 of 1000 (Candidate vs Baseline)
+Finished game 709 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 710 of 1000 (Baseline vs Candidate)
+Finished game 710 (Baseline vs Candidate): 1-0 {White mates}
+Started game 711 of 1000 (Candidate vs Baseline)
+Finished game 711 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 712 of 1000 (Baseline vs Candidate)
+Finished game 712 (Baseline vs Candidate): 1-0 {White mates}
+Started game 713 of 1000 (Candidate vs Baseline)
+Finished game 713 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 714 of 1000 (Baseline vs Candidate)
+Finished game 714 (Baseline vs Candidate): 1-0 {White mates}
+Started game 715 of 1000 (Candidate vs Baseline)
+Finished game 715 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 716 of 1000 (Baseline vs Candidate)
+Finished game 716 (Baseline vs Candidate): 1-0 {White mates}
+Started game 717 of 1000 (Candidate vs Baseline)
+Finished game 717 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 718 of 1000 (Baseline vs Candidate)
+Finished game 718 (Baseline vs Candidate): 1-0 {White mates}
+Started game 719 of 1000 (Candidate vs Baseline)
+Finished game 719 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 720 of 1000 (Baseline vs Candidate)
+Finished game 720 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 720, Wins: 0, Losses: 720, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [360, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 721 of 1000 (Candidate vs Baseline)
+Finished game 721 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 722 of 1000 (Baseline vs Candidate)
+Finished game 722 (Baseline vs Candidate): 1-0 {White mates}
+Started game 723 of 1000 (Candidate vs Baseline)
+Finished game 723 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 724 of 1000 (Baseline vs Candidate)
+Finished game 724 (Baseline vs Candidate): 1-0 {White mates}
+Started game 725 of 1000 (Candidate vs Baseline)
+Finished game 725 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 726 of 1000 (Baseline vs Candidate)
+Finished game 726 (Baseline vs Candidate): 1-0 {White mates}
+Started game 727 of 1000 (Candidate vs Baseline)
+Finished game 727 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 728 of 1000 (Baseline vs Candidate)
+Finished game 728 (Baseline vs Candidate): 1-0 {White mates}
+Started game 729 of 1000 (Candidate vs Baseline)
+Finished game 729 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 730 of 1000 (Baseline vs Candidate)
+Finished game 730 (Baseline vs Candidate): 1-0 {White mates}
+Started game 731 of 1000 (Candidate vs Baseline)
+Finished game 731 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 732 of 1000 (Baseline vs Candidate)
+Finished game 732 (Baseline vs Candidate): 1-0 {White mates}
+Started game 733 of 1000 (Candidate vs Baseline)
+Finished game 733 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 734 of 1000 (Baseline vs Candidate)
+Finished game 734 (Baseline vs Candidate): 1-0 {White mates}
+Started game 735 of 1000 (Candidate vs Baseline)
+Finished game 735 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 736 of 1000 (Baseline vs Candidate)
+Finished game 736 (Baseline vs Candidate): 1-0 {White mates}
+Started game 737 of 1000 (Candidate vs Baseline)
+Finished game 737 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 738 of 1000 (Baseline vs Candidate)
+Finished game 738 (Baseline vs Candidate): 1-0 {White mates}
+Started game 739 of 1000 (Candidate vs Baseline)
+Finished game 739 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 740 of 1000 (Baseline vs Candidate)
+Finished game 740 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 740, Wins: 0, Losses: 740, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [370, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 741 of 1000 (Candidate vs Baseline)
+Finished game 741 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 742 of 1000 (Baseline vs Candidate)
+Finished game 742 (Baseline vs Candidate): 1-0 {White mates}
+Started game 743 of 1000 (Candidate vs Baseline)
+Finished game 743 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 744 of 1000 (Baseline vs Candidate)
+Finished game 744 (Baseline vs Candidate): 1-0 {White mates}
+Started game 745 of 1000 (Candidate vs Baseline)
+Finished game 745 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 746 of 1000 (Baseline vs Candidate)
+Finished game 746 (Baseline vs Candidate): 1-0 {White mates}
+Started game 747 of 1000 (Candidate vs Baseline)
+Finished game 747 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 748 of 1000 (Baseline vs Candidate)
+Finished game 748 (Baseline vs Candidate): 1-0 {White mates}
+Started game 749 of 1000 (Candidate vs Baseline)
+Finished game 749 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 750 of 1000 (Baseline vs Candidate)
+Finished game 750 (Baseline vs Candidate): 1-0 {White mates}
+Started game 751 of 1000 (Candidate vs Baseline)
+Finished game 751 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 752 of 1000 (Baseline vs Candidate)
+Finished game 752 (Baseline vs Candidate): 1-0 {White mates}
+Started game 753 of 1000 (Candidate vs Baseline)
+Finished game 753 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 754 of 1000 (Baseline vs Candidate)
+Finished game 754 (Baseline vs Candidate): 1-0 {White mates}
+Started game 755 of 1000 (Candidate vs Baseline)
+Finished game 755 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 756 of 1000 (Baseline vs Candidate)
+Finished game 756 (Baseline vs Candidate): 1-0 {White mates}
+Started game 757 of 1000 (Candidate vs Baseline)
+Finished game 757 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 758 of 1000 (Baseline vs Candidate)
+Finished game 758 (Baseline vs Candidate): 1-0 {White mates}
+Started game 759 of 1000 (Candidate vs Baseline)
+Finished game 759 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 760 of 1000 (Baseline vs Candidate)
+Finished game 760 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 760, Wins: 0, Losses: 760, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [380, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 761 of 1000 (Candidate vs Baseline)
+Finished game 761 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 762 of 1000 (Baseline vs Candidate)
+Finished game 762 (Baseline vs Candidate): 1-0 {White mates}
+Started game 763 of 1000 (Candidate vs Baseline)
+Finished game 763 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 764 of 1000 (Baseline vs Candidate)
+Finished game 764 (Baseline vs Candidate): 1-0 {White mates}
+Started game 765 of 1000 (Candidate vs Baseline)
+Finished game 765 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 766 of 1000 (Baseline vs Candidate)
+Finished game 766 (Baseline vs Candidate): 1-0 {White mates}
+Started game 767 of 1000 (Candidate vs Baseline)
+Finished game 767 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 768 of 1000 (Baseline vs Candidate)
+Finished game 768 (Baseline vs Candidate): 1-0 {White mates}
+Started game 769 of 1000 (Candidate vs Baseline)
+Finished game 769 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 770 of 1000 (Baseline vs Candidate)
+Finished game 770 (Baseline vs Candidate): 1-0 {White mates}
+Started game 771 of 1000 (Candidate vs Baseline)
+Finished game 771 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 772 of 1000 (Baseline vs Candidate)
+Finished game 772 (Baseline vs Candidate): 1-0 {White mates}
+Started game 773 of 1000 (Candidate vs Baseline)
+Finished game 773 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 774 of 1000 (Baseline vs Candidate)
+Finished game 774 (Baseline vs Candidate): 1-0 {White mates}
+Started game 775 of 1000 (Candidate vs Baseline)
+Finished game 775 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 776 of 1000 (Baseline vs Candidate)
+Finished game 776 (Baseline vs Candidate): 1-0 {White mates}
+Started game 777 of 1000 (Candidate vs Baseline)
+Finished game 777 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 778 of 1000 (Baseline vs Candidate)
+Finished game 778 (Baseline vs Candidate): 1-0 {White mates}
+Started game 779 of 1000 (Candidate vs Baseline)
+Finished game 779 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 780 of 1000 (Baseline vs Candidate)
+Finished game 780 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 780, Wins: 0, Losses: 780, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [390, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 781 of 1000 (Candidate vs Baseline)
+Finished game 781 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 782 of 1000 (Baseline vs Candidate)
+Finished game 782 (Baseline vs Candidate): 1-0 {White mates}
+Started game 783 of 1000 (Candidate vs Baseline)
+Finished game 783 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 784 of 1000 (Baseline vs Candidate)
+Finished game 784 (Baseline vs Candidate): 1-0 {White mates}
+Started game 785 of 1000 (Candidate vs Baseline)
+Finished game 785 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 786 of 1000 (Baseline vs Candidate)
+Finished game 786 (Baseline vs Candidate): 1-0 {White mates}
+Started game 787 of 1000 (Candidate vs Baseline)
+Finished game 787 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 788 of 1000 (Baseline vs Candidate)
+Finished game 788 (Baseline vs Candidate): 1-0 {White mates}
+Started game 789 of 1000 (Candidate vs Baseline)
+Finished game 789 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 790 of 1000 (Baseline vs Candidate)
+Finished game 790 (Baseline vs Candidate): 1-0 {White mates}
+Started game 791 of 1000 (Candidate vs Baseline)
+Finished game 791 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 792 of 1000 (Baseline vs Candidate)
+Finished game 792 (Baseline vs Candidate): 1-0 {White mates}
+Started game 793 of 1000 (Candidate vs Baseline)
+Finished game 793 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 794 of 1000 (Baseline vs Candidate)
+Finished game 794 (Baseline vs Candidate): 1-0 {White mates}
+Started game 795 of 1000 (Candidate vs Baseline)
+Finished game 795 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 796 of 1000 (Baseline vs Candidate)
+Finished game 796 (Baseline vs Candidate): 1-0 {White mates}
+Started game 797 of 1000 (Candidate vs Baseline)
+Finished game 797 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 798 of 1000 (Baseline vs Candidate)
+Finished game 798 (Baseline vs Candidate): 1-0 {White mates}
+Started game 799 of 1000 (Candidate vs Baseline)
+Finished game 799 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 800 of 1000 (Baseline vs Candidate)
+Finished game 800 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 800, Wins: 0, Losses: 800, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [400, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 801 of 1000 (Candidate vs Baseline)
+Finished game 801 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 802 of 1000 (Baseline vs Candidate)
+Finished game 802 (Baseline vs Candidate): 1-0 {White mates}
+Started game 803 of 1000 (Candidate vs Baseline)
+Finished game 803 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 804 of 1000 (Baseline vs Candidate)
+Finished game 804 (Baseline vs Candidate): 1-0 {White mates}
+Started game 805 of 1000 (Candidate vs Baseline)
+Finished game 805 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 806 of 1000 (Baseline vs Candidate)
+Finished game 806 (Baseline vs Candidate): 1-0 {White mates}
+Started game 807 of 1000 (Candidate vs Baseline)
+Finished game 807 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 808 of 1000 (Baseline vs Candidate)
+Finished game 808 (Baseline vs Candidate): 1-0 {White mates}
+Started game 809 of 1000 (Candidate vs Baseline)
+Finished game 809 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 810 of 1000 (Baseline vs Candidate)
+Finished game 810 (Baseline vs Candidate): 1-0 {White mates}
+Started game 811 of 1000 (Candidate vs Baseline)
+Finished game 811 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 812 of 1000 (Baseline vs Candidate)
+Finished game 812 (Baseline vs Candidate): 1-0 {White mates}
+Started game 813 of 1000 (Candidate vs Baseline)
+Finished game 813 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 814 of 1000 (Baseline vs Candidate)
+Finished game 814 (Baseline vs Candidate): 1-0 {White mates}
+Started game 815 of 1000 (Candidate vs Baseline)
+Finished game 815 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 816 of 1000 (Baseline vs Candidate)
+Finished game 816 (Baseline vs Candidate): 1-0 {White mates}
+Started game 817 of 1000 (Candidate vs Baseline)
+Finished game 817 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 818 of 1000 (Baseline vs Candidate)
+Finished game 818 (Baseline vs Candidate): 1-0 {White mates}
+Started game 819 of 1000 (Candidate vs Baseline)
+Finished game 819 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 820 of 1000 (Baseline vs Candidate)
+Finished game 820 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 820, Wins: 0, Losses: 820, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [410, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 821 of 1000 (Candidate vs Baseline)
+Finished game 821 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 822 of 1000 (Baseline vs Candidate)
+Finished game 822 (Baseline vs Candidate): 1-0 {White mates}
+Started game 823 of 1000 (Candidate vs Baseline)
+Finished game 823 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 824 of 1000 (Baseline vs Candidate)
+Finished game 824 (Baseline vs Candidate): 1-0 {White mates}
+Started game 825 of 1000 (Candidate vs Baseline)
+Finished game 825 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 826 of 1000 (Baseline vs Candidate)
+Finished game 826 (Baseline vs Candidate): 1-0 {White mates}
+Started game 827 of 1000 (Candidate vs Baseline)
+Finished game 827 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 828 of 1000 (Baseline vs Candidate)
+Finished game 828 (Baseline vs Candidate): 1-0 {White mates}
+Started game 829 of 1000 (Candidate vs Baseline)
+Finished game 829 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 830 of 1000 (Baseline vs Candidate)
+Finished game 830 (Baseline vs Candidate): 1-0 {White mates}
+Started game 831 of 1000 (Candidate vs Baseline)
+Finished game 831 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 832 of 1000 (Baseline vs Candidate)
+Finished game 832 (Baseline vs Candidate): 1-0 {White mates}
+Started game 833 of 1000 (Candidate vs Baseline)
+Finished game 833 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 834 of 1000 (Baseline vs Candidate)
+Finished game 834 (Baseline vs Candidate): 1-0 {White mates}
+Started game 835 of 1000 (Candidate vs Baseline)
+Finished game 835 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 836 of 1000 (Baseline vs Candidate)
+Finished game 836 (Baseline vs Candidate): 1-0 {White mates}
+Started game 837 of 1000 (Candidate vs Baseline)
+Finished game 837 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 838 of 1000 (Baseline vs Candidate)
+Finished game 838 (Baseline vs Candidate): 1-0 {White mates}
+Started game 839 of 1000 (Candidate vs Baseline)
+Finished game 839 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 840 of 1000 (Baseline vs Candidate)
+Finished game 840 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 840, Wins: 0, Losses: 840, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [420, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 841 of 1000 (Candidate vs Baseline)
+Finished game 841 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 842 of 1000 (Baseline vs Candidate)
+Finished game 842 (Baseline vs Candidate): 1-0 {White mates}
+Started game 843 of 1000 (Candidate vs Baseline)
+Finished game 843 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 844 of 1000 (Baseline vs Candidate)
+Finished game 844 (Baseline vs Candidate): 1-0 {White mates}
+Started game 845 of 1000 (Candidate vs Baseline)
+Finished game 845 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 846 of 1000 (Baseline vs Candidate)
+Finished game 846 (Baseline vs Candidate): 1-0 {White mates}
+Started game 847 of 1000 (Candidate vs Baseline)
+Finished game 847 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 848 of 1000 (Baseline vs Candidate)
+Finished game 848 (Baseline vs Candidate): 1-0 {White mates}
+Started game 849 of 1000 (Candidate vs Baseline)
+Finished game 849 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 850 of 1000 (Baseline vs Candidate)
+Finished game 850 (Baseline vs Candidate): 1-0 {White mates}
+Started game 851 of 1000 (Candidate vs Baseline)
+Finished game 851 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 852 of 1000 (Baseline vs Candidate)
+Finished game 852 (Baseline vs Candidate): 1-0 {White mates}
+Started game 853 of 1000 (Candidate vs Baseline)
+Finished game 853 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 854 of 1000 (Baseline vs Candidate)
+Finished game 854 (Baseline vs Candidate): 1-0 {White mates}
+Started game 855 of 1000 (Candidate vs Baseline)
+Finished game 855 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 856 of 1000 (Baseline vs Candidate)
+Finished game 856 (Baseline vs Candidate): 1-0 {White mates}
+Started game 857 of 1000 (Candidate vs Baseline)
+Finished game 857 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 858 of 1000 (Baseline vs Candidate)
+Finished game 858 (Baseline vs Candidate): 1-0 {White mates}
+Started game 859 of 1000 (Candidate vs Baseline)
+Finished game 859 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 860 of 1000 (Baseline vs Candidate)
+Finished game 860 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 860, Wins: 0, Losses: 860, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [430, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 861 of 1000 (Candidate vs Baseline)
+Finished game 861 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 862 of 1000 (Baseline vs Candidate)
+Finished game 862 (Baseline vs Candidate): 1-0 {White mates}
+Started game 863 of 1000 (Candidate vs Baseline)
+Finished game 863 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 864 of 1000 (Baseline vs Candidate)
+Finished game 864 (Baseline vs Candidate): 1-0 {White mates}
+Started game 865 of 1000 (Candidate vs Baseline)
+Finished game 865 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 866 of 1000 (Baseline vs Candidate)
+Finished game 866 (Baseline vs Candidate): 1-0 {White mates}
+Started game 867 of 1000 (Candidate vs Baseline)
+Finished game 867 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 868 of 1000 (Baseline vs Candidate)
+Finished game 868 (Baseline vs Candidate): 1-0 {White mates}
+Started game 869 of 1000 (Candidate vs Baseline)
+Finished game 869 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 870 of 1000 (Baseline vs Candidate)
+Finished game 870 (Baseline vs Candidate): 1-0 {White mates}
+Started game 871 of 1000 (Candidate vs Baseline)
+Finished game 871 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 872 of 1000 (Baseline vs Candidate)
+Finished game 872 (Baseline vs Candidate): 1-0 {White mates}
+Started game 873 of 1000 (Candidate vs Baseline)
+Finished game 873 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 874 of 1000 (Baseline vs Candidate)
+Finished game 874 (Baseline vs Candidate): 1-0 {White mates}
+Started game 875 of 1000 (Candidate vs Baseline)
+Finished game 875 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 876 of 1000 (Baseline vs Candidate)
+Finished game 876 (Baseline vs Candidate): 1-0 {White mates}
+Started game 877 of 1000 (Candidate vs Baseline)
+Finished game 877 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 878 of 1000 (Baseline vs Candidate)
+Finished game 878 (Baseline vs Candidate): 1-0 {White mates}
+Started game 879 of 1000 (Candidate vs Baseline)
+Finished game 879 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 880 of 1000 (Baseline vs Candidate)
+Finished game 880 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 880, Wins: 0, Losses: 880, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [440, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 881 of 1000 (Candidate vs Baseline)
+Finished game 881 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 882 of 1000 (Baseline vs Candidate)
+Finished game 882 (Baseline vs Candidate): 1-0 {White mates}
+Started game 883 of 1000 (Candidate vs Baseline)
+Finished game 883 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 884 of 1000 (Baseline vs Candidate)
+Finished game 884 (Baseline vs Candidate): 1-0 {White mates}
+Started game 885 of 1000 (Candidate vs Baseline)
+Finished game 885 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 886 of 1000 (Baseline vs Candidate)
+Finished game 886 (Baseline vs Candidate): 1-0 {White mates}
+Started game 887 of 1000 (Candidate vs Baseline)
+Finished game 887 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 888 of 1000 (Baseline vs Candidate)
+Finished game 888 (Baseline vs Candidate): 1-0 {White mates}
+Started game 889 of 1000 (Candidate vs Baseline)
+Finished game 889 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 890 of 1000 (Baseline vs Candidate)
+Finished game 890 (Baseline vs Candidate): 1-0 {White mates}
+Started game 891 of 1000 (Candidate vs Baseline)
+Finished game 891 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 892 of 1000 (Baseline vs Candidate)
+Finished game 892 (Baseline vs Candidate): 1-0 {White mates}
+Started game 893 of 1000 (Candidate vs Baseline)
+Finished game 893 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 894 of 1000 (Baseline vs Candidate)
+Finished game 894 (Baseline vs Candidate): 1-0 {White mates}
+Started game 895 of 1000 (Candidate vs Baseline)
+Finished game 895 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 896 of 1000 (Baseline vs Candidate)
+Finished game 896 (Baseline vs Candidate): 1-0 {White mates}
+Started game 897 of 1000 (Candidate vs Baseline)
+Finished game 897 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 898 of 1000 (Baseline vs Candidate)
+Finished game 898 (Baseline vs Candidate): 1-0 {White mates}
+Started game 899 of 1000 (Candidate vs Baseline)
+Finished game 899 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 900 of 1000 (Baseline vs Candidate)
+Finished game 900 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 900, Wins: 0, Losses: 900, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [450, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 901 of 1000 (Candidate vs Baseline)
+Finished game 901 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 902 of 1000 (Baseline vs Candidate)
+Finished game 902 (Baseline vs Candidate): 1-0 {White mates}
+Started game 903 of 1000 (Candidate vs Baseline)
+Finished game 903 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 904 of 1000 (Baseline vs Candidate)
+Finished game 904 (Baseline vs Candidate): 1-0 {White mates}
+Started game 905 of 1000 (Candidate vs Baseline)
+Finished game 905 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 906 of 1000 (Baseline vs Candidate)
+Finished game 906 (Baseline vs Candidate): 1-0 {White mates}
+Started game 907 of 1000 (Candidate vs Baseline)
+Finished game 907 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 908 of 1000 (Baseline vs Candidate)
+Finished game 908 (Baseline vs Candidate): 1-0 {White mates}
+Started game 909 of 1000 (Candidate vs Baseline)
+Finished game 909 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 910 of 1000 (Baseline vs Candidate)
+Finished game 910 (Baseline vs Candidate): 1-0 {White mates}
+Started game 911 of 1000 (Candidate vs Baseline)
+Finished game 911 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 912 of 1000 (Baseline vs Candidate)
+Finished game 912 (Baseline vs Candidate): 1-0 {White mates}
+Started game 913 of 1000 (Candidate vs Baseline)
+Finished game 913 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 914 of 1000 (Baseline vs Candidate)
+Finished game 914 (Baseline vs Candidate): 1-0 {White mates}
+Started game 915 of 1000 (Candidate vs Baseline)
+Finished game 915 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 916 of 1000 (Baseline vs Candidate)
+Finished game 916 (Baseline vs Candidate): 1-0 {White mates}
+Started game 917 of 1000 (Candidate vs Baseline)
+Finished game 917 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 918 of 1000 (Baseline vs Candidate)
+Finished game 918 (Baseline vs Candidate): 1-0 {White mates}
+Started game 919 of 1000 (Candidate vs Baseline)
+Finished game 919 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 920 of 1000 (Baseline vs Candidate)
+Finished game 920 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 920, Wins: 0, Losses: 920, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [460, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 921 of 1000 (Candidate vs Baseline)
+Finished game 921 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 922 of 1000 (Baseline vs Candidate)
+Finished game 922 (Baseline vs Candidate): 1-0 {White mates}
+Started game 923 of 1000 (Candidate vs Baseline)
+Finished game 923 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 924 of 1000 (Baseline vs Candidate)
+Finished game 924 (Baseline vs Candidate): 1-0 {White mates}
+Started game 925 of 1000 (Candidate vs Baseline)
+Finished game 925 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 926 of 1000 (Baseline vs Candidate)
+Finished game 926 (Baseline vs Candidate): 1-0 {White mates}
+Started game 927 of 1000 (Candidate vs Baseline)
+Finished game 927 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 928 of 1000 (Baseline vs Candidate)
+Finished game 928 (Baseline vs Candidate): 1-0 {White mates}
+Started game 929 of 1000 (Candidate vs Baseline)
+Finished game 929 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 930 of 1000 (Baseline vs Candidate)
+Finished game 930 (Baseline vs Candidate): 1-0 {White mates}
+Started game 931 of 1000 (Candidate vs Baseline)
+Finished game 931 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 932 of 1000 (Baseline vs Candidate)
+Finished game 932 (Baseline vs Candidate): 1-0 {White mates}
+Started game 933 of 1000 (Candidate vs Baseline)
+Finished game 933 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 934 of 1000 (Baseline vs Candidate)
+Finished game 934 (Baseline vs Candidate): 1-0 {White mates}
+Started game 935 of 1000 (Candidate vs Baseline)
+Finished game 935 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 936 of 1000 (Baseline vs Candidate)
+Finished game 936 (Baseline vs Candidate): 1-0 {White mates}
+Started game 937 of 1000 (Candidate vs Baseline)
+Finished game 937 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 938 of 1000 (Baseline vs Candidate)
+Finished game 938 (Baseline vs Candidate): 1-0 {White mates}
+Started game 939 of 1000 (Candidate vs Baseline)
+Finished game 939 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 940 of 1000 (Baseline vs Candidate)
+Finished game 940 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 940, Wins: 0, Losses: 940, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [470, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 941 of 1000 (Candidate vs Baseline)
+Finished game 941 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 942 of 1000 (Baseline vs Candidate)
+Finished game 942 (Baseline vs Candidate): 1-0 {White mates}
+Started game 943 of 1000 (Candidate vs Baseline)
+Finished game 943 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 944 of 1000 (Baseline vs Candidate)
+Finished game 944 (Baseline vs Candidate): 1-0 {White mates}
+Started game 945 of 1000 (Candidate vs Baseline)
+Finished game 945 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 946 of 1000 (Baseline vs Candidate)
+Finished game 946 (Baseline vs Candidate): 1-0 {White mates}
+Started game 947 of 1000 (Candidate vs Baseline)
+Finished game 947 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 948 of 1000 (Baseline vs Candidate)
+Finished game 948 (Baseline vs Candidate): 1-0 {White mates}
+Started game 949 of 1000 (Candidate vs Baseline)
+Finished game 949 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 950 of 1000 (Baseline vs Candidate)
+Finished game 950 (Baseline vs Candidate): 1-0 {White mates}
+Started game 951 of 1000 (Candidate vs Baseline)
+Finished game 951 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 952 of 1000 (Baseline vs Candidate)
+Finished game 952 (Baseline vs Candidate): 1-0 {White mates}
+Started game 953 of 1000 (Candidate vs Baseline)
+Finished game 953 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 954 of 1000 (Baseline vs Candidate)
+Finished game 954 (Baseline vs Candidate): 1-0 {White mates}
+Started game 955 of 1000 (Candidate vs Baseline)
+Finished game 955 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 956 of 1000 (Baseline vs Candidate)
+Finished game 956 (Baseline vs Candidate): 1-0 {White mates}
+Started game 957 of 1000 (Candidate vs Baseline)
+Finished game 957 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 958 of 1000 (Baseline vs Candidate)
+Finished game 958 (Baseline vs Candidate): 1-0 {White mates}
+Started game 959 of 1000 (Candidate vs Baseline)
+Finished game 959 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 960 of 1000 (Baseline vs Candidate)
+Finished game 960 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 960, Wins: 0, Losses: 960, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [480, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 961 of 1000 (Candidate vs Baseline)
+Finished game 961 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 962 of 1000 (Baseline vs Candidate)
+Finished game 962 (Baseline vs Candidate): 1-0 {White mates}
+Started game 963 of 1000 (Candidate vs Baseline)
+Finished game 963 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 964 of 1000 (Baseline vs Candidate)
+Finished game 964 (Baseline vs Candidate): 1-0 {White mates}
+Started game 965 of 1000 (Candidate vs Baseline)
+Finished game 965 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 966 of 1000 (Baseline vs Candidate)
+Finished game 966 (Baseline vs Candidate): 1-0 {White mates}
+Started game 967 of 1000 (Candidate vs Baseline)
+Finished game 967 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 968 of 1000 (Baseline vs Candidate)
+Finished game 968 (Baseline vs Candidate): 1-0 {White mates}
+Started game 969 of 1000 (Candidate vs Baseline)
+Finished game 969 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 970 of 1000 (Baseline vs Candidate)
+Finished game 970 (Baseline vs Candidate): 1-0 {White mates}
+Started game 971 of 1000 (Candidate vs Baseline)
+Finished game 971 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 972 of 1000 (Baseline vs Candidate)
+Finished game 972 (Baseline vs Candidate): 1-0 {White mates}
+Started game 973 of 1000 (Candidate vs Baseline)
+Finished game 973 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 974 of 1000 (Baseline vs Candidate)
+Finished game 974 (Baseline vs Candidate): 1-0 {White mates}
+Started game 975 of 1000 (Candidate vs Baseline)
+Finished game 975 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 976 of 1000 (Baseline vs Candidate)
+Finished game 976 (Baseline vs Candidate): 1-0 {White mates}
+Started game 977 of 1000 (Candidate vs Baseline)
+Finished game 977 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 978 of 1000 (Baseline vs Candidate)
+Finished game 978 (Baseline vs Candidate): 1-0 {White mates}
+Started game 979 of 1000 (Candidate vs Baseline)
+Finished game 979 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 980 of 1000 (Baseline vs Candidate)
+Finished game 980 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 980, Wins: 0, Losses: 980, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [490, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Started game 981 of 1000 (Candidate vs Baseline)
+Finished game 981 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 982 of 1000 (Baseline vs Candidate)
+Finished game 982 (Baseline vs Candidate): 1-0 {White mates}
+Started game 983 of 1000 (Candidate vs Baseline)
+Finished game 983 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 984 of 1000 (Baseline vs Candidate)
+Finished game 984 (Baseline vs Candidate): 1-0 {White mates}
+Started game 985 of 1000 (Candidate vs Baseline)
+Finished game 985 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 986 of 1000 (Baseline vs Candidate)
+Finished game 986 (Baseline vs Candidate): 1-0 {White mates}
+Started game 987 of 1000 (Candidate vs Baseline)
+Finished game 987 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 988 of 1000 (Baseline vs Candidate)
+Finished game 988 (Baseline vs Candidate): 1-0 {White mates}
+Started game 989 of 1000 (Candidate vs Baseline)
+Finished game 989 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 990 of 1000 (Baseline vs Candidate)
+Finished game 990 (Baseline vs Candidate): 1-0 {White mates}
+Started game 991 of 1000 (Candidate vs Baseline)
+Finished game 991 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 992 of 1000 (Baseline vs Candidate)
+Finished game 992 (Baseline vs Candidate): 1-0 {White mates}
+Started game 993 of 1000 (Candidate vs Baseline)
+Finished game 993 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 994 of 1000 (Baseline vs Candidate)
+Finished game 994 (Baseline vs Candidate): 1-0 {White mates}
+Started game 995 of 1000 (Candidate vs Baseline)
+Finished game 995 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 996 of 1000 (Baseline vs Candidate)
+Finished game 996 (Baseline vs Candidate): 1-0 {White mates}
+Started game 997 of 1000 (Candidate vs Baseline)
+Finished game 997 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 998 of 1000 (Baseline vs Candidate)
+Finished game 998 (Baseline vs Candidate): 1-0 {White mates}
+Started game 999 of 1000 (Candidate vs Baseline)
+Finished game 999 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 1000 of 1000 (Baseline vs Candidate)
+Finished game 1000 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL - 16MB, varied-openings.epd):
+Elo: -inf +/- nan, nElo: -inf +/- nan
+LOS: 0.00 %, DrawRatio: 0.00 %, PairsRatio: 0.00
+Games: 1000, Wins: 0, Losses: 1000, Draws: 0, Points: 0.0 (0.00 %)
+Ptnml(0-2): [500, 0, 0, 0, 0], WL/DD Ratio: nan
+--------------------------------------------------
+Finished match
+Total Time: 00:06:45 (hours:minutes:seconds)
+

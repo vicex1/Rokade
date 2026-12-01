@@ -1,0 +1,66 @@
+{
+  "started_at": "2026-12-01T12:06:07.254674+00:00",
+  "finished_at": "2026-12-01T12:16:27.125728+00:00",
+  "exit_code": 0,
+  "command": [
+    "/opt/homebrew/bin/fastchess",
+    "-engine",
+    "cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine",
+    "name=Candidate",
+    "proto=uci",
+    "-engine",
+    "cmd=/opt/homebrew/Cellar/stockfish/19/bin/stockfish",
+    "name=Baseline",
+    "proto=uci",
+    "option.UCI_LimitStrength=true",
+    "option.UCI_Elo=1800",
+    "-each",
+    "tc=10+0.1",
+    "-openings",
+    "file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd",
+    "format=epd",
+    "order=random",
+    "-srand",
+    "1800",
+    "-rounds",
+    "10",
+    "-games",
+    "2",
+    "-concurrency",
+    "1",
+    "-pgnout",
+    "file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1800-10+0.1-clockfix-20261202/match.log.pgn",
+    "notation=uci",
+    "append=false",
+    "-config",
+    "outname=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1800-10+0.1-clockfix-20261202/match.log.fastchess.json"
+  ],
+  "config": {
+    "fastchess": "/opt/homebrew/bin/fastchess",
+    "candidate": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine",
+    "baseline": "/opt/homebrew/Cellar/stockfish/19/bin/stockfish",
+    "openings": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd",
+    "opening_format": "epd",
+    "output": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1800-10+0.1-clockfix-20261202/match.log",
+    "nodes": null,
+    "time_control": "10+0.1",
+    "rounds": 10,
+    "concurrency": 1,
+    "maxmoves": null,
+    "seed": 1800,
+    "candidate_options": [],
+    "baseline_options": [
+      [
+        "UCI_LimitStrength",
+        "true"
+      ],
+      [
+        "UCI_Elo",
+        "1800"
+      ]
+    ],
+    "sprt": null
+  },
+  "pgn": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1800-10+0.1-clockfix-20261202/match.log.pgn",
+  "fastchess_resume_config": "/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/stockfish-1800-10+0.1-clockfix-20261202/match.log.fastchess.json"
+}

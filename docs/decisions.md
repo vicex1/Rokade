@@ -126,12 +126,57 @@ Record each design choice, experiment, and engine-strength test here.
 
 ### Time management
 
-- Parse UCI `movestogo` and allocate a soft per-move budget plus a hard deadline. Clock moves use a default horizon of 30 moves when `movestogo` is omitted, include 75% of the increment, reserve clock time, and cap hard time at three times soft time. Fixed `movetime` reserves a small overhead margin.
+- Parse UCI `movestogo` and allocate a soft per-move budget plus a hard deadline. Clock moves use a default horizon of 30 moves when `movestogo` is omitted, include 75% of the increment, reserve the greater of 10% or 50 ms (bounded by remaining time), and calculate soft time from the post-reserve budget. Hard time is capped at three times soft time. Fixed `movetime` reserves a small overhead margin.
 - Stop at the next completed iteration after the soft deadline when the score and best move are stable. Extend the soft budget in increments, never past the hard deadline, when the best move changes or the score shifts by at least 100 cp.
-- Tests cover time-budget parsing, zero `movestogo` rejection, stable soft-deadline stopping, and extension for a sharp score change. No time-control SPRT has been run.
+- Tests cover time-budget parsing, zero `movestogo` rejection, the low-time safety reserve, stable soft-deadline stopping, and extension for a sharp score change. No time-control SPRT has been run.
 
 ### Threefold repetition
 
 - Preserve position Zobrist keys while parsing UCI `position ... moves ...`; seed each search worker with that game history and append keys for searched moves.
 - Count repetitions only within the reversible halfmove window; en passant differentiates positions only when a legal en passant capture exists. Check repetition before transposition-table cutoffs, and avoid storing scores that depend on repetition. Null-move searches insert a history barrier to avoid treating artificial positions as game repetitions.
 - Tests cover UCI knight-cycle history, threefold draw scoring, the reversible window, unusable en passant rights, null-move barriers, and repetition-dependent transposition-table handling. No playing-strength SPRT has been run.
+
+### Match runner
+
+- Add a standard-library Python wrapper for paired-color Fastchess matches, node/time controls, per-engine UCI options, randomized EPD/PGN openings, and optional logistic-model SPRT. Save streamed output, UCI-notation PGNs, and JSON run metadata without overwriting existing result files.
+- Unit tests cover command construction and SPRT validation; a two-game Fastchess smoke match with paths containing spaces produced the log, PGN, metadata, and resume config. The runner does not supply a balanced opening book or strength evidence by itself.
+
+### SPSA parameter plumbing
+
+- Expose bounded UCI spin options for the aspiration window, null-move base reduction, reverse-futility margin, deep LMR reduction, and razoring margin. Keep the existing defaults and test each option's accepted range.
+- Add `testing/scripts/run_spsa.py` to generate seeded symmetric perturbations, run each plus/minus pair through the match runner against the same opening order, estimate the paired score difference from PGN results, clamp updates to parameter bounds, and append each completed iteration to JSONL history.
+- Unit tests cover parameter ranges, reproducibility, PGN score parsing, and update direction. A full multi-iteration tuning run and the subsequent independent SPRT remain outstanding.
+
+### Initial varied-opening Stockfish comparison
+
+- Add a 24-position EPD starter suite to `testing/books/varied-openings.epd`; each position was generated from a legal opening line and checked with Stockfish 19.
+- Run the current release against Stockfish 19 with Fastchess, paired colors, one thread each, 2,000 nodes per move, seed `20261201`, and 24 paired rounds (48 games). The engine scored 0 wins, 48 losses, and 0 draws; all games ended in mate.
+- This is a useful diagnostic showing a substantial strength gap, not an Elo estimate or SPRT result. The opening suite and short match are too small for a rating claim; continue with tactical diagnosis and broader test coverage before any larger SPRT.
+- Fastchess artifacts: `testing/results/current-vs-stockfish-20261201.log` and the adjacent `.pgn`, `.json`, and `.fastchess.json` files.
+
+### SPSA pilot and fixed-size validation
+
+- Run five 20-game SPSA perturbation matches at 2,000 nodes per move against the engine's own default parameters, reusing seed `20261201` for a consistent opening order. Candidate scores were 52.5%, 47.5%, 50.0%, 62.5%, and 47.5%; the variance confirms this pilot is too small to select settings.
+- Test the best-scoring vector (`AspirationWindow=122`, `NullMoveBaseReduction=2`, `ReverseFutilityMargin=99`, `LmrDeepReduction=3`, `RazoringMargin=225`) against defaults for 100 games using seed `20261202`. It scored 49 points (36 wins, 38 losses, 26 draws), so there is no evidence to promote the vector.
+- These fixed-size runs are exploratory only, use the same 24-position starter suite, and are not an SPRT or an Elo acceptance result. Pilot artifacts are in `testing/results/spsa-pilot-20261201/`; validation artifacts use the `testing/results/spsa-pilot-validation-20261202` prefix.
+
+### Quiet-check tactical diagnosis
+
+- A representative Stockfish PGN showed the engine choosing `10.f3` at 2,000 nodes and then allowing `...Qh4+`. The completed iteration was only depth 1; quiescence searched captures but not quiet checks.
+- Search quiet checks only at the first quiescence ply, with regression tests for a quiet mate and the benchmark position. At 2,000 nodes the benchmark position now avoids `f2f3` and selects `g4g5`.
+- Repeat the 48-game, 2,000-node Stockfish 19 match on the same opening suite and seed. The result remains 0 wins, 48 losses, 0 draws, so this fixes the identified tactical blind spot but does not establish a strength gain.
+- Fastchess artifacts: `testing/results/current-quiet-checks-vs-stockfish-20261201.log` and the adjacent `.pgn`, `.json`, and `.fastchess.json` files.
+
+### 1,000-game Stockfish match
+
+- Run 500 paired-color rounds (1,000 total games) against Stockfish 19 at 2,000 nodes per move, one thread each, seed `20261201`, using the 24-position varied-opening EPD suite.
+- Result: 0 wins, 1,000 losses, 0 draws. This saturated score does not produce a finite Elo estimate; treat it as a lower-bound result, not a rating.
+- The combined PGN and match artifacts are in `testing/results/stockfish-1000-20261201/`; `match.pgn` contains all 1,000 games.
+
+### Search measurements and weaker-anchor time controls
+
+- In sampled starting and tactical positions, candidate NPS was roughly 160k–395k versus Stockfish's 220k–333k. At a 2,000-node cap in the position preceding the diagnosed tactical miss, the candidate completed depth 1 while Stockfish completed depth 7. These samples indicate that raw NPS alone does not explain the gap; completed depth at a fixed node budget is also important. UCI `info` reports completed iterations, so its last node count can be below the actual nodes consumed when the next iteration is interrupted.
+- A bounded quiescence quiet-check extension fixed the specific `10.f3? Qh4+` miss in that position, but the repeated 48-game, 2,000-node match still scored 0 wins, 48 losses, and 0 draws. This is a tactical regression fix, not evidence of an overall strength gain. Alpha-beta pruning, move ordering, quiescence, and a transposition table were already present.
+- Run two 20-game 10+0.1 pilots against Stockfish with `UCI_LimitStrength=true`: at `UCI_Elo=1320`, the candidate scored 19–1 with one time forfeit by each engine; at `UCI_Elo=1800`, it scored 9–11 with two time forfeits by each engine. Both samples are too small and include flags, so neither is a reliable rating.
+- Increase the candidate's clock reserve from 5% (minimum 5 ms) to 10% (minimum 50 ms), and base soft time on the remaining usable budget. In a 20-game 10+0.1 recheck at `UCI_Elo=1800`, the candidate scored 10 wins, 9 losses, and 1 draw with no candidate time forfeits; Stockfish forfeited three games. The observed 52.5% score and nominal Elo are not rating evidence because the sample is small and the baseline flagged.
+- Recheck artifacts: `testing/results/stockfish-1800-10+0.1-clockfix-20261202/`. A clean, larger time-control match still requires a stable anchor that does not forfeit.

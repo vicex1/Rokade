@@ -1,0 +1,242 @@
+Started: 2026-12-01T10:04:43.249859+00:00
+Command: /opt/homebrew/bin/fastchess -engine 'cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine' name=Candidate proto=uci nodes=2000 option.AspirationWindow=122 option.NullMoveBaseReduction=2 option.ReverseFutilityMargin=99 option.LmrDeepReduction=3 option.RazoringMargin=225 -engine 'cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine' name=Baseline proto=uci nodes=2000 -openings 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd' format=epd order=random -srand 20261202 -rounds 50 -games 2 -concurrency 1 -pgnout 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-validation-20261202.log.pgn' notation=uci append=false -config 'outname=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-validation-20261202.log.fastchess.json'
+
+Indexing opening suite...
+Started game 1 of 100 (Candidate vs Baseline)
+Finished game 1 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 2 of 100 (Baseline vs Candidate)
+Finished game 2 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 3 of 100 (Candidate vs Baseline)
+Finished game 3 (Candidate vs Baseline): 1-0 {White mates}
+Started game 4 of 100 (Baseline vs Candidate)
+Finished game 4 (Baseline vs Candidate): 1-0 {White mates}
+Started game 5 of 100 (Candidate vs Baseline)
+Finished game 5 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 6 of 100 (Baseline vs Candidate)
+Finished game 6 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 7 of 100 (Candidate vs Baseline)
+Finished game 7 (Candidate vs Baseline): 1/2-1/2 {Draw by fifty moves rule}
+Started game 8 of 100 (Baseline vs Candidate)
+Finished game 8 (Baseline vs Candidate): 1/2-1/2 {Draw by fifty moves rule}
+Started game 9 of 100 (Candidate vs Baseline)
+Finished game 9 (Candidate vs Baseline): 1/2-1/2 {Draw by insufficient mating material}
+Started game 10 of 100 (Baseline vs Candidate)
+Finished game 10 (Baseline vs Candidate): 1/2-1/2 {Draw by insufficient mating material}
+Started game 11 of 100 (Candidate vs Baseline)
+Finished game 11 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 12 of 100 (Baseline vs Candidate)
+Finished game 12 (Baseline vs Candidate): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 13 of 100 (Candidate vs Baseline)
+Finished game 13 (Candidate vs Baseline): 1/2-1/2 {Draw by insufficient mating material}
+Started game 14 of 100 (Baseline vs Candidate)
+Finished game 14 (Baseline vs Candidate): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 15 of 100 (Candidate vs Baseline)
+Finished game 15 (Candidate vs Baseline): 1/2-1/2 {Draw by insufficient mating material}
+Started game 16 of 100 (Baseline vs Candidate)
+Finished game 16 (Baseline vs Candidate): 1/2-1/2 {Draw by insufficient mating material}
+Started game 17 of 100 (Candidate vs Baseline)
+Finished game 17 (Candidate vs Baseline): 1-0 {White mates}
+Started game 18 of 100 (Baseline vs Candidate)
+Finished game 18 (Baseline vs Candidate): 1-0 {White mates}
+Started game 19 of 100 (Candidate vs Baseline)
+Finished game 19 (Candidate vs Baseline): 1-0 {White mates}
+Started game 20 of 100 (Baseline vs Candidate)
+Finished game 20 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL, varied-openings.epd):
+Elo: -17.39 +/- 32.48, nElo: -81.89 +/- 152.27
+LOS: 14.59 %, DrawRatio: 90.00 %, PairsRatio: 0.00
+Games: 20, Wins: 5, Losses: 6, Draws: 9, Points: 9.5 (47.50 %)
+Ptnml(0-2): [0, 1, 9, 0, 0], WL/DD Ratio: 1.25
+--------------------------------------------------
+Started game 21 of 100 (Candidate vs Baseline)
+Finished game 21 (Candidate vs Baseline): 1-0 {White mates}
+Started game 22 of 100 (Baseline vs Candidate)
+Finished game 22 (Baseline vs Candidate): 1-0 {White mates}
+Started game 23 of 100 (Candidate vs Baseline)
+Finished game 23 (Candidate vs Baseline): 1-0 {White mates}
+Started game 24 of 100 (Baseline vs Candidate)
+Finished game 24 (Baseline vs Candidate): 1-0 {White mates}
+Started game 25 of 100 (Candidate vs Baseline)
+Finished game 25 (Candidate vs Baseline): 1/2-1/2 {Draw by fifty moves rule}
+Started game 26 of 100 (Baseline vs Candidate)
+Finished game 26 (Baseline vs Candidate): 1/2-1/2 {Draw by fifty moves rule}
+Started game 27 of 100 (Candidate vs Baseline)
+Finished game 27 (Candidate vs Baseline): 1-0 {White mates}
+Started game 28 of 100 (Baseline vs Candidate)
+Finished game 28 (Baseline vs Candidate): 1-0 {White mates}
+Started game 29 of 100 (Candidate vs Baseline)
+Finished game 29 (Candidate vs Baseline): 1-0 {White mates}
+Started game 30 of 100 (Baseline vs Candidate)
+Finished game 30 (Baseline vs Candidate): 1-0 {White mates}
+Started game 31 of 100 (Candidate vs Baseline)
+Finished game 31 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 32 of 100 (Baseline vs Candidate)
+Finished game 32 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 33 of 100 (Candidate vs Baseline)
+Finished game 33 (Candidate vs Baseline): 1-0 {White mates}
+Started game 34 of 100 (Baseline vs Candidate)
+Finished game 34 (Baseline vs Candidate): 1-0 {White mates}
+Started game 35 of 100 (Candidate vs Baseline)
+Finished game 35 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 36 of 100 (Baseline vs Candidate)
+Finished game 36 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 37 of 100 (Candidate vs Baseline)
+Finished game 37 (Candidate vs Baseline): 1-0 {White mates}
+Started game 38 of 100 (Baseline vs Candidate)
+Finished game 38 (Baseline vs Candidate): 1-0 {White mates}
+Started game 39 of 100 (Candidate vs Baseline)
+Finished game 39 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 40 of 100 (Baseline vs Candidate)
+Finished game 40 (Baseline vs Candidate): 0-1 {Black mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL, varied-openings.epd):
+Elo: -8.69 +/- 16.62, nElo: -56.36 +/- 107.67
+LOS: 15.25 %, DrawRatio: 95.00 %, PairsRatio: 0.00
+Games: 40, Wins: 14, Losses: 15, Draws: 11, Points: 19.5 (48.75 %)
+Ptnml(0-2): [0, 1, 19, 0, 0], WL/DD Ratio: 2.80
+--------------------------------------------------
+Started game 41 of 100 (Candidate vs Baseline)
+Finished game 41 (Candidate vs Baseline): 1/2-1/2 {Draw by fifty moves rule}
+Started game 42 of 100 (Baseline vs Candidate)
+Finished game 42 (Baseline vs Candidate): 1/2-1/2 {Draw by fifty moves rule}
+Started game 43 of 100 (Candidate vs Baseline)
+Finished game 43 (Candidate vs Baseline): 1-0 {White mates}
+Started game 44 of 100 (Baseline vs Candidate)
+Finished game 44 (Baseline vs Candidate): 1-0 {White mates}
+Started game 45 of 100 (Candidate vs Baseline)
+Finished game 45 (Candidate vs Baseline): 1-0 {White mates}
+Started game 46 of 100 (Baseline vs Candidate)
+Finished game 46 (Baseline vs Candidate): 1-0 {White mates}
+Started game 47 of 100 (Candidate vs Baseline)
+Finished game 47 (Candidate vs Baseline): 1-0 {White mates}
+Started game 48 of 100 (Baseline vs Candidate)
+Finished game 48 (Baseline vs Candidate): 1-0 {White mates}
+Started game 49 of 100 (Candidate vs Baseline)
+Finished game 49 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 50 of 100 (Baseline vs Candidate)
+Finished game 50 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 51 of 100 (Candidate vs Baseline)
+Finished game 51 (Candidate vs Baseline): 1-0 {White mates}
+Started game 52 of 100 (Baseline vs Candidate)
+Finished game 52 (Baseline vs Candidate): 1-0 {White mates}
+Started game 53 of 100 (Candidate vs Baseline)
+Finished game 53 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 54 of 100 (Baseline vs Candidate)
+Finished game 54 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 55 of 100 (Candidate vs Baseline)
+Finished game 55 (Candidate vs Baseline): 1/2-1/2 {Draw by fifty moves rule}
+Started game 56 of 100 (Baseline vs Candidate)
+Finished game 56 (Baseline vs Candidate): 1/2-1/2 {Draw by fifty moves rule}
+Started game 57 of 100 (Candidate vs Baseline)
+Finished game 57 (Candidate vs Baseline): 1/2-1/2 {Draw by insufficient mating material}
+Started game 58 of 100 (Baseline vs Candidate)
+Finished game 58 (Baseline vs Candidate): 1/2-1/2 {Draw by insufficient mating material}
+Started game 59 of 100 (Candidate vs Baseline)
+Finished game 59 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 60 of 100 (Baseline vs Candidate)
+Finished game 60 (Baseline vs Candidate): 1/2-1/2 {Draw by 3-fold repetition}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL, varied-openings.epd):
+Elo: -11.59 +/- 15.53, nElo: -65.66 +/- 87.91
+LOS: 7.16 %, DrawRatio: 93.33 %, PairsRatio: 0.00
+Games: 60, Wins: 20, Losses: 22, Draws: 18, Points: 29.0 (48.33 %)
+Ptnml(0-2): [0, 2, 28, 0, 0], WL/DD Ratio: 2.50
+--------------------------------------------------
+Started game 61 of 100 (Candidate vs Baseline)
+Finished game 61 (Candidate vs Baseline): 1/2-1/2 {Draw by insufficient mating material}
+Started game 62 of 100 (Baseline vs Candidate)
+Finished game 62 (Baseline vs Candidate): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 63 of 100 (Candidate vs Baseline)
+Finished game 63 (Candidate vs Baseline): 1/2-1/2 {Draw by insufficient mating material}
+Started game 64 of 100 (Baseline vs Candidate)
+Finished game 64 (Baseline vs Candidate): 1/2-1/2 {Draw by insufficient mating material}
+Started game 65 of 100 (Candidate vs Baseline)
+Finished game 65 (Candidate vs Baseline): 1-0 {White mates}
+Started game 66 of 100 (Baseline vs Candidate)
+Finished game 66 (Baseline vs Candidate): 1-0 {White mates}
+Started game 67 of 100 (Candidate vs Baseline)
+Finished game 67 (Candidate vs Baseline): 1-0 {White mates}
+Started game 68 of 100 (Baseline vs Candidate)
+Finished game 68 (Baseline vs Candidate): 1-0 {White mates}
+Started game 69 of 100 (Candidate vs Baseline)
+Finished game 69 (Candidate vs Baseline): 1-0 {White mates}
+Started game 70 of 100 (Baseline vs Candidate)
+Finished game 70 (Baseline vs Candidate): 1-0 {White mates}
+Started game 71 of 100 (Candidate vs Baseline)
+Finished game 71 (Candidate vs Baseline): 1-0 {White mates}
+Started game 72 of 100 (Baseline vs Candidate)
+Finished game 72 (Baseline vs Candidate): 1-0 {White mates}
+Started game 73 of 100 (Candidate vs Baseline)
+Finished game 73 (Candidate vs Baseline): 1/2-1/2 {Draw by fifty moves rule}
+Started game 74 of 100 (Baseline vs Candidate)
+Finished game 74 (Baseline vs Candidate): 1/2-1/2 {Draw by fifty moves rule}
+Started game 75 of 100 (Candidate vs Baseline)
+Finished game 75 (Candidate vs Baseline): 1-0 {White mates}
+Started game 76 of 100 (Baseline vs Candidate)
+Finished game 76 (Baseline vs Candidate): 1-0 {White mates}
+Started game 77 of 100 (Candidate vs Baseline)
+Finished game 77 (Candidate vs Baseline): 1-0 {White mates}
+Started game 78 of 100 (Baseline vs Candidate)
+Finished game 78 (Baseline vs Candidate): 1-0 {White mates}
+Started game 79 of 100 (Candidate vs Baseline)
+Finished game 79 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 80 of 100 (Baseline vs Candidate)
+Finished game 80 (Baseline vs Candidate): 0-1 {Black mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL, varied-openings.epd):
+Elo: -8.69 +/- 11.74, nElo: -56.36 +/- 76.13
+LOS: 7.34 %, DrawRatio: 95.00 %, PairsRatio: 0.00
+Games: 80, Wins: 27, Losses: 29, Draws: 24, Points: 39.0 (48.75 %)
+Ptnml(0-2): [0, 2, 38, 0, 0], WL/DD Ratio: 2.45
+--------------------------------------------------
+Started game 81 of 100 (Candidate vs Baseline)
+Finished game 81 (Candidate vs Baseline): 1-0 {White mates}
+Started game 82 of 100 (Baseline vs Candidate)
+Finished game 82 (Baseline vs Candidate): 1-0 {White mates}
+Started game 83 of 100 (Candidate vs Baseline)
+Finished game 83 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 84 of 100 (Baseline vs Candidate)
+Finished game 84 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 85 of 100 (Candidate vs Baseline)
+Finished game 85 (Candidate vs Baseline): 1-0 {White mates}
+Started game 86 of 100 (Baseline vs Candidate)
+Finished game 86 (Baseline vs Candidate): 1-0 {White mates}
+Started game 87 of 100 (Candidate vs Baseline)
+Finished game 87 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 88 of 100 (Baseline vs Candidate)
+Finished game 88 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 89 of 100 (Candidate vs Baseline)
+Finished game 89 (Candidate vs Baseline): 1/2-1/2 {Draw by fifty moves rule}
+Started game 90 of 100 (Baseline vs Candidate)
+Finished game 90 (Baseline vs Candidate): 1/2-1/2 {Draw by fifty moves rule}
+Started game 91 of 100 (Candidate vs Baseline)
+Finished game 91 (Candidate vs Baseline): 1-0 {White mates}
+Started game 92 of 100 (Baseline vs Candidate)
+Finished game 92 (Baseline vs Candidate): 1-0 {White mates}
+Started game 93 of 100 (Candidate vs Baseline)
+Finished game 93 (Candidate vs Baseline): 1-0 {White mates}
+Started game 94 of 100 (Baseline vs Candidate)
+Finished game 94 (Baseline vs Candidate): 1-0 {White mates}
+Started game 95 of 100 (Candidate vs Baseline)
+Finished game 95 (Candidate vs Baseline): 1-0 {White mates}
+Started game 96 of 100 (Baseline vs Candidate)
+Finished game 96 (Baseline vs Candidate): 1-0 {White mates}
+Started game 97 of 100 (Candidate vs Baseline)
+Finished game 97 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 98 of 100 (Baseline vs Candidate)
+Finished game 98 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 99 of 100 (Candidate vs Baseline)
+Finished game 99 (Candidate vs Baseline): 1-0 {White mates}
+Started game 100 of 100 (Baseline vs Candidate)
+Finished game 100 (Baseline vs Candidate): 1-0 {White mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL, varied-openings.epd):
+Elo: -6.95 +/- 9.44, nElo: -50.15 +/- 68.10
+LOS: 7.45 %, DrawRatio: 96.00 %, PairsRatio: 0.00
+Games: 100, Wins: 36, Losses: 38, Draws: 26, Points: 49.0 (49.00 %)
+Ptnml(0-2): [0, 2, 48, 0, 0], WL/DD Ratio: 3.00
+--------------------------------------------------
+Finished match
+Total Time: 00:01:13 (hours:minutes:seconds)
+

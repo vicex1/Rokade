@@ -1,0 +1,54 @@
+Started: 2026-12-01T10:03:52.369667+00:00
+Command: /opt/homebrew/bin/fastchess -engine 'cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine' name=Candidate proto=uci nodes=2000 option.AspirationWindow=122 option.NullMoveBaseReduction=2 option.ReverseFutilityMargin=99 option.LmrDeepReduction=3 option.RazoringMargin=225 -engine 'cmd=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /engine/target/release/chess-engine' name=Baseline proto=uci nodes=2000 option.AspirationWindow=74 option.NullMoveBaseReduction=3 option.ReverseFutilityMargin=79 option.LmrDeepReduction=2 option.RazoringMargin=173 -openings 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/books/varied-openings.epd' format=epd order=random -srand 20261201 -rounds 10 -games 2 -concurrency 1 -pgnout 'file=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-20261201/iteration-0004.log.pgn' notation=uci append=false -config 'outname=/Volumes/EXTREME SSD/Mathematics/Programming/Chess /testing/results/spsa-pilot-20261201/iteration-0004.log.fastchess.json'
+
+Indexing opening suite...
+Started game 1 of 20 (Candidate vs Baseline)
+Finished game 1 (Candidate vs Baseline): 1/2-1/2 {Draw by fifty moves rule}
+Started game 2 of 20 (Baseline vs Candidate)
+Finished game 2 (Baseline vs Candidate): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 3 of 20 (Candidate vs Baseline)
+Finished game 3 (Candidate vs Baseline): 1-0 {White mates}
+Started game 4 of 20 (Baseline vs Candidate)
+Finished game 4 (Baseline vs Candidate): 1-0 {White mates}
+Started game 5 of 20 (Candidate vs Baseline)
+Finished game 5 (Candidate vs Baseline): 1/2-1/2 {Draw by stalemate}
+Started game 6 of 20 (Baseline vs Candidate)
+Finished game 6 (Baseline vs Candidate): 1/2-1/2 {Draw by insufficient mating material}
+Started game 7 of 20 (Candidate vs Baseline)
+Finished game 7 (Candidate vs Baseline): 1-0 {White mates}
+Started game 8 of 20 (Baseline vs Candidate)
+Finished game 8 (Baseline vs Candidate): 1-0 {White mates}
+Started game 9 of 20 (Candidate vs Baseline)
+Finished game 9 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 10 of 20 (Baseline vs Candidate)
+Finished game 10 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 11 of 20 (Candidate vs Baseline)
+Finished game 11 (Candidate vs Baseline): 0-1 {Black mates}
+Started game 12 of 20 (Baseline vs Candidate)
+Finished game 12 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 13 of 20 (Candidate vs Baseline)
+Finished game 13 (Candidate vs Baseline): 1-0 {White mates}
+Started game 14 of 20 (Baseline vs Candidate)
+Finished game 14 (Baseline vs Candidate): 1-0 {White mates}
+Started game 15 of 20 (Candidate vs Baseline)
+Finished game 15 (Candidate vs Baseline): 1-0 {White mates}
+Started game 16 of 20 (Baseline vs Candidate)
+Finished game 16 (Baseline vs Candidate): 1/2-1/2 {Draw by 3-fold repetition}
+Started game 17 of 20 (Candidate vs Baseline)
+Finished game 17 (Candidate vs Baseline): 1-0 {White mates}
+Started game 18 of 20 (Baseline vs Candidate)
+Finished game 18 (Baseline vs Candidate): 0-1 {Black mates}
+Started game 19 of 20 (Candidate vs Baseline)
+Finished game 19 (Candidate vs Baseline): 1-0 {White mates}
+Started game 20 of 20 (Baseline vs Candidate)
+Finished game 20 (Baseline vs Candidate): 0-1 {Black mates}
+--------------------------------------------------
+Results of Candidate vs Baseline (2000 nodes, 1t, NULL, varied-openings.epd):
+Elo: 88.74 +/- 95.36, nElo: 152.36 +/- 152.27
+LOS: 97.51 %, DrawRatio: 70.00 %, PairsRatio: inf
+Games: 20, Wins: 10, Losses: 5, Draws: 5, Points: 12.5 (62.50 %)
+Ptnml(0-2): [0, 0, 7, 1, 2], WL/DD Ratio: 2.50
+--------------------------------------------------
+Finished match
+Total Time: 00:00:15 (hours:minutes:seconds)
+
