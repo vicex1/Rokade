@@ -37,12 +37,12 @@ The engine is under active development. This repository currently contains the e
 
 ## Quick start
 
-There is not yet a macOS release binary. Build it natively on your **Apple Silicon Mac** by following [Build from source](#build-from-source), then add the resulting executable to En Croissant below. A Linux binary cannot run on macOS.
+Download the latest **Apple Silicon (macOS ARM64)** binary from [Releases](https://github.com/vicex1/chess-engine/releases), make it executable with `chmod +x`, then add it to En Croissant below. This binary does not run on Intel Macs or Linux; build from source on those platforms.
 
 ### Use in En Croissant
 
-1. Build the engine on your Mac using the commands in [Build from source](#build-from-source).
-2. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to `engine/target/release/chess-engine` in the cloned repository.
+1. Download and extract the macOS ARM64 binary from [Releases](https://github.com/vicex1/chess-engine/releases), or build the engine on your Mac using [Build from source](#build-from-source).
+2. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to the downloaded binary or `engine/target/release/chess-engine`.
 3. En Croissant reads the engine name from its UCI handshake. Confirm the name and select **Add**.
 4. Open an analysis board, select the newly added engine, and start analysis.
 
@@ -59,7 +59,7 @@ You should see `uciok`, search information, and a `bestmove`.
 
 ## Build from source
 
-Install Rust (stable) and Cargo on your Mac, then run:
+Install Rust (stable) and Cargo, then run:
 
 ```bash
 git clone https://github.com/vicex1/chess-engine.git
@@ -72,7 +72,7 @@ The executable is created at `engine/target/release/chess-engine`.
 
 The project has no standalone GUI yet. See [`CHESS_ENGINE_PROJECT.md`](CHESS_ENGINE_PROJECT.md) for the broader project vision and [`docs/decisions.md`](docs/decisions.md) for development notes.
 
-> **License:** There is no `LICENSE` file yet. Until one is added, don't assume the source is licensed for reuse or redistribution.
+This project is distributed under the [GNU General Public License, version 3 or later](LICENSE).
 
 ## UCI options
 
@@ -80,6 +80,11 @@ The project has no standalone GUI yet. See [`CHESS_ENGINE_PROJECT.md`](CHESS_ENG
 | --- | --- |
 | `Threads` | Search thread setting, from 1 to 64 |
 | `SyzygyPath` | Path to local Syzygy tablebase files |
+| `AspirationWindow` | Aspiration window, from 25 to 300 |
+| `NullMoveBaseReduction` | Null-move base reduction, from 1 to 3 |
+| `ReverseFutilityMargin` | Reverse-futility margin, from 40 to 160 |
+| `LmrDeepReduction` | Late-move reduction, from 1 to 3 |
+| `RazoringMargin` | Razoring margin, from 100 to 400 |
 
 Supported search limits include `depth`, `nodes`, `movetime`, `wtime` / `btime`, increments, and `movestogo`.
 
