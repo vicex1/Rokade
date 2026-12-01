@@ -41,7 +41,7 @@ Download the latest **Apple Silicon (macOS ARM64)** binary from [Releases](https
 
 ### Use in En Croissant
 
-1. Download and extract the macOS ARM64 binary from [Releases](https://github.com/vicex1/chess-engine/releases), or build the engine on your Mac using [Build from source](#build-from-source).
+1. Download the macOS ARM64 binary from [Releases](https://github.com/vicex1/chess-engine/releases), or build the engine on your Mac using [Build from source](#build-from-source).
 2. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to the downloaded binary or `engine/target/release/chess-engine`.
 3. En Croissant reads the engine name from its UCI handshake. Confirm the name and select **Add**.
 4. Open an analysis board, select the newly added engine, and start analysis.
