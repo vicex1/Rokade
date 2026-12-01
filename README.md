@@ -13,8 +13,7 @@ Search positions, plug it into a UCI-compatible chess GUI, or explore the engine
 [![Rust](https://img.shields.io/badge/Rust-2021-DEA584?logo=rust&logoColor=white&style=for-the-badge)](https://www.rust-lang.org/)
 
 [**⬇ Download latest**](https://github.com/vicex1/chess-engine/releases/latest) ·
-[How to use](#quick-start) ·
-[Crostini / Chromebook](#chromebook-crostini) ·
+[Use in En Croissant](#use-in-en-croissant) ·
 [Build from source](#build-from-source)
 
 </div>
@@ -38,50 +37,37 @@ The engine is under active development. This repository currently contains the e
 
 ## Quick start
 
-Download the latest Linux x86_64 executable from [GitHub Releases](https://github.com/vicex1/chess-engine/releases/latest), make it executable, then register it in a UCI-compatible chess GUI:
+Download the latest **Linux x86_64** executable from [GitHub Releases](https://github.com/vicex1/chess-engine/releases/latest), make it executable, then register it in a UCI-compatible chess GUI:
 
 ```bash
-chmod +x chess-engine-linux-x86_64
-./chess-engine-linux-x86_64
+chmod +x ~/Downloads/chess-engine-linux-x86_64
 ```
 
-In the GUI's engine settings, add a new **UCI** engine and select the downloaded executable. The engine is a command-line process; it does not draw a chessboard on its own.
+The release binary requires Linux with glibc 2.34 or newer. It is not a Windows or macOS build.
 
-To check the UCI handshake and ask for a move from the starting position:
+### Use in En Croissant
+
+1. Download the Linux x86_64 executable from [Releases](https://github.com/vicex1/chess-engine/releases/latest) and save it somewhere permanent, such as `~/Downloads/`.
+2. Make it executable in a terminal:
+
+   ```bash
+   chmod +x ~/Downloads/chess-engine-linux-x86_64
+   ```
+
+3. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to `chess-engine-linux-x86_64`.
+4. En Croissant reads the engine name from its UCI handshake. Confirm the name and select **Add**.
+5. Open an analysis board, select the newly added engine, and start analysis.
+
+The engine runs as a background command-line process; it does not draw a board itself. En Croissant supports UCI engines and handles the board and analysis interface.
+
+To check the UCI handshake directly from a terminal:
 
 ```bash
 printf 'uci\nisready\nposition startpos\ngo depth 8\n' \
-  | ./chess-engine-linux-x86_64
+  | ~/Downloads/chess-engine-linux-x86_64
 ```
 
-The output includes the engine identity, `uciok`, search information, and a `bestmove`.
-
-## Chromebook (Crostini)
-
-The release binary is for **Linux x86_64**. It works in the Linux development environment on x86_64 Chromebooks.
-
-1. Enable the Linux development environment in ChromeOS **Settings → About ChromeOS → Developers** and open the **Terminal** app.
-2. Check the Linux container architecture:
-
-   ```bash
-   uname -m
-   ```
-
-   Continue with the release download if it prints `x86_64`. For `aarch64` / `arm64`, build from source using the instructions below.
-
-3. Download and run the binary:
-
-   ```bash
-   mkdir -p ~/.local/bin
-   cd ~/.local/bin
-   curl -fL \
-     https://github.com/vicex1/chess-engine/releases/latest/download/chess-engine-linux-x86_64 \
-     -o chess-engine
-   chmod +x chess-engine
-   printf 'uci\nisready\nposition startpos\ngo depth 8\n' | ./chess-engine
-   ```
-
-4. To play with it, install or open a Linux chess GUI that supports the UCI protocol, add an engine, and select `~/.local/bin/chess-engine` as its executable. Keep the binary in that location so the GUI can find it.
+You should see `uciok`, search information, and a `bestmove`.
 
 ## Build from source
 
