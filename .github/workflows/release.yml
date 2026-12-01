@@ -1,0 +1,66 @@
+name: Release binaries
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: Existing release tag to build for
+        required: true
+        default: v0.1.0
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.release_tag || github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_dispatch' && inputs.release_tag || github.ref_name }}
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Run engine tests
+        run: cargo test --manifest-path engine/Cargo.toml
+      - name: Build Windows release binary
+        run: cargo build --release --manifest-path engine/Cargo.toml
+      - name: Smoke-test UCI protocol
+        shell: pwsh
+        run: |
+          $output = "uci`nisready`nquit" | & ".\engine\target\release\chess-engine.exe"
+          $output | Write-Output
+          if ($LASTEXITCODE -ne 0 -or $output -notcontains "uciok" -or $output -notcontains "readyok") {
+            throw "Windows UCI smoke test failed"
+          }
+      - name: Package Windows binary and checksum
+        shell: pwsh
+        run: |
+          $asset = "chess-engine-$env:RELEASE_TAG-windows-x86_64.exe"
+          Copy-Item "engine/target/release/chess-engine.exe" $asset
+          $hash = (Get-FileHash $asset -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  $asset" | Set-Content -Encoding ascii "SHA256SUMS-windows-x86_64.txt"
+      - name: Create release if needed and upload assets
+        shell: pwsh
+        run: |
+          gh release view "$env:RELEASE_TAG" --repo vicex1/chess-engine 2>$null
+          if ($LASTEXITCODE -ne 0) {
+            gh release create "$env:RELEASE_TAG" --repo vicex1/chess-engine `
+              --title "Chess Engine $env:RELEASE_TAG" `
+              --notes "Windows x64 binary release. Licensed under GPL-3.0-or-later."
+            if ($LASTEXITCODE -ne 0) {
+              throw "Could not create GitHub release $env:RELEASE_TAG"
+            }
+          }
+          gh release upload "$env:RELEASE_TAG" `
+            "chess-engine-$env:RELEASE_TAG-windows-x86_64.exe" `
+            "SHA256SUMS-windows-x86_64.txt" `
+            --clobber --repo vicex1/chess-engine
+          if ($LASTEXITCODE -ne 0) {
+            throw "Could not upload Windows release assets"
+          }

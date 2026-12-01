@@ -37,12 +37,17 @@ The engine is under active development. This repository currently contains the e
 
 ## Quick start
 
-Download the latest **Apple Silicon (macOS ARM64)** binary from [Releases](https://github.com/vicex1/chess-engine/releases), make it executable with `chmod +x`, then add it to En Croissant below. This binary does not run on Intel Macs or Linux; build from source on those platforms.
+Download the prebuilt binary for your platform from [Releases](https://github.com/vicex1/chess-engine/releases):
+
+- **Windows x64:** download the `.exe` and select it in a UCI-compatible chess GUI.
+- **Apple Silicon Mac:** download and extract the `.tar.gz`; select the `chess-engine` file in the extracted folder.
+
+These are UCI engines, not standalone chessboard apps; use them with a UCI-compatible GUI such as En Croissant. Intel Macs and Linux users can build from source.
 
 ### Use in En Croissant
 
-1. Download the macOS ARM64 binary from [Releases](https://github.com/vicex1/chess-engine/releases), or build the engine on your Mac using [Build from source](#build-from-source).
-2. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to the downloaded binary or `engine/target/release/chess-engine`.
+1. Download the Windows `.exe`, or download and extract the macOS ARM64 `.tar.gz`, from [Releases](https://github.com/vicex1/chess-engine/releases). You can also build from source.
+2. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to the downloaded `.exe`, the extracted macOS `chess-engine`, or `engine/target/release/chess-engine`.
 3. En Croissant reads the engine name from its UCI handshake. Confirm the name and select **Add**.
 4. Open an analysis board, select the newly added engine, and start analysis.
 
@@ -68,7 +73,7 @@ cargo test --manifest-path engine/Cargo.toml
 cargo build --release --manifest-path engine/Cargo.toml
 ```
 
-The executable is created at `engine/target/release/chess-engine`.
+The executable is created at `engine/target/release/chess-engine` (Windows: `engine/target/release/chess-engine.exe`).
 
 The project has no standalone GUI yet. See [`CHESS_ENGINE_PROJECT.md`](CHESS_ENGINE_PROJECT.md) for the broader project vision and [`docs/decisions.md`](docs/decisions.md) for development notes.
 
