@@ -12,7 +12,7 @@ Search positions, plug it into a UCI-compatible chess GUI, or explore the engine
 [![CI](https://img.shields.io/github/actions/workflow/status/vicex1/chess-engine/engine.yml?branch=main&style=for-the-badge&label=tests)](https://github.com/vicex1/chess-engine/actions/workflows/engine.yml)
 [![Rust](https://img.shields.io/badge/Rust-2021-DEA584?logo=rust&logoColor=white&style=for-the-badge)](https://www.rust-lang.org/)
 
-[**⬇ Download latest**](https://github.com/vicex1/chess-engine/releases/latest) ·
+[**⬇ Releases**](https://github.com/vicex1/chess-engine/releases) ·
 [Use in En Croissant](#use-in-en-croissant) ·
 [Build from source](#build-from-source)
 
@@ -37,26 +37,14 @@ The engine is under active development. This repository currently contains the e
 
 ## Quick start
 
-Download the latest **Linux x86_64** executable from [GitHub Releases](https://github.com/vicex1/chess-engine/releases/latest), make it executable, then register it in a UCI-compatible chess GUI:
-
-```bash
-chmod +x ~/Downloads/chess-engine-linux-x86_64
-```
-
-The release binary requires Linux with glibc 2.34 or newer. It is not a Windows or macOS build.
+There is not yet a macOS release binary. Build it natively on your **Apple Silicon Mac** by following [Build from source](#build-from-source), then add the resulting executable to En Croissant below. A Linux binary cannot run on macOS.
 
 ### Use in En Croissant
 
-1. Download the Linux x86_64 executable from [Releases](https://github.com/vicex1/chess-engine/releases/latest) and save it somewhere permanent, such as `~/Downloads/`.
-2. Make it executable in a terminal:
-
-   ```bash
-   chmod +x ~/Downloads/chess-engine-linux-x86_64
-   ```
-
-3. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to `chess-engine-linux-x86_64`.
-4. En Croissant reads the engine name from its UCI handshake. Confirm the name and select **Add**.
-5. Open an analysis board, select the newly added engine, and start analysis.
+1. Build the engine on your Mac using the commands in [Build from source](#build-from-source).
+2. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to `engine/target/release/chess-engine` in the cloned repository.
+3. En Croissant reads the engine name from its UCI handshake. Confirm the name and select **Add**.
+4. Open an analysis board, select the newly added engine, and start analysis.
 
 The engine runs as a background command-line process; it does not draw a board itself. En Croissant supports UCI engines and handles the board and analysis interface.
 
@@ -64,14 +52,14 @@ To check the UCI handshake directly from a terminal:
 
 ```bash
 printf 'uci\nisready\nposition startpos\ngo depth 8\n' \
-  | ~/Downloads/chess-engine-linux-x86_64
+  | engine/target/release/chess-engine
 ```
 
 You should see `uciok`, search information, and a `bestmove`.
 
 ## Build from source
 
-Install Rust (stable) and Cargo, then run:
+Install Rust (stable) and Cargo on your Mac, then run:
 
 ```bash
 git clone https://github.com/vicex1/chess-engine.git
