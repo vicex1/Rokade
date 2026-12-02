@@ -486,7 +486,7 @@ fn allocate_clock_budgets(remaining: u64, increment: u64, moves_to_go: Option<u6
         return (0, 0);
     }
 
-    let reserve = (remaining / 10).max(50).min(remaining.saturating_sub(1));
+    let reserve = (remaining / 10).max(100).min(remaining.saturating_sub(1));
     let usable = remaining.saturating_sub(reserve);
     let moves_to_go = moves_to_go.unwrap_or(30).max(1);
     let soft = (usable / moves_to_go)
@@ -659,9 +659,9 @@ mod tests {
 
     #[test]
     fn clock_budgets_preserve_safety_reserve_for_time_control_overhead() {
-        for remaining in [100, 1_000, 10_000] {
+        for remaining in [100, 500, 1_000, 10_000] {
             let (_, hard) = allocate_clock_budgets(remaining, 100, None);
-            let reserve = (remaining / 10).max(50).min(remaining - 1);
+            let reserve = (remaining / 10).max(100).min(remaining - 1);
             assert!(hard <= remaining - reserve);
         }
     }

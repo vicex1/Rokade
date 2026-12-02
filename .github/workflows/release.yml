@@ -48,10 +48,10 @@ jobs:
       - name: Create release if needed and upload assets
         shell: pwsh
         run: |
-          gh release view "$env:RELEASE_TAG" --repo vicex1/chess-engine 2>$null
+          gh release view "$env:RELEASE_TAG" --repo vicex1/Rokade 2>$null
           if ($LASTEXITCODE -ne 0) {
-            gh release create "$env:RELEASE_TAG" --repo vicex1/chess-engine `
-              --title "Chess Engine $env:RELEASE_TAG" `
+            gh release create "$env:RELEASE_TAG" --repo vicex1/Rokade `
+              --title "Rokade $env:RELEASE_TAG" `
               --notes "Windows x64 binary release. Licensed under GPL-3.0-or-later."
             if ($LASTEXITCODE -ne 0) {
               throw "Could not create GitHub release $env:RELEASE_TAG"
@@ -60,7 +60,7 @@ jobs:
           gh release upload "$env:RELEASE_TAG" `
             "chess-engine-$env:RELEASE_TAG-windows-x86_64.exe" `
             "SHA256SUMS-windows-x86_64.txt" `
-            --clobber --repo vicex1/chess-engine
+            --clobber --repo vicex1/Rokade
           if ($LASTEXITCODE -ne 0) {
             throw "Could not upload Windows release assets"
           }

@@ -2,17 +2,17 @@
 
 # ♟ Rokade
 
-**A UCI chess engine written in Rust.**
+**A UCI chess engine written in Rust. _Rokade_ is Danish for castling.**
 
 Search positions, plug it into a UCI-compatible chess GUI, or explore the engine code.
 
-[![Latest release](https://img.shields.io/github/v/release/vicex1/chess-engine?style=for-the-badge&color=7c3aed)](https://github.com/vicex1/chess-engine/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/vicex1/chess-engine/total?style=for-the-badge&color=2563eb)](https://github.com/vicex1/chess-engine/releases)
-[![Release date](https://img.shields.io/github/release-date/vicex1/chess-engine?style=for-the-badge&color=0891b2)](https://github.com/vicex1/chess-engine/releases/latest)
-[![CI](https://img.shields.io/github/actions/workflow/status/vicex1/chess-engine/engine.yml?branch=main&style=for-the-badge&label=tests)](https://github.com/vicex1/chess-engine/actions/workflows/engine.yml)
+[![Latest release](https://img.shields.io/github/v/release/vicex1/Rokade?style=for-the-badge&color=7c3aed)](https://github.com/vicex1/Rokade/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/vicex1/Rokade/total?style=for-the-badge&color=2563eb)](https://github.com/vicex1/Rokade/releases)
+[![Release date](https://img.shields.io/github/release-date/vicex1/Rokade?style=for-the-badge&color=0891b2)](https://github.com/vicex1/Rokade/releases/latest)
+[![CI](https://img.shields.io/github/actions/workflow/status/vicex1/Rokade/engine.yml?branch=main&style=for-the-badge&label=tests)](https://github.com/vicex1/Rokade/actions/workflows/engine.yml)
 [![Rust](https://img.shields.io/badge/Rust-2021-DEA584?logo=rust&logoColor=white&style=for-the-badge)](https://www.rust-lang.org/)
 
-[**⬇ Releases**](https://github.com/vicex1/chess-engine/releases) ·
+[**⬇ Releases**](https://github.com/vicex1/Rokade/releases) ·
 [Use in En Croissant](#use-in-en-croissant) ·
 [Build from source](#build-from-source)
 
@@ -37,7 +37,7 @@ The engine is under active development. This repository currently contains the e
 
 ## Quick start
 
-Download the prebuilt binary for your platform from [Releases](https://github.com/vicex1/chess-engine/releases):
+Download the prebuilt binary for your platform from [Releases](https://github.com/vicex1/Rokade/releases):
 
 - **Windows x64:** download the `.exe` and select it in a UCI-compatible chess GUI.
 - **Apple Silicon Mac:** download and extract the `.tar.gz`; select the `chess-engine` file in the extracted folder.
@@ -46,7 +46,7 @@ These are UCI engines, not standalone chessboard apps; use them with a UCI-compa
 
 ### Use in En Croissant
 
-1. Download the Windows `.exe`, or download and extract the macOS ARM64 `.tar.gz`, from [Releases](https://github.com/vicex1/chess-engine/releases). You can also build from source.
+1. Download the Windows `.exe`, or download and extract the macOS ARM64 `.tar.gz`, from [Releases](https://github.com/vicex1/Rokade/releases). You can also build from source.
 2. Open En Croissant and go to **Engines**. Choose **Add Engine**, select the **Local** tab, then browse to the downloaded `.exe`, the extracted macOS `chess-engine`, or `engine/target/release/chess-engine`.
 3. En Croissant reads the engine name from its UCI handshake. Confirm the name and select **Add**.
 4. Open an analysis board, select the newly added engine, and start analysis.
@@ -67,8 +67,8 @@ You should see `uciok`, search information, and a `bestmove`.
 Install Rust (stable) and Cargo, then run:
 
 ```bash
-git clone https://github.com/vicex1/chess-engine.git
-cd chess-engine
+git clone https://github.com/vicex1/Rokade.git
+cd Rokade
 cargo test --manifest-path engine/Cargo.toml
 cargo build --release --manifest-path engine/Cargo.toml
 ```

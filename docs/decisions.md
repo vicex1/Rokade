@@ -180,3 +180,36 @@ Record each design choice, experiment, and engine-strength test here.
 - Run two 20-game 10+0.1 pilots against Stockfish with `UCI_LimitStrength=true`: at `UCI_Elo=1320`, the candidate scored 19–1 with one time forfeit by each engine; at `UCI_Elo=1800`, it scored 9–11 with two time forfeits by each engine. Both samples are too small and include flags, so neither is a reliable rating.
 - Increase the candidate's clock reserve from 5% (minimum 5 ms) to 10% (minimum 50 ms), and base soft time on the remaining usable budget. In a 20-game 10+0.1 recheck at `UCI_Elo=1800`, the candidate scored 10 wins, 9 losses, and 1 draw with no candidate time forfeits; Stockfish forfeited three games. The observed 52.5% score and nominal Elo are not rating evidence because the sample is small and the baseline flagged.
 - Recheck artifacts: `testing/results/stockfish-1800-10+0.1-clockfix-20261202/`. A clean, larger time-control match still requires a stable anchor that does not forfeit.
+
+### Legal move generation allocation reduction
+
+- Compact legal moves into the pseudo-legal move vector instead of allocating a second vector for every call to `generate_legal_moves`.
+- The full release perft suite passed before and after the change. The test runtime was 38.42 seconds before, then 36.99, 35.92, and 36.37 seconds across three runs after (median 36.37 seconds, about 5.3% faster than the single baseline run).
+- This is an indicative move-generation result, not a search-speed or playing-strength result; the baseline has only one measurement and perft excludes evaluation and search.
+
+### Quiescence tactical move generation
+
+- Compact the first-ply forcing-move filter in place instead of allocating a second vector. At non-check quiescence nodes after the first ply, generate only legal captures and promotions rather than validating every quiet move. Track whether any legal move exists so quiet positions still evaluate normally and stalemate is still recognized. The first quiescence ply retains quiet-check searches, and checked nodes still generate every evasion.
+- Regression tests cover en passant, quiet promotions, non-pawn moves to an en-passant target, quiet positions, stalemate, and existing check-evasion/quiet-check cases.
+- On the release start position with `go nodes 1000000`, three runs before this change took 3.45, 3.17, and 3.16 seconds (median 3.17); three runs after took 2.90, 2.63, and 2.61 seconds (median 2.63, about 17% faster). Each run reported the same last completed depth (9) and best move (`g1f3`).
+- This is a one-position fixed-node search benchmark, not strength evidence. UCI reports completed iterations, so the final reported node count is below the node budget when the next iteration is interrupted.
+
+### Allocation-free move ordering
+
+- Replace stable move sorting with `sort_unstable_by_key` to avoid the stable sort's temporary buffer at every search node. Equal-priority moves can change order, so keep move-priority regression tests and evaluate the search on several positions.
+- In release `go nodes 1000000` checks, the start position completed depth 9 with stable sorting versus depth 10 with unstable sorting. A quiet-check position stayed at depth 8 with the same best move (`g4g5`), while its last completed iteration used 900,219 versus 847,075 nodes. Kiwipete stayed at depth 6 with the same best move (`d5e6`), using 987,752 versus 910,384 nodes.
+- These are fixed-node search-efficiency comparisons; the reported node counts are for the last completed iteration, not total nodes consumed. They do not establish an Elo gain.
+
+### Paired timed A/B pilot
+
+- Compare the current release against clean baseline `1f92a734` on the 24-position opening suite at `5+0.05`, one game at a time, 20 paired rounds, seed `20261202`.
+- The initial candidate scored 16 wins, 10 losses, and 14 draws (57.5%; Fastchess estimate `+52.51 +/- 91.33` Elo, LOS 87.94%). It had one time forfeit, an 18 ms overrun in game 30, so this run is contaminated.
+- Increase the minimum clock reserve from 50 ms to 100 ms. The repeated 40-game pilot scored 11 wins, 11 losses, and 18 draws (50%; `0 +/- 85.06` Elo, LOS 50%) with no time forfeits.
+- These small pilots do not establish a strength change or rating. Match logs and PGNs are in `testing/results/search-ab-20261202.log*` and `testing/results/search-ab-low-clock-20261202.log*`.
+
+### Equal-node search SPRT
+
+- Compare the optimized candidate against clean baseline `1f92a734` at 20,000 nodes per move, one thread, using 1,000 paired rounds from `stockfish-2moves-v1.epd` with seed `20261202`. The logistic SPRT tested 0 Elo against +2 Elo with alpha and beta both 0.05.
+- All 2,000 games completed: 688 wins, 662 losses, and 650 draws (50.65% score). Fastchess estimated +4.52 +/- 11.57 Elo with 77.80% LOS. The final LLR was 0.20, well inside the -2.94/+2.94 decision bounds, so the test ended at its game limit without accepting either hypothesis.
+- This is inconclusive, not evidence that the candidate is stronger. The node limit compares search quality at equal work and does not measure the wall-clock speed improvement.
+- Full PGN, run metadata, and Fastchess output are in `testing/results/search-sprt-20261202.log*`.

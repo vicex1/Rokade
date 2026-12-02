@@ -79,6 +79,58 @@ pub fn generate_pseudo_legal_moves(position: &Position) -> Vec<Move> {
 }
 
 pub fn generate_legal_moves(position: &mut Position) -> Result<Vec<Move>, MoveGenError> {
+    let side = validate_kings(position)?;
+
+    let mut moves = generate_pseudo_legal_moves(position);
+    let mut legal_count = 0;
+    for candidate_index in 0..moves.len() {
+        let mv = moves[candidate_index];
+        if candidate_is_legal(position, side, mv)? {
+            moves[legal_count] = mv;
+            legal_count += 1;
+        }
+    }
+
+    moves.truncate(legal_count);
+    Ok(moves)
+}
+
+pub(crate) fn generate_legal_tactical_moves(
+    position: &mut Position,
+) -> Result<(Vec<Move>, bool), MoveGenError> {
+    let side = validate_kings(position)?;
+    let mut moves = generate_pseudo_legal_moves(position);
+    let mut legal_count = 0;
+    let mut has_legal_move = false;
+
+    for candidate_index in 0..moves.len() {
+        let mv = moves[candidate_index];
+        let tactical = mv.promotion.is_some()
+            || position
+                .piece_at(mv.to)
+                .is_some_and(|(color, _)| color != side)
+            || (position.en_passant_square() == Some(mv.to)
+                && position
+                    .piece_at(mv.from)
+                    .is_some_and(|(_, kind)| kind == PieceKind::Pawn));
+        if !tactical && has_legal_move {
+            continue;
+        }
+
+        if candidate_is_legal(position, side, mv)? {
+            has_legal_move = true;
+            if tactical {
+                moves[legal_count] = mv;
+                legal_count += 1;
+            }
+        }
+    }
+
+    moves.truncate(legal_count);
+    Ok((moves, has_legal_move))
+}
+
+fn validate_kings(position: &Position) -> Result<Color, MoveGenError> {
     let side = position.side_to_move();
     if position.king_square(side).is_none() {
         return Err(MoveGenError::MissingKing(side));
@@ -86,26 +138,25 @@ pub fn generate_legal_moves(position: &mut Position) -> Result<Vec<Move>, MoveGe
     if position.king_square(side.opposite()).is_none() {
         return Err(MoveGenError::MissingKing(side.opposite()));
     }
+    Ok(side)
+}
 
-    let candidates = generate_pseudo_legal_moves(position);
-    let mut legal_moves = Vec::with_capacity(candidates.len());
-    for mv in candidates {
-        let undo = position.make_move(mv)?;
-        let king_square = position.king_square(side);
-        let leaves_king_in_check = king_square
-            .map(|square| is_square_attacked(position, square, side.opposite()))
-            .unwrap_or(true);
-        position.unmake_move(undo);
+fn candidate_is_legal(
+    position: &mut Position,
+    side: Color,
+    mv: Move,
+) -> Result<bool, MoveGenError> {
+    let undo = position.make_move(mv)?;
+    let king_square = position.king_square(side);
+    let leaves_king_in_check = king_square
+        .map(|square| is_square_attacked(position, square, side.opposite()))
+        .unwrap_or(true);
+    position.unmake_move(undo);
 
-        if king_square.is_none() {
-            return Err(MoveGenError::MissingKing(side));
-        }
-        if !leaves_king_in_check {
-            legal_moves.push(mv);
-        }
+    if king_square.is_none() {
+        return Err(MoveGenError::MissingKing(side));
     }
-
-    Ok(legal_moves)
+    Ok(!leaves_king_in_check)
 }
 
 pub fn perft(position: &mut Position, depth: u8) -> Result<u64, MoveGenError> {
@@ -298,4 +349,62 @@ fn en_passant_pawn_square(target: u8, side: Color) -> Option<u8> {
 
 const fn bit(square: u8) -> u64 {
     1u64 << square
+}
+
+#[cfg(test)]
+mod tests {
+    use super::generate_legal_tactical_moves;
+    use crate::board::{Move, PieceKind, Position};
+
+    #[test]
+    fn tactical_moves_include_en_passant_and_quiet_promotions() {
+        let mut en_passant =
+            Position::from_fen("4k3/8/8/3pP3/8/8/8/4K3 w - d6 0 1").expect("valid FEN");
+        let (moves, has_legal_move) =
+            generate_legal_tactical_moves(&mut en_passant).expect("both kings exist");
+        assert!(has_legal_move);
+        assert!(moves.contains(&Move::new(36, 43)));
+
+        let mut promotion =
+            Position::from_fen("4k3/P7/8/8/8/8/8/4K3 w - - 0 1").expect("valid FEN");
+        let (moves, has_legal_move) =
+            generate_legal_tactical_moves(&mut promotion).expect("both kings exist");
+        assert!(has_legal_move);
+        assert_eq!(
+            moves
+                .iter()
+                .filter(|mv| mv.from == 48 && mv.to == 56 && mv.promotion.is_some())
+                .count(),
+            4
+        );
+        assert!(moves.iter().all(|mv| mv.promotion.is_some()));
+        assert!(moves
+            .iter()
+            .any(|mv| mv.promotion == Some(PieceKind::Queen)));
+
+        let mut knight =
+            Position::from_fen("4k3/8/8/1N1p4/8/8/8/4K3 w - d6 0 1").expect("valid FEN");
+        let (moves, has_legal_move) =
+            generate_legal_tactical_moves(&mut knight).expect("both kings exist");
+        assert!(has_legal_move);
+        assert!(!moves.contains(&Move::new(33, 43)));
+    }
+
+    #[test]
+    fn tactical_move_generation_distinguishes_quiet_positions_from_stalemate() {
+        let mut quiet =
+            Position::from_fen("rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1")
+                .expect("valid FEN");
+        let (moves, has_legal_move) =
+            generate_legal_tactical_moves(&mut quiet).expect("both kings exist");
+        assert!(moves.is_empty());
+        assert!(has_legal_move);
+
+        let mut stalemate =
+            Position::from_fen("7k/5Q2/6K1/8/8/8/8/8 b - - 0 1").expect("valid FEN");
+        let (moves, has_legal_move) =
+            generate_legal_tactical_moves(&mut stalemate).expect("both kings exist");
+        assert!(moves.is_empty());
+        assert!(!has_legal_move);
+    }
 }

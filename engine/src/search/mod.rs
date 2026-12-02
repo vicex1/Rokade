@@ -17,7 +17,10 @@ use std::{
 use crate::{
     board::{Color, Move, MoveError, PieceKind, Position},
     eval::evaluate,
-    movegen::{attacks::is_square_attacked, generate_legal_moves, MoveGenError},
+    movegen::{
+        attacks::is_square_attacked, generate_legal_moves, generate_legal_tactical_moves,
+        MoveGenError,
+    },
 };
 
 const INFINITY: i32 = 32_000;
@@ -750,7 +753,7 @@ impl Searcher<'_> {
         preferred_move: Option<Move>,
         counter_move: Option<Move>,
     ) {
-        moves.sort_by_key(|mv| {
+        moves.sort_unstable_by_key(|mv| {
             Reverse(self.move_priority(position, *mv, ply, preferred_move, counter_move))
         });
     }
@@ -1397,8 +1400,14 @@ impl Searcher<'_> {
         }
 
         let checked = in_check(position);
-        let mut moves = generate_legal_moves(position)?;
-        if moves.is_empty() {
+        let (mut moves, has_legal_moves) = if checked || quiescence_ply < MAX_QUIESCENCE_CHECK_PLY {
+            let moves = generate_legal_moves(position)?;
+            let has_legal_moves = !moves.is_empty();
+            (moves, has_legal_moves)
+        } else {
+            generate_legal_tactical_moves(position)?
+        };
+        if !has_legal_moves {
             let score = if checked {
                 -MATE_SCORE + i32::from(ply)
             } else {
@@ -1439,20 +1448,25 @@ impl Searcher<'_> {
                 }));
             }
             alpha = alpha.max(stand_pat);
-            let mut forcing_moves = Vec::with_capacity(moves.len());
-            for mv in moves {
-                if is_tactical_move(position, mv) {
-                    forcing_moves.push(mv);
-                } else if quiescence_ply < MAX_QUIESCENCE_CHECK_PLY {
-                    let undo = position.make_move(mv)?;
-                    let gives_check = in_check(position);
-                    position.unmake_move(undo);
-                    if gives_check {
-                        forcing_moves.push(mv);
+            if quiescence_ply < MAX_QUIESCENCE_CHECK_PLY {
+                let mut forcing_count = 0;
+                for candidate_index in 0..moves.len() {
+                    let mv = moves[candidate_index];
+                    let is_forcing = if is_tactical_move(position, mv) {
+                        true
+                    } else {
+                        let undo = position.make_move(mv)?;
+                        let gives_check = in_check(position);
+                        position.unmake_move(undo);
+                        gives_check
+                    };
+                    if is_forcing {
+                        moves[forcing_count] = mv;
+                        forcing_count += 1;
                     }
                 }
+                moves.truncate(forcing_count);
             }
-            moves = forcing_moves;
             if moves.is_empty() {
                 return Ok(Some(NodeResult {
                     score: stand_pat,
@@ -1949,6 +1963,32 @@ mod tests {
             Some("e2e3".to_owned())
         );
         assert_eq!(position, original);
+    }
+
+    #[test]
+    fn quiescence_distinguishes_quiet_positions_from_stalemate() {
+        let mut quiet = Position::from_fen("4k3/8/8/8/8/8/8/R3K3 b - - 0 1").unwrap();
+        let quiet_before = quiet.clone();
+        let quiet_score = crate::eval::evaluate(&quiet);
+        assert_ne!(quiet_score, 0);
+        let stop = AtomicBool::new(false);
+        let mut searcher = test_searcher(&stop);
+        let quiet_result = searcher
+            .quiescence(&mut quiet, -INFINITY, INFINITY, 1, 1)
+            .unwrap()
+            .unwrap();
+        assert_eq!(quiet_result.score, quiet_score);
+        assert!(quiet_result.pv.is_empty());
+        assert_eq!(quiet, quiet_before);
+
+        let mut stalemate = Position::from_fen("7k/5Q2/6K1/8/8/8/8/8 b - - 0 1").unwrap();
+        let stalemate_before = stalemate.clone();
+        let stalemate_result = searcher
+            .quiescence(&mut stalemate, -INFINITY, INFINITY, 1, 1)
+            .unwrap()
+            .unwrap();
+        assert_eq!(stalemate_result.score, 0);
+        assert_eq!(stalemate, stalemate_before);
     }
 
     #[test]
