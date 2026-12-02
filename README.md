@@ -1,6 +1,6 @@
 <div align="center">
 
-# ♟ Chess Engine
+# ♟ Rokade
 
 **A UCI chess engine written in Rust.**
 
